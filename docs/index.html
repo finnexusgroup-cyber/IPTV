@@ -7,341 +7,171 @@
   <title>IPTV Control Center 360°</title>
   <style>
     :root {
-      --bg: #090c10;
-      --surface: #111620;
-      --surface-2: #171e2c;
-      --surface-3: #1e2738;
-      --border: rgba(255, 255, 255, 0.08);
-      --border-strong: rgba(255, 255, 255, 0.16);
-      --text: #f1f5f9;
-      --muted: #8b9bb4;
-      --gold: #f5b932;
-      --gold-glow: rgba(245, 185, 50, 0.18);
-      --green: #10b981;
-      --green-bg: rgba(16, 185, 129, 0.14);
-      --blue: #38bdf8;
-      --blue-bg: rgba(56, 189, 248, 0.14);
-      --purple: #a855f7;
-      --purple-bg: rgba(168, 85, 247, 0.14);
-      --red: #f43f5e;
-      --red-bg: rgba(244, 63, 94, 0.14);
-      --radius: 14px;
+      --bg: #090c10; --surface: #111620; --surface-2: #171e2c; --surface-3: #1e2738;
+      --border: rgba(255, 255, 255, 0.08); --border-strong: rgba(255, 255, 255, 0.16);
+      --text: #f1f5f9; --muted: #8b9bb4; --gold: #f5b932; --gold-glow: rgba(245, 185, 50, 0.18);
+      --green: #10b981; --green-bg: rgba(16, 185, 129, 0.14);
+      --blue: #38bdf8; --blue-bg: rgba(56, 189, 248, 0.14);
+      --purple: #a855f7; --purple-bg: rgba(168, 85, 247, 0.14);
+      --red: #f43f5e; --red-bg: rgba(244, 63, 94, 0.14); --radius: 14px;
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       background: radial-gradient(circle at top right, #131b2e 0%, var(--bg) 55%);
-      color: var(--text);
-      min-height: 100vh;
-      display: flex;
-      overflow-x: hidden;
+      color: var(--text); min-height: 100vh; display: flex; overflow-x: hidden;
     }
-
-    @keyframes fadeSlideUp {
-      from { opacity: 0; transform: translateY(14px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes pulseDot {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.45); opacity: 0.55; }
-    }
-
+    @keyframes fadeSlideUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes pulseDot { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.45); opacity: 0.55; } }
     .anim-in { animation: fadeSlideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) both; }
-    .delay-1 { animation-delay: 0.05s; }
-    .delay-2 { animation-delay: 0.10s; }
-    .delay-3 { animation-delay: 0.15s; }
-
     .sidebar {
-      width: 290px;
-      background: rgba(17, 22, 32, 0.92);
-      backdrop-filter: blur(16px);
-      border-right: 1px solid var(--border);
-      padding: 22px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-      flex-shrink: 0;
-      position: sticky;
-      top: 0;
-      height: 100vh;
+      width: 290px; background: rgba(17, 22, 32, 0.92); backdrop-filter: blur(16px);
+      border-right: 1px solid var(--border); padding: 22px 16px; display: flex; flex-direction: column;
+      gap: 18px; flex-shrink: 0; position: sticky; top: 0; height: 100vh;
     }
-
     .brand { display: flex; align-items: center; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
     .brand-logo {
-      width: 40px; height: 40px; border-radius: 12px;
-      background: linear-gradient(135deg, var(--gold), #d97706);
-      color: #090c10; display: grid; place-items: center;
-      font-weight: 900; font-size: 16px;
-      box-shadow: 0 6px 20px rgba(245, 185, 50, 0.28);
+      width: 40px; height: 40px; border-radius: 12px; background: linear-gradient(135deg, var(--gold), #d97706);
+      color: #090c10; display: grid; place-items: center; font-weight: 900; font-size: 16px;
     }
     .brand h1 { font-size: 16px; font-weight: 800; }
     .brand span { font-size: 11px; color: var(--muted); display: block; margin-top: 1px; }
-
     .nav-mode {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
-      background: var(--bg); padding: 4px; border-radius: 10px;
-      border: 1px solid var(--border);
+      display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: var(--bg);
+      padding: 4px; border-radius: 10px; border: 1px solid var(--border);
     }
     .mode-btn {
-      padding: 8px 10px; border-radius: 7px; border: none;
-      background: transparent; color: var(--muted);
-      font-size: 12px; font-weight: 700; cursor: pointer;
+      padding: 8px 10px; border-radius: 7px; border: none; background: transparent;
+      color: var(--muted); font-size: 12px; font-weight: 700; cursor: pointer;
     }
     .mode-btn.active { background: var(--surface-3); color: var(--gold); }
-
     .sec-title {
-      font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;
-      color: var(--muted); font-weight: 700;
-      display: flex; justify-content: space-between; align-items: center;
+      font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted);
+      font-weight: 700; display: flex; justify-content: space-between; align-items: center;
     }
-
     .list-nav { display: flex; flex-direction: column; gap: 8px; overflow-y: auto; flex: 1; }
     .list-card-nav {
-      background: var(--surface-2); border: 1px solid var(--border);
-      border-radius: 12px; padding: 12px; cursor: pointer;
-      transition: all 0.2s; position: relative; overflow: hidden;
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px;
+      padding: 12px; cursor: pointer; transition: all 0.2s; position: relative; overflow: hidden;
     }
-    .list-card-nav:hover { border-color: var(--border-strong); transform: translateX(2px); }
-    .list-card-nav.active {
-      border-color: var(--gold);
-      background: linear-gradient(135deg, rgba(245, 185, 50, 0.12), rgba(17, 22, 32, 0.9));
-    }
-    .list-card-nav.active::before {
-      content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--gold);
-    }
+    .list-card-nav.active { border-color: var(--gold); background: linear-gradient(135deg, rgba(245, 185, 50, 0.12), rgba(17, 22, 32, 0.9)); }
+    .list-card-nav.active::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--gold); }
     .lcn-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
     .lcn-name { font-weight: 700; font-size: 14px; }
     .lcn-pill { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: var(--green-bg); color: var(--green); font-weight: 700; }
     .lcn-bar { height: 4px; background: var(--bg); border-radius: 999px; overflow: hidden; margin-top: 8px; }
     .lcn-bar-fill { height: 100%; background: var(--green); transition: width 0.5s ease; }
     .lcn-meta { font-size: 11px; color: var(--muted); margin-top: 6px; display: flex; justify-content: space-between; }
-
     input[type="text"], select {
-      background: var(--bg); color: var(--text);
-      border: 1px solid var(--border-strong); border-radius: 10px;
-      padding: 10px 12px; font-size: 13px; width: 100%; outline: none;
+      background: var(--bg); color: var(--text); border: 1px solid var(--border-strong);
+      border-radius: 10px; padding: 10px 12px; font-size: 13px; width: 100%; outline: none;
     }
-    input[type="text"]:focus, select:focus { border-color: var(--gold); }
-
     button {
-      border: none; border-radius: 10px; padding: 10px 14px;
-      font-size: 13px; font-weight: 700; cursor: pointer;
-      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
-      min-height: 40px; transition: transform 0.12s ease;
+      border: none; border-radius: 10px; padding: 10px 14px; font-size: 13px; font-weight: 700;
+      cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 40px;
     }
-    button:active { transform: scale(0.97); }
-    .btn-gold { background: var(--gold); color: #090c10; box-shadow: 0 4px 14px var(--gold-glow); }
+    .btn-gold { background: var(--gold); color: #090c10; }
     .btn-sec { background: var(--surface-3); color: var(--text); border: 1px solid var(--border-strong); }
     .btn-sm { padding: 6px 10px; font-size: 12px; min-height: 32px; border-radius: 8px; }
-
-    .main {
-      flex: 1; padding: 24px 28px 40px;
-      max-width: 1360px; margin: 0 auto; width: 100%;
-      display: flex; flex-direction: column; gap: 20px;
-    }
-
+    .main { flex: 1; padding: 24px 28px 40px; max-width: 1360px; margin: 0 auto; width: 100%; display: flex; flex-direction: column; gap: 20px; }
     .mobile-header, .mobile-pills, .bottom-nav { display: none; }
-
-    .card {
-      background: rgba(17, 22, 32, 0.88);
-      backdrop-filter: blur(12px);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
-    }
-
-    .hero-360 {
-      display: grid; grid-template-columns: 190px 1fr; gap: 22px; align-items: center;
-      background: linear-gradient(135deg, #151d2e 0%, #101520 100%);
-      border: 1px solid rgba(245, 185, 50, 0.22);
-    }
+    .card { background: rgba(17, 22, 32, 0.88); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; }
+    .hero-360 { display: grid; grid-template-columns: 190px 1fr; gap: 22px; align-items: center; background: linear-gradient(135deg, #151d2e 0%, #101520 100%); border: 1px solid rgba(245, 185, 50, 0.22); }
     .gauge-box { position: relative; width: 165px; height: 165px; margin: 0 auto; display: grid; place-items: center; }
     .gauge-svg { transform: rotate(-90deg); width: 165px; height: 165px; }
     .gauge-bg { fill: none; stroke: var(--surface-3); stroke-width: 12; }
-    .gauge-fg {
-      fill: none; stroke: var(--green); stroke-width: 12;
-      stroke-linecap: round; stroke-dasharray: 440; stroke-dashoffset: 440;
-      transition: stroke-dashoffset 1s cubic-bezier(0.16, 1, 0.3, 1), stroke 0.4s;
-    }
+    .gauge-fg { fill: none; stroke: var(--green); stroke-width: 12; stroke-linecap: round; stroke-dasharray: 440; stroke-dashoffset: 440; transition: stroke-dashoffset 1s ease, stroke 0.4s; }
     .gauge-center { position: absolute; text-align: center; }
     .gauge-pct { font-size: 30px; font-weight: 900; }
     .gauge-lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; }
-
     .hero-info h2 { font-size: 22px; font-weight: 800; margin-bottom: 6px; }
     .hero-info p { color: var(--muted); font-size: 13px; line-height: 1.5; margin-bottom: 14px; }
-    .trig-pill {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: 11px; padding: 5px 10px; border-radius: 999px;
-      background: var(--surface-3); border: 1px solid var(--border); color: var(--text);
-    }
+    .trig-pill { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; padding: 5px 10px; border-radius: 999px; background: var(--surface-3); border: 1px solid var(--border); }
     .dot-live { width: 7px; height: 7px; border-radius: 50%; background: var(--green); animation: pulseDot 1.8s infinite; }
-
     .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 12px; }
     .kpi-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 15px 16px; }
     .kpi-top { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
     .kpi-val { font-size: 28px; font-weight: 800; margin-top: 6px; }
     .kpi-sub { font-size: 11px; color: var(--muted); margin-top: 3px; }
-    .c-green { color: var(--green); } .c-blue { color: var(--blue); }
-    .c-purple { color: var(--purple); } .c-red { color: var(--red); }
-
+    .c-green { color: var(--green); } .c-blue { color: var(--blue); } .c-purple { color: var(--purple); } .c-red { color: var(--red); }
     .grid-2 { display: grid; grid-template-columns: 1.25fr 1fr; gap: 16px; }
     .grid-equal { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-
-    .comp-item {
-      padding: 12px; border-radius: 10px; background: var(--surface-2);
-      border: 1px solid var(--border); margin-top: 10px; cursor: pointer;
-    }
-    .comp-item:hover { border-color: var(--gold); }
+    .comp-item { padding: 12px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--border); margin-top: 10px; cursor: pointer; }
     .comp-head { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 7px; }
     .comp-bar { height: 8px; border-radius: 999px; background: var(--red-bg); overflow: hidden; }
-    .comp-bar-ok { background: linear-gradient(90deg, var(--green), #34d399); height: 100%; transition: width 0.6s ease; }
+    .comp-bar-ok { background: linear-gradient(90deg, var(--green), #34d399); height: 100%; }
     .comp-foot { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: 6px; }
-
-    .quick-link-row {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      padding: 10px 12px; border-radius: 10px; background: var(--surface-2);
-      border: 1px solid var(--border); margin-top: 8px;
-    }
+    .quick-link-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--border); margin-top: 8px; }
     .ql-info { min-width: 0; flex: 1; }
     .ql-name { font-weight: 700; font-size: 13px; }
     .ql-url { font-family: monospace; font-size: 11px; color: var(--blue); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-
     .timeline { display: flex; flex-direction: column; gap: 10px; max-height: 360px; overflow-y: auto; margin-top: 10px; }
     .tl-item { display: flex; gap: 12px; padding: 10px 12px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--border); font-size: 12px; }
     .tl-icon { width: 30px; height: 30px; border-radius: 8px; flex-shrink: 0; display: grid; place-items: center; background: var(--gold-glow); color: var(--gold); }
     .tl-body { flex: 1; }
     .tl-title { font-weight: 700; font-size: 13px; display: flex; justify-content: space-between; gap: 8px; }
     .tl-meta { color: var(--muted); margin-top: 3px; }
-
     .chip-wrap { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
-    .chip { font-size: 12px; padding: 5px 10px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); color: var(--text); cursor: pointer; }
-    .chip:hover { border-color: var(--gold); color: var(--gold); }
+    .chip { font-size: 12px; padding: 5px 10px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); cursor: pointer; }
     .stat-row { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
-    .stat-row:last-child { border-bottom: none; }
-
     .toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
     .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
     .tab-btn { background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); padding: 8px 13px; font-size: 12px; }
     .tab-btn.active { background: var(--gold); color: #090c10; border-color: var(--gold); }
     .filters { display: flex; gap: 8px; flex-wrap: wrap; flex: 1; justify-content: flex-end; }
-    .filters input { max-width: 240px; }
-    .filters select { max-width: 190px; }
-
+    .filters input { max-width: 240px; } .filters select { max-width: 190px; }
     .table-wrap { overflow-x: auto; max-height: 520px; overflow-y: auto; border: 1px solid var(--border); border-radius: 10px; }
     table { width: 100%; border-collapse: collapse; font-size: 13px; }
-    thead th {
-      position: sticky; top: 0; background: var(--surface-2); z-index: 2;
-      text-align: left; padding: 11px 12px; font-size: 11px; text-transform: uppercase;
-      color: var(--muted); border-bottom: 1px solid var(--border);
-    }
+    thead th { position: sticky; top: 0; background: var(--surface-2); z-index: 2; text-align: left; padding: 11px 12px; font-size: 11px; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--border); }
     tbody td { padding: 10px 12px; border-bottom: 1px solid var(--border); }
     .url-cell { max-width: 300px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: monospace; font-size: 12px; color: var(--muted); }
-
     .mobile-cards { display: none; flex-direction: column; gap: 8px; }
     .m-ch-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 11px 12px; }
     .m-ch-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
     .m-ch-name { font-weight: 700; font-size: 14px; }
     .m-ch-url { font-family: monospace; font-size: 11px; color: var(--muted); word-break: break-all; margin-top: 6px; }
     .m-ch-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; gap: 8px; }
-
     .pill { font-size: 11px; padding: 3px 8px; border-radius: 999px; font-weight: 700; display: inline-block; }
-    .pill-ok { background: var(--green-bg); color: var(--green); }
-    .pill-err { background: var(--red-bg); color: var(--red); }
-    .pill-info { background: var(--blue-bg); color: var(--blue); }
-    .pill-purp { background: var(--purple-bg); color: var(--purple); }
-
+    .pill-ok { background: var(--green-bg); color: var(--green); } .pill-err { background: var(--red-bg); color: var(--red); }
+    .pill-info { background: var(--blue-bg); color: var(--blue); } .pill-purp { background: var(--purple-bg); color: var(--purple); }
     .empty-state { text-align: center; padding: 36px 16px; color: var(--muted); font-size: 13px; }
-
-    .toast {
-      position: fixed; bottom: 24px; right: 24px; z-index: 9999;
-      background: var(--surface-3); color: var(--text);
-      border: 1px solid var(--gold); border-radius: 12px;
-      padding: 12px 16px; font-size: 13px; font-weight: 600;
-      transform: translateY(120%); opacity: 0; transition: all 0.25s;
-    }
+    .toast { position: fixed; bottom: 24px; right: 24px; z-index: 9999; background: var(--surface-3); border: 1px solid var(--gold); border-radius: 12px; padding: 12px 16px; font-size: 13px; font-weight: 600; transform: translateY(120%); opacity: 0; transition: all 0.25s; }
     .toast.show { transform: translateY(0); opacity: 1; }
-
     @media (max-width: 900px) {
-      body { flex-direction: column; padding-bottom: 74px; }
-      .sidebar { display: none; }
-      .mobile-header {
-        display: flex; justify-content: space-between; align-items: center;
-        padding: 14px 16px; background: rgba(17, 22, 32, 0.95);
-        border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 50;
-      }
-      .mobile-pills {
-        display: flex; gap: 8px; overflow-x: auto; padding: 10px 16px;
-        background: var(--bg); border-bottom: 1px solid var(--border);
-        scrollbar-width: none;
-      }
-      .mobile-pills::-webkit-scrollbar { display: none; }
-      .m-pill {
-        white-space: nowrap; padding: 7px 13px; border-radius: 999px;
-        background: var(--surface-2); border: 1px solid var(--border);
-        color: var(--muted); font-size: 12px; font-weight: 700; cursor: pointer;
-      }
+      body { flex-direction: column; padding-bottom: 74px; } .sidebar { display: none; }
+      .mobile-header { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; background: rgba(17, 22, 32, 0.95); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 50; }
+      .mobile-pills { display: flex; gap: 8px; overflow-x: auto; padding: 10px 16px; background: var(--bg); border-bottom: 1px solid var(--border); }
+      .m-pill { white-space: nowrap; padding: 7px 13px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); color: var(--muted); font-size: 12px; font-weight: 700; cursor: pointer; }
       .m-pill.active { background: var(--gold); color: #090c10; border-color: var(--gold); }
-      .main { padding: 16px 14px 24px; gap: 14px; }
-      .hero-360 { grid-template-columns: 1fr; text-align: center; gap: 14px; }
-      .grid-2, .grid-equal { grid-template-columns: 1fr; }
-      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
-      .filters { width: 100%; justify-content: stretch; }
-      .filters input, .filters select { max-width: none; flex: 1; }
-      .table-wrap { display: none; }
-      .mobile-cards { display: flex; }
-      .bottom-nav {
-        display: grid; grid-template-columns: repeat(2, 1fr);
-        position: fixed; bottom: 0; left: 0; right: 0; z-index: 60;
-        background: rgba(17, 22, 32, 0.96); border-top: 1px solid var(--border);
-        padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
-      }
+      .main { padding: 16px 14px 24px; gap: 14px; } .hero-360 { grid-template-columns: 1fr; text-align: center; gap: 14px; }
+      .grid-2, .grid-equal { grid-template-columns: 1fr; } .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .filters { width: 100%; } .filters input, .filters select { max-width: none; flex: 1; }
+      .table-wrap { display: none; } .mobile-cards { display: flex; }
+      .bottom-nav { display: grid; grid-template-columns: repeat(2, 1fr); position: fixed; bottom: 0; left: 0; right: 0; z-index: 60; background: rgba(17, 22, 32, 0.96); border-top: 1px solid var(--border); padding: 6px 8px; }
       .bnav-btn { background: transparent; color: var(--muted); flex-direction: column; gap: 3px; font-size: 11px; padding: 6px; min-height: 46px; }
       .bnav-btn.active { color: var(--gold); }
-      .toast { bottom: 80px; right: 14px; left: 14px; text-align: center; }
     }
   </style>
 </head>
 <body>
-
   <header class="mobile-header">
     <div style="display:flex; align-items:center; gap:10px;">
       <div class="brand-logo" style="width:32px; height:32px; font-size:13px;">TV</div>
-      <div>
-        <div style="font-weight:800; font-size:15px;">IPTV Control 360°</div>
-        <div style="font-size:11px; color:var(--muted);" id="mobileSub">Cargando...</div>
-      </div>
+      <div><div style="font-weight:800; font-size:15px;">IPTV Control 360°</div><div style="font-size:11px; color:var(--muted);" id="mobileSub">Cargando...</div></div>
     </div>
     <button class="btn-sec btn-sm" onclick="cargarResumen()">↻ Recargar</button>
   </header>
-
   <div class="mobile-pills" id="mobilePills"></div>
-
   <aside class="sidebar">
-    <div class="brand">
-      <div class="brand-logo">360°</div>
-      <div>
-        <h1>IPTV Control</h1>
-        <span>GitHub Actions + Python</span>
-      </div>
-    </div>
-
+    <div class="brand"><div class="brand-logo">360°</div><div><h1>IPTV Control</h1><span>GitHub Actions + Python</span></div></div>
     <div class="nav-mode">
       <button class="mode-btn active" id="modeBtn360" onclick="cambiarVista('360')">Vista 360°</button>
       <button class="mode-btn" id="modeBtnLista" onclick="cambiarVista('lista')">Por Lista</button>
     </div>
-
-    <div class="sec-title">
-      <span>Tus Listas</span>
-      <span id="sidebarTotalCount" style="color:var(--gold);">0</span>
-    </div>
+    <div class="sec-title"><span>Tus Listas</span><span id="sidebarTotalCount" style="color:var(--gold);">0</span></div>
     <div id="listNav" class="list-nav"></div>
-
     <button class="btn-sec" onclick="cargarResumen()">↻ Actualizar datos</button>
   </aside>
-
   <main class="main">
     <section id="vista360" style="display:flex; flex-direction:column; gap:18px;">
       <div class="card hero-360 anim-in">
@@ -350,54 +180,212 @@
             <circle class="gauge-bg" cx="80" cy="80" r="70"></circle>
             <circle class="gauge-fg" id="gaugeCircle" cx="80" cy="80" r="70"></circle>
           </svg>
-          <div class="gauge-center">
-            <div class="gauge-pct" id="gaugePct">0%</div>
-            <div class="gauge-lbl">Salud Global</div>
-          </div>
+          <div class="gauge-center"><div class="gauge-pct" id="gaugePct">0%</div><div class="gauge-lbl">Salud Global</div></div>
         </div>
         <div class="hero-info">
           <h2>Estado 360° de tus Listas IPTV</h2>
           <p id="heroResumenTexto">Cargando reporte generado por GitHub Actions...</p>
-          <span class="trig-pill"><span class="dot-live"></span><span id="badgeSync">Actualización semanal automática (Dom 2:00 AM)</span></span>
+          <span class="trig-pill"><span class="dot-live"></span><span id="badgeSync">Actualización automática</span></span>
         </div>
       </div>
-
-      <div class="kpi-grid anim-in delay-1">
-        <div class="kpi-card"><div class="kpi-top"><span>Canales Monitoreados</span><span>📡</span></div><div class="kpi-val" id="gTotal">0</div><div class="kpi-sub" id="gListasCount">0 listas</div></div>
-        <div class="kpi-card"><div class="kpi-top"><span>Activos en Vivo</span><span>✅</span></div><div class="kpi-val c-green" id="gActivos">0</div><div class="kpi-sub">Listos para tu app</div></div>
-        <div class="kpi-card"><div class="kpi-top"><span>Nuevos Agregados</span><span>✨</span></div><div class="kpi-val c-blue" id="gAgregados">0</div><div class="kpi-sub">En última corrida</div></div>
-        <div class="kpi-card"><div class="kpi-top"><span>Recuperados</span><span>🔄</span></div><div class="kpi-val c-purple" id="gRecuperados">0</div><div class="kpi-sub">Volvieron a funcionar</div></div>
-        <div class="kpi-card"><div class="kpi-top"><span>Caídos / Eliminados</span><span>⚠️</span></div><div class="kpi-val c-red" id="gEliminados">0</div><div class="kpi-sub">Descartados</div></div>
+      <div class="kpi-grid">
+        <div class="kpi-card"><div class="kpi-top"><span>Monitoreados</span><span>📡</span></div><div class="kpi-val" id="gTotal">0</div><div class="kpi-sub" id="gListasCount">0 listas</div></div>
+        <div class="kpi-card"><div class="kpi-top"><span>Activos</span><span>✅</span></div><div class="kpi-val c-green" id="gActivos">0</div><div class="kpi-sub">Listos</div></div>
+        <div class="kpi-card"><div class="kpi-top"><span>Agregados</span><span>✨</span></div><div class="kpi-val c-blue" id="gAgregados">0</div><div class="kpi-sub">Nuevos</div></div>
+        <div class="kpi-card"><div class="kpi-top"><span>Recuperados</span><span>🔄</span></div><div class="kpi-val c-purple" id="gRecuperados">0</div><div class="kpi-sub">Vueltos</div></div>
+        <div class="kpi-card"><div class="kpi-top"><span>Caídos</span><span>⚠️</span></div><div class="kpi-val c-red" id="gEliminados">0</div><div class="kpi-sub">Fuera</div></div>
       </div>
-
-      <div class="grid-2 anim-in delay-2">
-        <div class="card">
-          <div class="sec-title"><span>División y Salud por Lista (toca para abrir)</span></div>
-          <div id="comparativaListas"></div>
-        </div>
-        <div class="card">
-          <div class="sec-title"><span>Enlaces Cortos .m3u para tu App</span></div>
-          <div id="enlacesRapidos360"></div>
-        </div>
+      <div class="grid-2">
+        <div class="card"><div class="sec-title"><span>Salud por Lista</span></div><div id="comparativaListas"></div></div>
+        <div class="card"><div class="sec-title"><span>Enlaces .m3u</span></div><div id="enlacesRapidos360"></div></div>
       </div>
-
-      <div class="card anim-in delay-3">
-        <div class="sec-title"><span>Bitácora de Ejecuciones</span></div>
-        <div class="timeline" id="timelineHistorial"></div>
-      </div>
+      <div class="card"><div class="sec-title"><span>Bitácora</span></div><div class="timeline" id="timelineHistorial"></div></div>
     </section>
-
     <section id="vistaLista" style="display:none; flex-direction:column; gap:18px;">
       <div class="card anim-in">
         <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px;">
-          <div>
-            <h2 id="tituloLista" style="font-size:23px; font-weight:800;">Lista</h2>
-            <p id="metaLista" style="font-size:13px; color:var(--muted); margin-top:4px;"></p>
-          </div>
-          <a id="btnDescargarLink" download style="text-decoration:none;">
-            <button class="btn-sec">⬇ Descargar .m3u</button>
-          </a>
+          <div><h2 id="tituloLista" style="font-size:23px; font-weight:800;">Lista</h2><p id="metaLista" style="font-size:13px; color:var(--muted); margin-top:4px;"></p></div>
+          <a id="btnDescargarLink" download style="text-decoration:none;"><button class="btn-sec">⬇ Descargar .m3u</button></a>
         </div>
-
         <div style="margin-top:14px; padding-top:14px; border-top:1px solid var(--border);">
-  
+          <div class="sec-title"><span>Enlace directo (.m3u)</span></div>
+          <div style="display:flex; gap:8px; margin-top:8px;">
+            <input type="text" id="urlListaM3U" readonly style="font-family:monospace; font-size:12px; color:var(--blue);">
+            <button class="btn-gold" onclick="copiarTexto(document.getElementById('urlListaM3U').value)">Copiar</button>
+          </div>
+        </div>
+      </div>
+            <div class="kpi-grid">
+        <div class="kpi-card"><div class="kpi-top"><span>Total</span></div><div class="kpi-val" id="kpiTotal">0</div></div>
+        <div class="kpi-card"><div class="kpi-top"><span>Activos</span></div><div class="kpi-val c-green" id="kpiActivos">0</div></div>
+        <div class="kpi-card"><div class="kpi-top"><span>Agregados</span></div><div class="kpi-val c-blue" id="kpiAgregados">0</div></div>
+        <div class="kpi-card"><div class="kpi-top"><span>Recuperados</span></div><div class="kpi-val c-purple" id="kpiRecuperados">0</div></div>
+        <div class="kpi-card"><div class="kpi-top"><span>Caídos</span></div><div class="kpi-val c-red" id="kpiEliminados">0</div></div>
+      </div>
+      <div class="grid-equal">
+        <div class="card">
+          <div class="sec-title"><span>Radiografía Técnica</span></div>
+          <div id="techBreakdown" style="margin-top:8px;"></div>
+          <div class="sec-title" style="margin-top:14px;"><span>Categorías</span></div>
+          <div class="chip-wrap" id="topGruposChips"></div>
+        </div>
+        <div class="card"><div class="sec-title"><span>Errores</span></div><div id="errorBreakdown" style="margin-top:8px;"></div></div>
+      </div>
+      <div class="card">
+        <div class="toolbar">
+          <div class="tabs">
+            <button class="tab-btn active" id="tab-activos" onclick="cambiarPestana('activos')">Activos</button>
+            <button class="tab-btn" id="tab-agregados" onclick="cambiarPestana('agregados')">Agregados</button>
+            <button class="tab-btn" id="tab-recuperados" onclick="cambiarPestana('recuperados')">Recuperados</button>
+            <button class="tab-btn" id="tab-eliminados" onclick="cambiarPestana('eliminados')">Caídos</button>
+          </div>
+          <div class="filters">
+            <input type="text" id="buscador" placeholder="Buscar..." oninput="renderizarCanales()">
+            <select id="filtroGrupo" onchange="renderizarCanales()"><option value="">Todos</option></select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table><thead><tr><th>Canal</th><th>Grupo</th><th>Estado</th><th>URL</th><th style="width:70px;">Acción</th></tr></thead><tbody id="tbodyCanales"></tbody></table>
+        </div>
+        <div class="mobile-cards" id="mobileCards"></div>
+        <div id="paginacionInfo" style="margin-top:12px; font-size:12px; color:var(--muted); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;"></div>
+      </div>
+    </section>
+  </main>
+  <nav class="bottom-nav">
+    <button class="bnav-btn active" id="bnav360" onclick="cambiarVista('360')"><span>🌐</span><span>360°</span></button>
+    <button class="bnav-btn" id="bnavLista" onclick="cambiarVista('lista')"><span>📺</span><span>Lista</span></button>
+  </nav>
+  <div class="toast" id="toast"></div>
+  <script>
+    let datosResumen = null, listas = [], vistaActual = "360", idActual = null;
+    let detalleActual = { activos: [], agregados: [], recuperados: [], eliminados: [] };
+    let pestana = "activos", limiteFilas = 150;
+    const esc = s => String(s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+    const urlAbs = rel => new URL(rel, window.location.href).href;
+    function mostrarToast(m) {
+      const t = document.getElementById("toast"); t.textContent = m; t.classList.add("show");
+      clearTimeout(window._tt); window._tt = setTimeout(() => t.classList.remove("show"), 2600);
+    }
+    function copiarTexto(txt) { if (txt) navigator.clipboard.writeText(txt).then(() => mostrarToast("Copiado")); }
+    function cambiarVista(v) {
+      vistaActual = v;
+      document.getElementById("vista360").style.display = v === "360" ? "flex" : "none";
+      document.getElementById("vistaLista").style.display = v === "lista" ? "flex" : "none";
+      document.getElementById("modeBtn360").classList.toggle("active", v === "360");
+      document.getElementById("modeBtnLista").classList.toggle("active", v === "lista");
+      document.getElementById("bnav360").classList.toggle("active", v === "360");
+      document.getElementById("bnavLista").classList.toggle("active", v === "lista");
+      renderizarNavegacion();
+    }
+    async function cargarResumen() {
+      const q = `?t=${Date.now()}`;
+      document.getElementById("mobileSub").textContent = "Actualizando...";
+      try {
+        const r = await fetch(`./data/resumen.json${q}`, { cache: "no-store" });
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        datosResumen = await r.json();
+        listas = Array.isArray(datosResumen.listas) ? datosResumen.listas : [];
+        if (listas.length && !idActual) idActual = listas[0].id;
+        renderizarNavegacion(); renderizarVista360();
+        if (idActual) await seleccionarLista(idActual, false, q);
+      } catch (e) {
+        document.getElementById("mobileSub").textContent = "Error";
+        document.getElementById("heroResumenTexto").textContent = `Error al cargar data/resumen.json: ${e.message}`;
+      }
+    }
+    function renderizarNavegacion() {
+      document.getElementById("sidebarTotalCount").textContent = listas.length;
+      const nav = document.getElementById("listNav"), pills = document.getElementById("mobilePills");
+      nav.innerHTML = ""; pills.innerHTML = "";
+      const p360 = document.createElement("div");
+      p360.className = "m-pill" + (vistaActual === "360" ? " active" : "");
+      p360.textContent = "🌐 360°"; p360.onclick = () => cambiarVista("360"); pills.appendChild(p360);
+      listas.forEach(l => {
+        const c = l.conteos || {}, tot = c.total || 0, act = c.activos || 0;
+        const pct = tot > 0 ? Math.round((act / tot) * 100) : 0;
+        const card = document.createElement("div");
+        card.className = "list-card-nav" + (l.id === idActual && vistaActual === "lista" ? " active" : "");
+        card.onclick = () => seleccionarLista(l.id, true);
+        card.innerHTML = `<div class="lcn-top"><span class="lcn-name">${esc(l.nombre)}</span><span class="lcn-pill">${act}</span></div><div class="lcn-bar"><div class="lcn-bar-fill" style="width:${pct}%"></div></div><div class="lcn-meta"><span>${pct}%</span><span>${esc(l.actualizadoEn || "")}</span></div>`;
+        nav.appendChild(card);
+        const pill = document.createElement("div");
+        pill.className = "m-pill" + (l.id === idActual && vistaActual === "lista" ? " active" : "");
+        pill.textContent = `${l.nombre} (${act})`; pill.onclick = () => seleccionarLista(l.id, true); pills.appendChild(pill);
+      });
+    }
+    function renderizarVista360() {
+      let tot = 0, act = 0, agr = 0, rec = 0, eli = 0;
+      listas.forEach(l => { const c = l.conteos || {}; tot += c.total||0; act += c.activos||0; agr += c.agregados||0; rec += c.recuperados||0; eli += c.eliminados||0; });
+      const pct = tot > 0 ? Math.round((act / tot) * 100) : 0;
+      const circle = document.getElementById("gaugeCircle");
+      circle.style.strokeDashoffset = 440 - (440 * pct) / 100;
+      circle.style.stroke = pct >= 70 ? "var(--green)" : (pct >= 40 ? "var(--gold)" : "var(--red)");
+      const ultima = (datosResumen && datosResumen.ultimaActualizacion) || "—";
+      document.getElementById("gaugePct").textContent = pct + "%";
+      document.getElementById("mobileSub").textContent = `${act} activos · ${ultima}`;
+      document.getElementById("heroResumenTexto").textContent = `Última corrida: ${ultima}. ${act} activos de ${tot} en ${listas.length} listas.`;
+      document.getElementById("gTotal").textContent = tot; document.getElementById("gActivos").textContent = act;
+      document.getElementById("gAgregados").textContent = agr; document.getElementById("gRecuperados").textContent = rec;
+      document.getElementById("gEliminados").textContent = eli; document.getElementById("gListasCount").textContent = `${listas.length} listas`;
+      document.getElementById("comparativaListas").innerHTML = listas.map(l => {
+        const c = l.conteos || {}, t = c.total || 0, a = c.activos || 0, p = t > 0 ? Math.round((a / t) * 100) : 0;
+        return `<div class="comp-item" onclick="seleccionarLista('${esc(l.id)}', true)"><div class="comp-head"><strong>${esc(l.nombre)}</strong><span style="color:var(--green); font-weight:700;">${a}/${t} (${p}%)</span></div><div class="comp-bar"><div class="comp-bar-ok" style="width:${p}%"></div></div><div class="comp-foot"><span>+${c.agregados||0} · ↻${c.recuperados||0}</span><span>${esc(l.actualizadoEn||"")}</span></div></div>`;
+      }).join("");
+      document.getElementById("enlacesRapidos360").innerHTML = listas.map(l => {
+        const link = urlAbs(`./${l.archivoM3U || (l.id + ".m3u")}`);
+        return `<div class="quick-link-row"><div class="ql-info"><div class="ql-name">${esc(l.nombre)}</div><div class="ql-url">${esc(link)}</div></div><button class="btn-gold btn-sm" data-url="${esc(link)}" onclick="copiarTexto(this.dataset.url)">Copiar</button></div>`;
+      }).join("");
+      const hist = (datosResumen && datosResumen.historial) || [];
+      document.getElementById("timelineHistorial").innerHTML = hist.length ? hist.map(h => {
+        const hc = h.conteos || {};
+        return `<div class="tl-item"><div class="tl-icon">⚡</div><div class="tl-body"><div class="tl-title"><span>${esc(h.nombreLista)}</span><span style="color:var(--muted); font-size:11px;">${esc(h.fecha||"")}</span></div><div class="tl-meta">Activos: ${hc.activos||0} · Nuevos: +${hc.agregados||0} · Caídos: -${hc.eliminados||0}</div></div></div>`;
+      }).join("") : `<div class="empty-state">Sin historial aún.</div>`;
+    }
+    async function seleccionarLista(id, abrirVista, q) {
+      idActual = id; limiteFilas = 150;
+      if (abrirVista) cambiarVista("lista"); else renderizarNavegacion();
+      const l = listas.find(x => x.id === id); if (!l) return;
+      const c = l.conteos || {}, m3uUrl = urlAbs(`./${l.archivoM3U || (l.id + ".m3u")}`);
+      document.getElementById("tituloLista").textContent = l.nombre;
+      document.getElementById("metaLista").textContent = `${l.actualizadoEn || "—"} · ${c.activos || 0} activos`;
+      document.getElementById("btnDescargarLink").href = m3uUrl; document.getElementById("urlListaM3U").value = m3uUrl;
+      document.getElementById("kpiTotal").textContent = c.total||0; document.getElementById("kpiActivos").textContent = c.activos||0;
+      document.getElementById("kpiAgregados").textContent = c.agregados||0; document.getElementById("kpiRecuperados").textContent = c.recuperados||0;
+      document.getElementById("kpiEliminados").textContent = c.eliminados||0;
+      const s = l.stats || {};
+      document.getElementById("techBreakdown").innerHTML = `<div class="stat-row"><span>HTTPS / HTTP</span><strong>${s.https||0} / ${s.http||0}</strong></div><div class="stat-row"><span>HLS / Stream</span><strong>${s.hls||0} / ${s.continuo||0}</strong></div><div class="stat-row"><span>Geo-blocked</span><strong>${s.geoBlocked||0}</strong></div>`;
+      document.getElementById("topGruposChips").innerHTML = (s.topGrupos||[]).map(g => `<span class="chip" data-g="${esc(g.nombre)}" onclick="document.getElementById('filtroGrupo').value=this.dataset.g;renderizarCanales()">${esc(g.nombre)} (${g.total})</span>`).join("");
+      document.getElementById("errorBreakdown").innerHTML = (s.errores||[]).map(e => `<div class="stat-row"><span>${esc(e.tipo)}</span><strong class="c-red">${e.total}</strong></div>`).join("") || `<div class="empty-state">Sin errores.</div>`;
+      try {
+        const r = await fetch(`./data/detalle_${encodeURIComponent(id)}.json${q || ("?t="+Date.now())}`, { cache: "no-store" });
+        detalleActual = r.ok ? await r.json() : { activos: [], agregados: [], recuperados: [], eliminados: [] };
+      } catch (e) { detalleActual = { activos: [], agregados: [], recuperados: [], eliminados: [] }; }
+      poblarGrupos(); renderizarCanales();
+    }
+    function cambiarPestana(n) {
+      pestana = n; limiteFilas = 150;
+      ["activos","agregados","recuperados","eliminados"].forEach(t => document.getElementById("tab-"+t).classList.toggle("active", t===n));
+      poblarGrupos(); renderizarCanales();
+    }
+    function poblarGrupos() {
+      const sel = document.getElementById("filtroGrupo"), filas = detalleActual[pestana] || [];
+      const gs = [...new Set(filas.map(f => f.grupo || "Sin grupo"))].sort();
+      sel.innerHTML = `<option value="">Todos (${gs.length})</option>` + gs.map(g => `<option value="${esc(g)}">${esc(g)}</option>`).join("");
+    }
+    function renderizarCanales() {
+      const q = document.getElementById("buscador").value.trim().toLowerCase(), grp = document.getElementById("filtroGrupo").value;
+      const filtradas = (detalleActual[pestana] || []).filter(f => (!grp || (f.grupo||"Sin grupo")===grp) && (!q || `${f.nombre} ${f.grupo} ${f.url} ${f.motivo}`.toLowerCase().includes(q)));
+      const tbody = document.getElementById("tbodyCanales"), mCards = document.getElementById("mobileCards"), pag = document.getElementById("paginacionInfo");
+      if (!filtradas.length) { tbody.innerHTML = `<tr><td colspan="5" class="empty-state">Sin canales.</td></tr>`; mCards.innerHTML = `<div class="empty-state">Sin canales.</div>`; pag.innerHTML = ""; return; }
+      const visibles = filtradas.slice(0, limiteFilas);
+      const cls = pestana==="eliminados"?"pill-err":(pestana==="recuperados"?"pill-purp":(pestana==="agregados"?"pill-info":"pill-ok"));
+      tbody.innerHTML = visibles.map(f => `<tr><td><strong>${esc(f.nombre)}</strong></td><td>${esc(f.grupo)}</td><td><span class="pill ${cls}">${esc(f.motivo)}</span></td><td class="url-cell">${esc(f.url)}</td><td><button class="btn-sec btn-sm" data-url="${esc(f.url)}" onclick="copiarTexto(this.dataset.url)">Copiar</button></td></tr>`).join("");
+      mCards.innerHTML = visibles.map(f => `<div class="m-ch-card"><div class="m-ch-top"><span class="m-ch-name">${esc(f.nombre)}</span><span class="pill ${cls}">${esc(f.motivo)}</span></div><div class="m-ch-url">${esc(f.url)}</div><div class="m-ch-foot"><span style="font-size:11px;color:var(--muted);">${esc(f.grupo)}</span><button class="btn-sec btn-sm" data-url="${esc(f.url)}" onclick="copiarTexto(this.dataset.url)">Copiar</button></div></div>`).join("");
+      pag.innerHTML = filtradas.length > limiteFilas ? `<span>Mostrando ${visibles.length} de ${filtradas.length}</span><button class="btn-sec btn-sm" onclick="limiteFilas+=200;renderizarCanales()">+200 más</button>` : `<span>Total: ${filtradas.length}</span>`;
+    }
+    cargarResumen();
+  </script>
+</body>
+</html>
+
