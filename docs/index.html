@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#090c10">
+  <title>IPTV Control Center 360°</title>
+  <style>
+    :root {
+      --bg: #090c10;
+      --surface: #111620;
+      --surface-2: #171e2c;
+      --surface-3: #1e2738;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --text: #f1f5f9;
+      --muted: #8b9bb4;
+      --gold: #f5b932;
+      --gold-glow: rgba(245, 185, 50, 0.18);
+      --green: #10b981;
+      --green-bg: rgba(16, 185, 129, 0.14);
+      --blue: #38bdf8;
+      --blue-bg: rgba(56, 189, 248, 0.14);
+      --purple: #a855f7;
+      --purple-bg: rgba(168, 85, 247, 0.14);
+      --red: #f43f5e;
+      --red-bg: rgba(244, 63, 94, 0.14);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #131b2e 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      overflow-x: hidden;
+    }
+
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.45); opacity: 0.55; }
+    }
+
+    .anim-in { animation: fadeSlideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .delay-1 { animation-delay: 0.05s; }
+    .delay-2 { animation-delay: 0.10s; }
+    .delay-3 { animation-delay: 0.15s; }
+
+    .sidebar {
+      width: 290px;
+      background: rgba(17, 22, 32, 0.92);
+      backdrop-filter: blur(16px);
+      border-right: 1px solid var(--border);
+      padding: 22px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      flex-shrink: 0;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .brand { display: flex; align-items: center; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+    .brand-logo {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--gold), #d97706);
+      color: #090c10; display: grid; place-items: center;
+      font-weight: 900; font-size: 16px;
+      box-shadow: 0 6px 20px rgba(245, 185, 50, 0.28);
+    }
+    .brand h1 { font-size: 16px; font-weight: 800; }
+    .brand span { font-size: 11px; color: var(--muted); display: block; margin-top: 1px; }
+
+    .nav-mode {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
+      background: var(--bg); padding: 4px; border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .mode-btn {
+      padding: 8px 10px; border-radius: 7px; border: none;
+      background: transparent; color: var(--muted);
+      font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .mode-btn.active { background: var(--surface-3); color: var(--gold); }
+
+    .sec-title {
+      font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--muted); font-weight: 700;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+
+    .list-nav { display: flex; flex-direction: column; gap: 8px; overflow-y: auto; flex: 1; }
+    .list-card-nav {
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: 12px; padding: 12px; cursor: pointer;
+      transition: all 0.2s; position: relative; overflow: hidden;
+    }
+    .list-card-nav:hover { border-color: var(--border-strong); transform: translateX(2px); }
+    .list-card-nav.active {
+      border-color: var(--gold);
+      background: linear-gradient(135deg, rgba(245, 185, 50, 0.12), rgba(17, 22, 32, 0.9));
+    }
+    .list-card-nav.active::before {
+      content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--gold);
+    }
+    .lcn-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+    .lcn-name { font-weight: 700; font-size: 14px; }
+    .lcn-pill { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: var(--green-bg); color: var(--green); font-weight: 700; }
+    .lcn-bar { height: 4px; background: var(--bg); border-radius: 999px; overflow: hidden; margin-top: 8px; }
+    .lcn-bar-fill { height: 100%; background: var(--green); transition: width 0.5s ease; }
+    .lcn-meta { font-size: 11px; color: var(--muted); margin-top: 6px; display: flex; justify-content: space-between; }
+
+    input[type="text"], select {
+      background: var(--bg); color: var(--text);
+      border: 1px solid var(--border-strong); border-radius: 10px;
+      padding: 10px 12px; font-size: 13px; width: 100%; outline: none;
+    }
+    input[type="text"]:focus, select:focus { border-color: var(--gold); }
+
+    button {
+      border: none; border-radius: 10px; padding: 10px 14px;
+      font-size: 13px; font-weight: 700; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      min-height: 40px; transition: transform 0.12s ease;
+    }
+    button:active { transform: scale(0.97); }
+    .btn-gold { background: var(--gold); color: #090c10; box-shadow: 0 4px 14px var(--gold-glow); }
+    .btn-sec { background: var(--surface-3); color: var(--text); border: 1px solid var(--border-strong); }
+    .btn-sm { padding: 6px 10px; font-size: 12px; min-height: 32px; border-radius: 8px; }
+
+    .main {
+      flex: 1; padding: 24px 28px 40px;
+      max-width: 1360px; margin: 0 auto; width: 100%;
+      display: flex; flex-direction: column; gap: 20px;
+    }
+
+    .mobile-header, .mobile-pills, .bottom-nav { display: none; }
+
+    .card {
+      background: rgba(17, 22, 32, 0.88);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    .hero-360 {
+      display: grid; grid-template-columns: 190px 1fr; gap: 22px; align-items: center;
+      background: linear-gradient(135deg, #151d2e 0%, #101520 100%);
+      border: 1px solid rgba(245, 185, 50, 0.22);
+    }
+    .gauge-box { position: relative; width: 165px; height: 165px; margin: 0 auto; display: grid; place-items: center; }
+    .gauge-svg { transform: rotate(-90deg); width: 165px; height: 165px; }
+    .gauge-bg { fill: none; stroke: var(--surface-3); stroke-width: 12; }
+    .gauge-fg {
+      fill: none; stroke: var(--green); stroke-width: 12;
+      stroke-linecap: round; stroke-dasharray: 440; stroke-dashoffset: 440;
+      transition: stroke-dashoffset 1s cubic-bezier(0.16, 1, 0.3, 1), stroke 0.4s;
+    }
+    .gauge-center { position: absolute; text-align: center; }
+    .gauge-pct { font-size: 30px; font-weight: 900; }
+    .gauge-lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; }
+
+    .hero-info h2 { font-size: 22px; font-weight: 800; margin-bottom: 6px; }
+    .hero-info p { color: var(--muted); font-size: 13px; line-height: 1.5; margin-bottom: 14px; }
+    .trig-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 11px; padding: 5px 10px; border-radius: 999px;
+      background: var(--surface-3); border: 1px solid var(--border); color: var(--text);
+    }
+    .dot-live { width: 7px; height: 7px; border-radius: 50%; background: var(--green); animation: pulseDot 1.8s infinite; }
+
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 12px; }
+    .kpi-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 15px 16px; }
+    .kpi-top { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+    .kpi-val { font-size: 28px; font-weight: 800; margin-top: 6px; }
+    .kpi-sub { font-size: 11px; color: var(--muted); margin-top: 3px; }
+    .c-green { color: var(--green); } .c-blue { color: var(--blue); }
+    .c-purple { color: var(--purple); } .c-red { color: var(--red); }
+
+    .grid-2 { display: grid; grid-template-columns: 1.25fr 1fr; gap: 16px; }
+    .grid-equal { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+    .comp-item {
+      padding: 12px; border-radius: 10px; background: var(--surface-2);
+      border: 1px solid var(--border); margin-top: 10px; cursor: pointer;
+    }
+    .comp-item:hover { border-color: var(--gold); }
+    .comp-head { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 7px; }
+    .comp-bar { height: 8px; border-radius: 999px; background: var(--red-bg); overflow: hidden; }
+    .comp-bar-ok { background: linear-gradient(90deg, var(--green), #34d399); height: 100%; transition: width 0.6s ease; }
+    .comp-foot { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: 6px; }
+
+    .quick-link-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 10px 12px; border-radius: 10px; background: var(--surface-2);
+      border: 1px solid var(--border); margin-top: 8px;
+    }
+    .ql-info { min-width: 0; flex: 1; }
+    .ql-name { font-weight: 700; font-size: 13px; }
+    .ql-url { font-family: monospace; font-size: 11px; color: var(--blue); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+    .timeline { display: flex; flex-direction: column; gap: 10px; max-height: 360px; overflow-y: auto; margin-top: 10px; }
+    .tl-item { display: flex; gap: 12px; padding: 10px 12px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--border); font-size: 12px; }
+    .tl-icon { width: 30px; height: 30px; border-radius: 8px; flex-shrink: 0; display: grid; place-items: center; background: var(--gold-glow); color: var(--gold); }
+    .tl-body { flex: 1; }
+    .tl-title { font-weight: 700; font-size: 13px; display: flex; justify-content: space-between; gap: 8px; }
+    .tl-meta { color: var(--muted); margin-top: 3px; }
+
+    .chip-wrap { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+    .chip { font-size: 12px; padding: 5px 10px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); color: var(--text); cursor: pointer; }
+    .chip:hover { border-color: var(--gold); color: var(--gold); }
+    .stat-row { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
+    .stat-row:last-child { border-bottom: none; }
+
+    .toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+    .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .tab-btn { background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); padding: 8px 13px; font-size: 12px; }
+    .tab-btn.active { background: var(--gold); color: #090c10; border-color: var(--gold); }
+    .filters { display: flex; gap: 8px; flex-wrap: wrap; flex: 1; justify-content: flex-end; }
+    .filters input { max-width: 240px; }
+    .filters select { max-width: 190px; }
+
+    .table-wrap { overflow-x: auto; max-height: 520px; overflow-y: auto; border: 1px solid var(--border); border-radius: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    thead th {
+      position: sticky; top: 0; background: var(--surface-2); z-index: 2;
+      text-align: left; padding: 11px 12px; font-size: 11px; text-transform: uppercase;
+      color: var(--muted); border-bottom: 1px solid var(--border);
+    }
+    tbody td { padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    .url-cell { max-width: 300px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: monospace; font-size: 12px; color: var(--muted); }
+
+    .mobile-cards { display: none; flex-direction: column; gap: 8px; }
+    .m-ch-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 11px 12px; }
+    .m-ch-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .m-ch-name { font-weight: 700; font-size: 14px; }
+    .m-ch-url { font-family: monospace; font-size: 11px; color: var(--muted); word-break: break-all; margin-top: 6px; }
+    .m-ch-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; gap: 8px; }
+
+    .pill { font-size: 11px; padding: 3px 8px; border-radius: 999px; font-weight: 700; display: inline-block; }
+    .pill-ok { background: var(--green-bg); color: var(--green); }
+    .pill-err { background: var(--red-bg); color: var(--red); }
+    .pill-info { background: var(--blue-bg); color: var(--blue); }
+    .pill-purp { background: var(--purple-bg); color: var(--purple); }
+
+    .empty-state { text-align: center; padding: 36px 16px; color: var(--muted); font-size: 13px; }
+
+    .toast {
+      position: fixed; bottom: 24px; right: 24px; z-index: 9999;
+      background: var(--surface-3); color: var(--text);
+      border: 1px solid var(--gold); border-radius: 12px;
+      padding: 12px 16px; font-size: 13px; font-weight: 600;
+      transform: translateY(120%); opacity: 0; transition: all 0.25s;
+    }
+    .toast.show { transform: translateY(0); opacity: 1; }
+
+    @media (max-width: 900px) {
+      body { flex-direction: column; padding-bottom: 74px; }
+      .sidebar { display: none; }
+      .mobile-header {
+        display: flex; justify-content: space-between; align-items: center;
+        padding: 14px 16px; background: rgba(17, 22, 32, 0.95);
+        border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 50;
+      }
+      .mobile-pills {
+        display: flex; gap: 8px; overflow-x: auto; padding: 10px 16px;
+        background: var(--bg); border-bottom: 1px solid var(--border);
+        scrollbar-width: none;
+      }
+      .mobile-pills::-webkit-scrollbar { display: none; }
+      .m-pill {
+        white-space: nowrap; padding: 7px 13px; border-radius: 999px;
+        background: var(--surface-2); border: 1px solid var(--border);
+        color: var(--muted); font-size: 12px; font-weight: 700; cursor: pointer;
+      }
+      .m-pill.active { background: var(--gold); color: #090c10; border-color: var(--gold); }
+      .main { padding: 16px 14px 24px; gap: 14px; }
+      .hero-360 { grid-template-columns: 1fr; text-align: center; gap: 14px; }
+      .grid-2, .grid-equal { grid-template-columns: 1fr; }
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .filters { width: 100%; justify-content: stretch; }
+      .filters input, .filters select { max-width: none; flex: 1; }
+      .table-wrap { display: none; }
+      .mobile-cards { display: flex; }
+      .bottom-nav {
+        display: grid; grid-template-columns: repeat(2, 1fr);
+        position: fixed; bottom: 0; left: 0; right: 0; z-index: 60;
+        background: rgba(17, 22, 32, 0.96); border-top: 1px solid var(--border);
+        padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+      }
+      .bnav-btn { background: transparent; color: var(--muted); flex-direction: column; gap: 3px; font-size: 11px; padding: 6px; min-height: 46px; }
+      .bnav-btn.active { color: var(--gold); }
+      .toast { bottom: 80px; right: 14px; left: 14px; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="mobile-header">
+    <div style="display:flex; align-items:center; gap:10px;">
+      <div class="brand-logo" style="width:32px; height:32px; font-size:13px;">TV</div>
+      <div>
+        <div style="font-weight:800; font-size:15px;">IPTV Control 360°</div>
+        <div style="font-size:11px; color:var(--muted);" id="mobileSub">Cargando...</div>
+      </div>
+    </div>
+    <button class="btn-sec btn-sm" onclick="cargarResumen()">↻ Recargar</button>
+  </header>
+
+  <div class="mobile-pills" id="mobilePills"></div>
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo">360°</div>
+      <div>
+        <h1>IPTV Control</h1>
+        <span>GitHub Actions + Python</span>
+      </div>
+    </div>
+
+    <div class="nav-mode">
+      <button class="mode-btn active" id="modeBtn360" onclick="cambiarVista('360')">Vista 360°</button>
+      <button class="mode-btn" id="modeBtnLista" onclick="cambiarVista('lista')">Por Lista</button>
+    </div>
+
+    <div class="sec-title">
+      <span>Tus Listas</span>
+      <span id="sidebarTotalCount" style="color:var(--gold);">0</span>
+    </div>
+    <div id="listNav" class="list-nav"></div>
+
+    <button class="btn-sec" onclick="cargarResumen()">↻ Actualizar datos</button>
+  </aside>
+
+  <main class="main">
+    <section id="vista360" style="display:flex; flex-direction:column; gap:18px;">
+      <div class="card hero-360 anim-in">
+        <div class="gauge-box">
+          <svg class="gauge-svg" viewBox="0 0 160 160">
+            <circle class="gauge-bg" cx="80" cy="80" r="70"></circle>
+            <circle class="gauge-fg" id="gaugeCircle" cx="80" cy="80" r="70"></circle>
+          </svg>
+          <div class="gauge-center">
+            <div class="gauge-pct" id="gaugePct">0%</div>
+            <div class="gauge-lbl">Salud Global</div>
+          </div>
+        </div>
+        <div class="hero-info">
+          <h2>Estado 360° de tus Listas IPTV</h2>
+          <p id="heroResumenTexto">Cargando reporte generado por GitHub Actions...</p>
+          <span class="trig-pill"><span class="dot-live"></span><span id="badgeSync">Actualización semanal automática (Dom 2:00 AM)</span></span>
+        </div>
+      </div>
+
+      <div class="kpi-grid anim-in delay-1">
+        <div class="kpi-card"><div class="kpi-top"><span>Canales Monitoreados</span><span>📡</span></div><div class="kpi-val" id="gTotal">0</div><div class="kpi-sub" id="gListasCount">0 listas</div></div>
+        <div class="kpi-card"><div class="kpi-top"><span>Activos en Vivo</span><span>✅</span></div><div class="kpi-val c-green" id="gActivos">0</div><div class="kpi-sub">Listos para tu app</div></div>
+        <div class="kpi-card"><div class="kpi-top"><span>Nuevos Agregados</span><span>✨</span></div><div class="kpi-val c-blue" id="gAgregados">0</div><div class="kpi-sub">En última corrida</div></div>
+        <div class="kpi-card"><div class="kpi-top"><span>Recuperados</span><span>🔄</span></div><div class="kpi-val c-purple" id="gRecuperados">0</div><div class="kpi-sub">Volvieron a funcionar</div></div>
+        <div class="kpi-card"><div class="kpi-top"><span>Caídos / Eliminados</span><span>⚠️</span></div><div class="kpi-val c-red" id="gEliminados">0</div><div class="kpi-sub">Descartados</div></div>
+      </div>
+
+      <div class="grid-2 anim-in delay-2">
+        <div class="card">
+          <div class="sec-title"><span>División y Salud por Lista (toca para abrir)</span></div>
+          <div id="comparativaListas"></div>
+        </div>
+        <div class="card">
+          <div class="sec-title"><span>Enlaces Cortos .m3u para tu App</span></div>
+          <div id="enlacesRapidos360"></div>
+        </div>
+      </div>
+
+      <div class="card anim-in delay-3">
+        <div class="sec-title"><span>Bitácora de Ejecuciones</span></div>
+        <div class="timeline" id="timelineHistorial"></div>
+      </div>
+    </section>
+
+    <section id="vistaLista" style="display:none; flex-direction:column; gap:18px;">
+      <div class="card anim-in">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px;">
+          <div>
+            <h2 id="tituloLista" style="font-size:23px; font-weight:800;">Lista</h2>
+            <p id="metaLista" style="font-size:13px; color:var(--muted); margin-top:4px;"></p>
+          </div>
+          <a id="btnDescargarLink" download style="text-decoration:none;">
+            <button class="btn-sec">⬇ Descargar .m3u</button>
+          </a>
+        </div>
+
+        <div style="margin-top:14px; padding-top:14px; border-top:1px solid var(--border);">
+  
