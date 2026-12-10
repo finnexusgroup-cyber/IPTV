@@ -1,5 +1,288 @@
 {
-  "ultimaActualizacion": "10/12/2026 12:18",
-  "listas": [],
-  "historial": []
+  "ultimaActualizacion": "10/12/2026 14:35",
+  "listas": [
+    {
+      "id": "colombia",
+      "nombre": "Colombia",
+      "fuente": "https://iptv-org.github.io/iptv/countries/co.m3u",
+      "archivoM3U": "colombia.m3u",
+      "actualizadoEn": "10/12/2026 14:34",
+      "conteos": {
+        "total": 186,
+        "activos": 130,
+        "agregados": 130,
+        "recuperados": 0,
+        "eliminados": 56
+      },
+      "stats": {
+        "https": 67,
+        "http": 63,
+        "hls": 130,
+        "continuo": 0,
+        "geoBlocked": 1,
+        "not247": 8,
+        "topGrupos": [
+          {
+            "nombre": "General",
+            "total": 46
+          },
+          {
+            "nombre": "Entertainment",
+            "total": 13
+          },
+          {
+            "nombre": "Religious",
+            "total": 13
+          },
+          {
+            "nombre": "Music",
+            "total": 12
+          },
+          {
+            "nombre": "Sports",
+            "total": 7
+          },
+          {
+            "nombre": "News",
+            "total": 5
+          },
+          {
+            "nombre": "Undefined",
+            "total": 5
+          },
+          {
+            "nombre": "Movies",
+            "total": 4
+          }
+        ],
+        "errores": [
+          {
+            "tipo": "Bloqueado / 403 / HTML",
+            "total": 20
+          },
+          {
+            "tipo": "No encontrado (404)",
+            "total": 16
+          },
+          {
+            "tipo": "Timeout / Sin respuesta",
+            "total": 12
+          },
+          {
+            "tipo": "Error de conexión",
+            "total": 7
+          },
+          {
+            "tipo": "Dominio caído (DNS)",
+            "total": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "frances",
+      "nombre": "TV en Francés",
+      "fuente": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+      "archivoM3U": "frances.m3u",
+      "actualizadoEn": "10/12/2026 14:34",
+      "conteos": {
+        "total": 228,
+        "activos": 181,
+        "agregados": 181,
+        "recuperados": 0,
+        "eliminados": 47
+      },
+      "stats": {
+        "https": 172,
+        "http": 9,
+        "hls": 181,
+        "continuo": 0,
+        "geoBlocked": 3,
+        "not247": 3,
+        "topGrupos": [
+          {
+            "nombre": "Music",
+            "total": 22
+          },
+          {
+            "nombre": "General",
+            "total": 22
+          },
+          {
+            "nombre": "Movies",
+            "total": 20
+          },
+          {
+            "nombre": "Series",
+            "total": 19
+          },
+          {
+            "nombre": "Entertainment",
+            "total": 17
+          },
+          {
+            "nombre": "Undefined",
+            "total": 14
+          },
+          {
+            "nombre": "News",
+            "total": 12
+          },
+          {
+            "nombre": "Kids",
+            "total": 10
+          }
+        ],
+        "errores": [
+          {
+            "tipo": "Bloqueado / 403 / HTML",
+            "total": 18
+          },
+          {
+            "tipo": "Timeout / Sin respuesta",
+            "total": 11
+          },
+          {
+            "tipo": "No encontrado (404)",
+            "total": 6
+          },
+          {
+            "tipo": "HTTP 429",
+            "total": 4
+          },
+          {
+            "tipo": "Error de servidor (5xx)",
+            "total": 3
+          },
+          {
+            "tipo": "Dominio caído (DNS)",
+            "total": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "espanol",
+      "nombre": "TV en Español",
+      "fuente": "https://iptv-org.github.io/iptv/languages/spa.m3u",
+      "archivoM3U": "espanol.m3u",
+      "actualizadoEn": "10/12/2026 14:35",
+      "conteos": {
+        "total": 2463,
+        "activos": 1849,
+        "agregados": 1849,
+        "recuperados": 0,
+        "eliminados": 614
+      },
+      "stats": {
+        "https": 1536,
+        "http": 313,
+        "hls": 1847,
+        "continuo": 2,
+        "geoBlocked": 54,
+        "not247": 307,
+        "topGrupos": [
+          {
+            "nombre": "General",
+            "total": 654
+          },
+          {
+            "nombre": "Undefined",
+            "total": 246
+          },
+          {
+            "nombre": "Music",
+            "total": 136
+          },
+          {
+            "nombre": "Entertainment",
+            "total": 131
+          },
+          {
+            "nombre": "Religious",
+            "total": 130
+          },
+          {
+            "nombre": "News",
+            "total": 87
+          },
+          {
+            "nombre": "Movies",
+            "total": 76
+          },
+          {
+            "nombre": "Series",
+            "total": 55
+          }
+        ],
+        "errores": [
+          {
+            "tipo": "No encontrado (404)",
+            "total": 235
+          },
+          {
+            "tipo": "Bloqueado / 403 / HTML",
+            "total": 155
+          },
+          {
+            "tipo": "Timeout / Sin respuesta",
+            "total": 100
+          },
+          {
+            "tipo": "Error de conexión",
+            "total": 62
+          },
+          {
+            "tipo": "Dominio caído (DNS)",
+            "total": 36
+          },
+          {
+            "tipo": "Error de servidor (5xx)",
+            "total": 15
+          }
+        ]
+      }
+    }
+  ],
+  "historial": [
+    {
+      "idLista": "espanol",
+      "nombreLista": "TV en Español",
+      "tipoEjecucion": "Ejecución manual",
+      "fecha": "10/12/2026 14:35",
+      "conteos": {
+        "total": 2463,
+        "activos": 1849,
+        "agregados": 1849,
+        "recuperados": 0,
+        "eliminados": 614
+      }
+    },
+    {
+      "idLista": "frances",
+      "nombreLista": "TV en Francés",
+      "tipoEjecucion": "Ejecución manual",
+      "fecha": "10/12/2026 14:34",
+      "conteos": {
+        "total": 228,
+        "activos": 181,
+        "agregados": 181,
+        "recuperados": 0,
+        "eliminados": 47
+      }
+    },
+    {
+      "idLista": "colombia",
+      "nombreLista": "Colombia",
+      "tipoEjecucion": "Ejecución manual",
+      "fecha": "10/12/2026 14:34",
+      "conteos": {
+        "total": 186,
+        "activos": 130,
+        "agregados": 130,
+        "recuperados": 0,
+        "eliminados": 56
+      }
+    }
+  ]
 }
