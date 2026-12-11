@@ -7,7 +7,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from urllib.parse import urlparse
 import requests
 
-FUENTES_DIR = "fuentes"
+FUENTES_DIR = "Fuentes"
 DOCS_DIR = "docs"
 DATA_DIR = os.path.join(DOCS_DIR, "data")
 TIMEOUT = 10
