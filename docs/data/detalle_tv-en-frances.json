@@ -1170,15 +1170,7 @@
       "extinf": "#EXTINF:-1 tvg-id=\"VosgesTV.fr@SD\" tvg-logo=\"https://i.imgur.com/7y7ancc.png\" group-title=\"Undefined\",Vosges TV (576p) [Not 24/7]"
     }
   ],
-  "agregados": [
-    {
-      "nombre": "Arte Français",
-      "grupo": "Culture",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/francetv/arte.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"arte.fr@SD\" tvg-logo=\"https://i.imgur.com/ecXMjNl.png\" group-title=\"Culture\",Arte Français"
-    }
-  ],
+  "agregados": [],
   "recuperados": [],
   "eliminados": [
     {
@@ -1371,7 +1363,7 @@
       "nombre": "France 24 (1080p)",
       "grupo": "News",
       "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
-      "motivo": "Error conexión (HTTPSConnectionPool(host='pop14-ec2-ateme.tv360.vn', port=443): Max retries exceeded with url: /tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MDQyMjA0Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy8yODcvSExTX0NsZWFuX01ITF8ycy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjM5OWNmZjE2NDJiMDg1ZDkiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE3Mi4yNC4xNzMuMTk2Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiIxMzciLCJzb3VyY2VzIjpbNDk1XX0=.GYp6zPpI4aaSbtkz5nW48CokPnIgN8EcC8BXyNaYdVbCs5-1TDundCz9J-U2OQK17eL08jVl1WIRYdJN2a65-A==/live/eds/287/HLS_Clean_MHL_2s/index.m3u8?screen=MHL&uid=64230292 (Caused by NewConnectionError(\"HTTPSConnection(host='pop14-ec2-ateme.tv360.vn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))"
+      "motivo": "Error conexión (HTTPSConnectionPool(host='pop14-ec2-ateme.tv360.vn', port=443): Max retries exceeded with url: /tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MDQyNTgyIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy8yODcvSExTX0NsZWFuX01ITF8ycy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjUwZTI4ODA4YmMyYzE2NjciLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE3Mi4yNC4xNzMuMTk2Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiIxMzciLCJzb3VyY2VzIjpbNDk1XX0=.Pnz_dc7lMgDh_is4CZchnP1n0Sa8zr9L9SxXr17554T37IXvUk46mtIs-uZqEnBX8tONxjaXCCS6YYdQyZGGMg==/live/eds/287/HLS_Clean_MHL_2s/index.m3u8?screen=MHL&uid=64230292 (Caused by NewConnectionError(\"HTTPSConnection(host='pop14-ec2-ateme.tv360.vn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))"
     },
     {
       "nombre": "France 24 Ⓨ",

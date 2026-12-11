@@ -421,6 +421,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"MarsellaTV.co@SD\" tvg-logo=\"https://i.imgur.com/wwYOa00.png\" group-title=\"General\",Marsella TV"
     },
     {
+      "nombre": "Panche Television",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
+    },
+    {
       "nombre": "RCN HD2 (1080p)",
       "grupo": "General",
       "url": "http://181.78.14.26:4000/play/a07m/index.m3u8",
@@ -956,18 +963,11 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Disney Jr. Latin America North HD (1080p)",
-      "grupo": "Animation;Kids",
-      "url": "http://181.78.14.26:4000/play/a073/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"DisneyJrLatinAmerica.ar@NorthHD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg\" group-title=\"Animation;Kids\",Disney Jr. Latin America North HD (1080p)"
-    },
-    {
-      "nombre": "Enlace Television (1080p)",
+      "nombre": "Panche Television",
       "grupo": "General",
-      "url": "http://181.78.12.119:16123/play/ch33/index.m3u8",
+      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"EnlaceTelevision.co@SD\" tvg-logo=\"https://cdn.colombia.com/canales/enlace-television-3301.jpg\" group-title=\"General\",Enlace Television (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
     }
   ],
   "eliminados": [
@@ -1143,12 +1143,6 @@
       "nombre": "Ondambiental TV (360p)",
       "grupo": "Culture;Music",
       "url": "https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Panche Television",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {

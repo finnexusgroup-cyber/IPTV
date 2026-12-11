@@ -1,30 +1,30 @@
 {
-  "ultimaActualizacion": "11/12/2026 14:21",
+  "ultimaActualizacion": "11/12/2026 14:28",
   "listas": [
     {
       "id": "colombia",
       "nombre": "Colombia",
       "fuente": "Fuentes/Colombia",
       "archivoM3U": "colombia.m3u",
-      "actualizadoEn": "11/12/2026 14:22",
+      "actualizadoEn": "11/12/2026 14:28",
       "conteos": {
         "total": 184,
-        "activos": 136,
+        "activos": 137,
         "agregados": 0,
-        "recuperados": 2,
-        "eliminados": 48
+        "recuperados": 1,
+        "eliminados": 47
       },
       "stats": {
-        "https": 66,
+        "https": 67,
         "http": 70,
-        "hls": 133,
+        "hls": 134,
         "continuo": 3,
         "geoBlocked": 1,
         "not247": 8,
         "topGrupos": [
           {
             "nombre": "General",
-            "total": 45
+            "total": 46
           },
           {
             "nombre": "Music",
@@ -74,7 +74,7 @@
         "errores": [
           {
             "tipo": "Bloqueado / 403 / HTML",
-            "total": 21
+            "total": 20
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
@@ -112,21 +112,21 @@
       "nombre": "TV en Español",
       "fuente": "Fuentes/TV en Español",
       "archivoM3U": "tv-en-espanol.m3u",
-      "actualizadoEn": "11/12/2026 14:23",
+      "actualizadoEn": "11/12/2026 14:29",
       "conteos": {
         "total": 2484,
         "activos": 1850,
         "agregados": 0,
-        "recuperados": 27,
+        "recuperados": 6,
         "eliminados": 634
       },
       "stats": {
-        "https": 1523,
-        "http": 327,
+        "https": 1524,
+        "http": 326,
         "hls": 1829,
         "continuo": 21,
-        "geoBlocked": 49,
-        "not247": 302,
+        "geoBlocked": 50,
+        "not247": 304,
         "topGrupos": [
           {
             "nombre": "General",
@@ -134,19 +134,19 @@
           },
           {
             "nombre": "Undefined",
-            "total": 244
+            "total": 243
           },
           {
             "nombre": "Music",
-            "total": 141
+            "total": 142
           },
           {
             "nombre": "Entertainment",
-            "total": 132
+            "total": 131
           },
           {
             "nombre": "Religious",
-            "total": 129
+            "total": 130
           },
           {
             "nombre": "News",
@@ -211,11 +211,11 @@
             "total": 3
           },
           {
-            "tipo": "Error conexión (503)",
+            "tipo": "Error conexión (502)",
             "total": 2
           },
           {
-            "tipo": "Error conexión (502)",
+            "tipo": "Error conexión (503)",
             "total": 2
           },
           {
@@ -295,10 +295,6 @@
             "total": 1
           },
           {
-            "tipo": "Error conexión (HTTPConnectionPool(host='audiotvserver.net', port=1935): Max retries exceeded with url: /livemedia/cholusat/playlist.m3u8 (Caused by NameResolutionError(\"HTTPConnection(host='audiotvserver.net', port=1935): Failed to resolve 'audiotvserver.net' ([Errno -3] Temporary failure in name resolution)\")))",
-            "total": 1
-          },
-          {
             "tipo": "Error conexión (HTTPSConnectionPool(host='s2.tvdatta.com', port=3858): Max retries exceeded with url: /live/gm7digitallive.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='s2.tvdatta.com', port=3858): Failed to establish a new connection: [Errno 111] Connection refused\")))",
             "total": 1
           },
@@ -308,6 +304,10 @@
           },
           {
             "tipo": "Error conexión (HTTPSConnectionPool(host='cdn.streamhispanatv.net', port=3126): Max retries exceeded with url: /live/genesistvlive.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='cdn.streamhispanatv.net', port=3126): Failed to establish a new connection: [Errno 111] Connection refused\")))",
+            "total": 1
+          },
+          {
+            "tipo": "Error conexión (HTTPConnectionPool(host='audiotvserver.net', port=1935): Max retries exceeded with url: /livemedia/cholusat/playlist.m3u8 (Caused by NameResolutionError(\"HTTPConnection(host='audiotvserver.net', port=1935): Failed to resolve 'audiotvserver.net' ([Errno -3] Temporary failure in name resolution)\")))",
             "total": 1
           },
           {
@@ -410,11 +410,11 @@
       "nombre": "TV en Francés",
       "fuente": "Fuentes/TV en Francés",
       "archivoM3U": "tv-en-frances.m3u",
-      "actualizadoEn": "11/12/2026 14:23",
+      "actualizadoEn": "11/12/2026 14:29",
       "conteos": {
         "total": 263,
         "activos": 167,
-        "agregados": 1,
+        "agregados": 0,
         "recuperados": 0,
         "eliminados": 96
       },
@@ -517,7 +517,7 @@
             "total": 1
           },
           {
-            "tipo": "Error conexión (HTTPSConnectionPool(host='pop14-ec2-ateme.tv360.vn', port=443): Max retries exceeded with url: /tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MDQyMjA0Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy8yODcvSExTX0NsZWFuX01ITF8ycy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjM5OWNmZjE2NDJiMDg1ZDkiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE3Mi4yNC4xNzMuMTk2Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiIxMzciLCJzb3VyY2VzIjpbNDk1XX0=.GYp6zPpI4aaSbtkz5nW48CokPnIgN8EcC8BXyNaYdVbCs5-1TDundCz9J-U2OQK17eL08jVl1WIRYdJN2a65-A==/live/eds/287/HLS_Clean_MHL_2s/index.m3u8?screen=MHL&uid=64230292 (Caused by NewConnectionError(\"HTTPSConnection(host='pop14-ec2-ateme.tv360.vn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))",
+            "tipo": "Error conexión (HTTPSConnectionPool(host='pop14-ec2-ateme.tv360.vn', port=443): Max retries exceeded with url: /tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MDQyNTgyIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy8yODcvSExTX0NsZWFuX01ITF8ycy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjUwZTI4ODA4YmMyYzE2NjciLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE3Mi4yNC4xNzMuMTk2Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiIxMzciLCJzb3VyY2VzIjpbNDk1XX0=.Pnz_dc7lMgDh_is4CZchnP1n0Sa8zr9L9SxXr17554T37IXvUk46mtIs-uZqEnBX8tONxjaXCCS6YYdQyZGGMg==/live/eds/287/HLS_Clean_MHL_2s/index.m3u8?screen=MHL&uid=64230292 (Caused by NewConnectionError(\"HTTPSConnection(host='pop14-ec2-ateme.tv360.vn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))",
             "total": 1
           }
         ]
@@ -525,6 +525,42 @@
     }
   ],
   "historial": [
+    {
+      "nombreLista": "Colombia",
+      "fecha": "11/12/2026 14:28",
+      "tipoEjecucion": "Ejecución manual",
+      "conteos": {
+        "total": 184,
+        "activos": 137,
+        "agregados": 0,
+        "recuperados": 1,
+        "eliminados": 47
+      }
+    },
+    {
+      "nombreLista": "TV en Español",
+      "fecha": "11/12/2026 14:29",
+      "tipoEjecucion": "Ejecución manual",
+      "conteos": {
+        "total": 2484,
+        "activos": 1850,
+        "agregados": 0,
+        "recuperados": 6,
+        "eliminados": 634
+      }
+    },
+    {
+      "nombreLista": "TV en Francés",
+      "fecha": "11/12/2026 14:29",
+      "tipoEjecucion": "Ejecución manual",
+      "conteos": {
+        "total": 263,
+        "activos": 167,
+        "agregados": 0,
+        "recuperados": 0,
+        "eliminados": 96
+      }
+    },
     {
       "nombreLista": "Colombia",
       "fecha": "11/12/2026 14:22",
