@@ -572,7 +572,7 @@
         return `<div class="comp-item" data-id="${esc(l.id)}" onclick="seleccionarLista(this.dataset.id, true)">
           <div class="comp-head"><strong>${esc(l.nombre)}</strong><span style="color:var(--green); font-weight:700;">${a} / ${t} (${p}%)</span></div>
           <div class="comp-bar"><div class="comp-bar-ok" style="width:${p}%"></div></div>
-          <div class="comp-foot"><span>+${c.agregados || 0} nuevos · ↻ ${c.recuperados \vert{}\vert{} 0} recup.</span><span>${esc(l.actualizadoEn || "")}</span></div>
+          <div class="comp-foot"><span>+${c.agregados || 0} nuevos · ↻ ${c.recuperados || 0} recup.</span><span>${esc(l.actualizadoEn || "")}</span></div>
         </div>`;
       }).join("") || `<div class="empty-state">No hay listas configuradas aún.</div>`;
 
@@ -608,7 +608,7 @@
       const c = l.conteos || {}, m3uUrl = urlAbs(`./${l.archivoM3U || (l.id + ".m3u")}`);
 
       document.getElementById("tituloLista").textContent = l.nombre;
-      document.getElementById("metaLista").textContent = `Actualizado: ${l.actualizadoEn \vert{}\vert{} "—"} · ${c.activos || 0} canales activos`;
+      document.getElementById("metaLista").textContent = `Actualizado: ${l.actualizadoEn || "—"} · ${c.activos || 0} canales activos`;
       document.getElementById("btnDescargarLink").href = m3uUrl;
       document.getElementById("urlListaM3U").value = m3uUrl;
 
@@ -620,8 +620,8 @@
 
       const s = l.stats || {};
       document.getElementById("techBreakdown").innerHTML = `
-        <div class="stat-row"><span>Protocolo HTTPS / HTTP</span><strong>${s.https \vert{}\vert{} 0} /${s.http || 0}</strong></div>
-        <div class="stat-row"><span>Formato HLS (.m3u8) / Stream</span><strong>${s.hls \vert{}\vert{} 0} /${s.continuo || 0}</strong></div>
+        <div class="stat-row"><span>Protocolo HTTPS / HTTP</span><strong>${s.https || 0} /${s.http || 0}</strong></div>
+        <div class="stat-row"><span>Formato HLS (.m3u8) / Stream</span><strong>${s.hls || 0} /${s.continuo || 0}</strong></div>
         <div class="stat-row"><span>Etiqueta [Geo-blocked]</span><strong style="color:var(--gold);">${s.geoBlocked || 0}</strong></div>
         <div class="stat-row"><span>Horario parcial [Not 24/7]</span><strong>${s.not247 || 0}</strong></div>
       `;
