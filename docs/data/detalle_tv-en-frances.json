@@ -194,7 +194,7 @@
       "grupo": "Entertainment",
       "url": "http://99.27.51.147:8080/M6/index.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"M6.fr@HD\" tvg-logo=\"https://i.imgur.com/7GVp3fW.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Entertainment\",M6 HD (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"M6.fr@HD\" tvg-logo=\"https://i.imgur.com/7GVp3fW.png\" group-title=\"Entertainment\",like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Entertainment\",M6 HD (1080p)"
     },
     {
       "nombre": "M6 SD (1080p)",
@@ -474,7 +474,7 @@
       "grupo": "Kids",
       "url": "http://99.27.51.147:8080/Gulli/index.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Gulli.fr@SD\" tvg-logo=\"https://i.imgur.com/kqYssbW.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Kids\",Gulli (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"Gulli.fr@SD\" tvg-logo=\"https://i.imgur.com/kqYssbW.png\" group-title=\"Kids\",like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Kids\",Gulli (1080p)"
     },
     {
       "nombre": "Nickelodeon (France) (720p)",
@@ -1048,7 +1048,7 @@
       "grupo": "Sports",
       "url": "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"LEquipe.fr@SD\" tvg-logo=\"https://i.imgur.com/t35zhM9.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36\" group-title=\"Sports\",L'Equipe (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"LEquipe.fr@SD\" tvg-logo=\"https://i.imgur.com/t35zhM9.png\" group-title=\"Sports\",like Gecko) Chrome/133.0.0.0 Safari/537.36\" group-title=\"Sports\",L'Equipe (1080p)"
     },
     {
       "nombre": "MGG TV",
@@ -1338,7 +1338,7 @@
       "nombre": "France 24 (1080p)",
       "grupo": "News",
       "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
-      "motivo": "Error conexión (HTTPSConnectionPool(host='pop14-ec2-ateme.tv360.vn', port=443): Max retries exceeded with url: /tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MDM1MzAwIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy8yODcvSExTX0NsZWFuX01ITF8ycy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjM1NjM2OGY5YzQzZjBlY2IiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE3Mi4yNC4xNzMuMTk2Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiIxMzciLCJzb3VyY2VzIjpbNDk1XX0=.sk-TUkHPaPqb-T5nxOIE0BC67wcUqvR8kKt1htrXMcMEf5gOVJv1lVhpjbNKxbs36CYvlcbS3uXnavrWTbZOUQ==/live/eds/287/HLS_Clean_MHL_2s/index.m3u8?screen=MHL&uid=64230292 (Caused by NewConnectionError(\"HTTPSConnection(host='pop14-ec2-ateme.tv360.vn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))"
+      "motivo": "Error conexión (HTTPSConnectionPool(host='pop14-ec2-ateme.tv360.vn', port=443): Max retries exceeded with url: /tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MDM4NTcwIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy8yODcvSExTX0NsZWFuX01ITF8ycy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImFjMmYxNTMzYmM4YTdmNzAiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE3Mi4yNC4xNzMuMTk2Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiIxMzciLCJzb3VyY2VzIjpbNDk1XX0=.APlnIfJqsuc2Tajhi-_jdUCcjzygoYZ_9xSBqWEVNF2VKPGXNLUJsIQdcw2XzICCfoXuQgbIQe0W2_l8-IBsUg==/live/eds/287/HLS_Clean_MHL_2s/index.m3u8?screen=MHL&uid=64230292 (Caused by NewConnectionError(\"HTTPSConnection(host='pop14-ec2-ateme.tv360.vn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))"
     },
     {
       "nombre": "France 24 Ⓨ",
@@ -1495,6 +1495,12 @@
       "grupo": "Music",
       "url": "https://test.946985.filegear-sg.me/proxy/a23981548880f405",
       "motivo": "Dominio caído / DNS"
+    },
+    {
+      "nombre": "PRUEBA CANALES TXT",
+      "grupo": "General",
+      "url": "https://example.com/prueba.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Public Sénat",
