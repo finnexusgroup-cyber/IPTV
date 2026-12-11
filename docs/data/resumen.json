@@ -1,30 +1,30 @@
 {
-  "ultimaActualizacion": "11/12/2026 13:21",
+  "ultimaActualizacion": "11/12/2026 14:10",
   "listas": [
     {
       "id": "colombia",
       "nombre": "Colombia",
       "fuente": "Fuentes/Colombia",
       "archivoM3U": "colombia.m3u",
-      "actualizadoEn": "11/12/2026 13:21",
+      "actualizadoEn": "11/12/2026 14:10",
       "conteos": {
         "total": 184,
         "activos": 134,
         "agregados": 0,
-        "recuperados": 0,
+        "recuperados": 1,
         "eliminados": 50
       },
       "stats": {
-        "https": 65,
-        "http": 69,
+        "https": 66,
+        "http": 68,
         "hls": 131,
         "continuo": 3,
-        "geoBlocked": 0,
+        "geoBlocked": 1,
         "not247": 8,
         "topGrupos": [
           {
             "nombre": "General",
-            "total": 45
+            "total": 44
           },
           {
             "nombre": "Music",
@@ -74,7 +74,7 @@
         "errores": [
           {
             "tipo": "Bloqueado / 403 / HTML",
-            "total": 22
+            "total": 21
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
@@ -82,7 +82,7 @@
           },
           {
             "tipo": "No encontrado (404)",
-            "total": 8
+            "total": 9
           },
           {
             "tipo": "Error SSL / Certificado",
@@ -112,45 +112,45 @@
       "nombre": "TV en Español",
       "fuente": "Fuentes/TV en Español",
       "archivoM3U": "tv-en-espanol.m3u",
-      "actualizadoEn": "11/12/2026 13:22",
+      "actualizadoEn": "11/12/2026 14:12",
       "conteos": {
-        "total": 2479,
-        "activos": 1847,
+        "total": 2484,
+        "activos": 1829,
         "agregados": 0,
-        "recuperados": 24,
-        "eliminados": 632
+        "recuperados": 9,
+        "eliminados": 655
       },
       "stats": {
-        "https": 1522,
-        "http": 325,
-        "hls": 1826,
+        "https": 1506,
+        "http": 323,
+        "hls": 1808,
         "continuo": 21,
-        "geoBlocked": 49,
-        "not247": 305,
+        "geoBlocked": 48,
+        "not247": 299,
         "topGrupos": [
           {
             "nombre": "General",
-            "total": 650
+            "total": 648
           },
           {
             "nombre": "Undefined",
-            "total": 244
+            "total": 240
           },
           {
             "nombre": "Music",
-            "total": 143
+            "total": 141
           },
           {
             "nombre": "Entertainment",
-            "total": 132
+            "total": 131
           },
           {
             "nombre": "Religious",
-            "total": 130
+            "total": 129
           },
           {
             "nombre": "News",
-            "total": 85
+            "total": 83
           },
           {
             "nombre": "Movies",
@@ -166,25 +166,25 @@
           },
           {
             "nombre": "Kids",
-            "total": 31
+            "total": 30
           },
           {
             "nombre": "Legislative",
-            "total": 27
+            "total": 26
           },
           {
-            "nombre": "Education",
+            "nombre": "Culture",
             "total": 21
           }
         ],
         "errores": [
           {
             "tipo": "No encontrado (404)",
-            "total": 212
+            "total": 216
           },
           {
             "tipo": "Bloqueado / 403 / HTML",
-            "total": 170
+            "total": 176
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
@@ -203,20 +203,24 @@
             "total": 4
           },
           {
+            "tipo": "Error conexión (500)",
+            "total": 4
+          },
+          {
             "tipo": "Error conexión (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
             "total": 3
           },
           {
-            "tipo": "Error conexión (500)",
-            "total": 3
-          },
-          {
             "tipo": "Error conexión (503)",
-            "total": 2
+            "total": 3
           },
           {
             "tipo": "Error conexión (502)",
             "total": 2
+          },
+          {
+            "tipo": "Error conexión (HTTPConnectionPool(host='138.59.227.20', port=8000): Max retries exceeded with url: /play/a05u/index.m3u8 (Caused by NewConnectionError(\"HTTPConnection(host='138.59.227.20', port=8000): Failed to establish a new connection: [Errno 113] No route to host\")))",
+            "total": 1
           },
           {
             "tipo": "Error conexión (400)",
@@ -235,6 +239,10 @@
             "total": 1
           },
           {
+            "tipo": "Error conexión (HTTPSConnectionPool(host='mp.panelchs.com', port=1936): Max retries exceeded with url: /8028/ngrp:8028_all/playlist.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='mp.panelchs.com', port=1936): Failed to establish a new connection: [Errno 111] Connection refused\")))",
+            "total": 1
+          },
+          {
             "tipo": "Error conexión (HTTPSConnectionPool(host='acceso.mediosdecostarica.com', port=3606): Max retries exceeded with url: /hybrid/play.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='acceso.mediosdecostarica.com', port=3606): Failed to establish a new connection: [Errno 111] Connection refused\")))",
             "total": 1
           },
@@ -243,7 +251,19 @@
             "total": 1
           },
           {
+            "tipo": "Error conexión (HTTPSConnectionPool(host='vdo.tecnoservix.stream', port=3007): Max retries exceeded with url: /live/canal15zamoranolive.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='vdo.tecnoservix.stream', port=3007): Failed to establish a new connection: [Errno 111] Connection refused\")))",
+            "total": 1
+          },
+          {
             "tipo": "Error conexión (429)",
+            "total": 1
+          },
+          {
+            "tipo": "Error conexión (HTTPConnectionPool(host='cpd.bailen.tv', port=8080): Max retries exceeded with url: /Playlist_CANAL_24H/playlist.m3u8 (Caused by NewConnectionError(\"HTTPConnection(host='cpd.bailen.tv', port=8080): Failed to establish a new connection: [Errno 113] No route to host\")))",
+            "total": 1
+          },
+          {
+            "tipo": "Error conexión (HTTPSConnectionPool(host='live.canal27.tv', port=3633): Max retries exceeded with url: /live/canal27live.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='live.canal27.tv', port=3633): Failed to establish a new connection: [Errno 113] No route to host\")))",
             "total": 1
           },
           {
@@ -267,6 +287,10 @@
             "total": 1
           },
           {
+            "tipo": "Error conexión (HTTPConnectionPool(host='179.1.196.222', port=9000): Max retries exceeded with url: /play/a02y/index.m3u8 (Caused by NewConnectionError(\"HTTPConnection(host='179.1.196.222', port=9000): Failed to establish a new connection: [Errno 113] No route to host\")))",
+            "total": 1
+          },
+          {
             "tipo": "Error conexión (HTTPSConnectionPool(host='op-group1-swiftservehd-1.dens.tv', port=443): Max retries exceeded with url: /h/h250/index.m3u8 (Caused by NameResolutionError(\"HTTPSConnection(host='op-group1-swiftservehd-1.dens.tv', port=443): Failed to resolve 'op-group1-swiftservehd-1.dens.tv' ([Errno -5] No address associated with hostname)\")))",
             "total": 1
           },
@@ -287,7 +311,7 @@
             "total": 1
           },
           {
-            "tipo": "Error conexión (('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
+            "tipo": "Error conexión (HTTPConnectionPool(host='138.59.227.20', port=8000): Max retries exceeded with url: /play/a05s/index.m3u8 (Caused by NewConnectionError(\"HTTPConnection(host='138.59.227.20', port=8000): Failed to establish a new connection: [Errno 113] No route to host\")))",
             "total": 1
           },
           {
@@ -299,11 +323,7 @@
             "total": 1
           },
           {
-            "tipo": "Error conexión (HTTPConnectionPool(host='audiotvserver.net', port=1935): Max retries exceeded with url: /livemedia/cholusat/playlist.m3u8 (Caused by NameResolutionError(\"HTTPConnection(host='audiotvserver.net', port=1935): Failed to resolve 'audiotvserver.net' ([Errno -3] Temporary failure in name resolution)\")))",
-            "total": 1
-          },
-          {
-            "tipo": "Error conexión (HTTPConnectionPool(host='158.172.155.130', port=8000): Max retries exceeded with url: /play/a0e7/index.m3u8 (Caused by NewConnectionError(\"HTTPConnection(host='158.172.155.130', port=8000): Failed to establish a new connection: [Errno 111] Connection refused\")))",
+            "tipo": "Error conexión (HTTPSConnectionPool(host='streamtv.intervenhosting.net', port=3179): Max retries exceeded with url: /live/globaltvlive.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='streamtv.intervenhosting.net', port=3179): Failed to establish a new connection: [Errno 111] Connection refused\")))",
             "total": 1
           },
           {
@@ -311,11 +331,15 @@
             "total": 1
           },
           {
-            "tipo": "Error conexión (HTTPSConnectionPool(host='streamtv.intervenhosting.net', port=3179): Max retries exceeded with url: /live/globaltvlive.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='streamtv.intervenhosting.net', port=3179): Failed to establish a new connection: [Errno 111] Connection refused\")))",
+            "tipo": "Error conexión (HTTPConnectionPool(host='audiotvserver.net', port=1935): Max retries exceeded with url: /livemedia/cholusat/playlist.m3u8 (Caused by NameResolutionError(\"HTTPConnection(host='audiotvserver.net', port=1935): Failed to resolve 'audiotvserver.net' ([Errno -3] Temporary failure in name resolution)\")))",
             "total": 1
           },
           {
             "tipo": "Error conexión (HTTPSConnectionPool(host='cdn.streamhispanatv.net', port=3126): Max retries exceeded with url: /live/genesistvlive.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='cdn.streamhispanatv.net', port=3126): Failed to establish a new connection: [Errno 111] Connection refused\")))",
+            "total": 1
+          },
+          {
+            "tipo": "Error conexión (HTTPConnectionPool(host='138.59.227.20', port=8000): Max retries exceeded with url: /play/a085/index.m3u8 (Caused by NewConnectionError(\"HTTPConnection(host='138.59.227.20', port=8000): Failed to establish a new connection: [Errno 113] No route to host\")))",
             "total": 1
           },
           {
@@ -327,11 +351,23 @@
             "total": 1
           },
           {
+            "tipo": "Error conexión (HTTPSConnectionPool(host='mp.panelchs.com', port=1936): Max retries exceeded with url: /8038/8038/playlist.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='mp.panelchs.com', port=1936): Failed to establish a new connection: [Errno 111] Connection refused\")))",
+            "total": 1
+          },
+          {
             "tipo": "Error conexión (HTTPSConnectionPool(host='cdn.streamhispanatv.net', port=3482): Max retries exceeded with url: /live/knal4gtlive.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='cdn.streamhispanatv.net', port=3482): Failed to establish a new connection: [Errno 111] Connection refused\")))",
             "total": 1
           },
           {
             "tipo": "Error conexión (HTTPSConnectionPool(host='cdn4.streamgato.us', port=3595): Max retries exceeded with url: /live/litoralhdlive.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='cdn4.streamgato.us', port=3595): Failed to establish a new connection: [Errno 111] Connection refused\")))",
+            "total": 1
+          },
+          {
+            "tipo": "Error conexión (HTTPSConnectionPool(host='mp.panelchs.com', port=1936): Max retries exceeded with url: /8044/8044/playlist.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='mp.panelchs.com', port=1936): Failed to establish a new connection: [Errno 111] Connection refused\")))",
+            "total": 1
+          },
+          {
+            "tipo": "Error conexión (HTTPSConnectionPool(host='multicanal.streamseguro.com', port=5443): Max retries exceeded with url: /LiveApp/streams/streaming.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='multicanal.streamseguro.com', port=5443): Failed to establish a new connection: [Errno 113] No route to host\")))",
             "total": 1
           },
           {
@@ -343,11 +379,15 @@
             "total": 1
           },
           {
+            "tipo": "Error conexión (HTTPConnectionPool(host='138.59.227.20', port=8000): Max retries exceeded with url: /play/a05t/index.m3u8 (Caused by NewConnectionError(\"HTTPConnection(host='138.59.227.20', port=8000): Failed to establish a new connection: [Errno 113] No route to host\")))",
+            "total": 1
+          },
+          {
             "tipo": "Error conexión (HTTPSConnectionPool(host='omegaingenieria.com', port=19360): Max retries exceeded with url: /CRisolTVdigital-Live_abr/CRisolTVdigital-Live_abr.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='omegaingenieria.com', port=19360): Failed to establish a new connection: [Errno 111] Connection refused\")))",
             "total": 1
           },
           {
-            "tipo": "Error conexión (HTTPConnectionPool(host='45.232.210.1', port=8029): Max retries exceeded with url: /play/a00s/index.m3u8 (Caused by NewConnectionError(\"HTTPConnection(host='45.232.210.1', port=8029): Failed to establish a new connection: [Errno 111] Connection refused\")))",
+            "tipo": "Error conexión (HTTPConnectionPool(host='190.211.140.91', port=8081): Max retries exceeded with url: /SVTranscoder/SOLTVabr.stream/playlist.m3u8 (Caused by NewConnectionError(\"HTTPConnection(host='190.211.140.91', port=8081): Failed to establish a new connection: [Errno 113] No route to host\")))",
             "total": 1
           },
           {
@@ -391,11 +431,11 @@
             "total": 1
           },
           {
-            "tipo": "Error conexión (HTTPSConnectionPool(host='cloud37.ecuatel.com', port=443): Max retries exceeded with url: /vostv/live/manifest.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='cloud37.ecuatel.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")))",
+            "tipo": "Error conexión (HTTPSConnectionPool(host='d3q93l5bumjyoq.cloudfront.net', port=443): Max retries exceeded with url: /index.m3u8 (Caused by NameResolutionError(\"HTTPSConnection(host='d3q93l5bumjyoq.cloudfront.net', port=443): Failed to resolve 'd3q93l5bumjyoq.cloudfront.net' ([Errno -5] No address associated with hostname)\")))",
             "total": 1
           },
           {
-            "tipo": "Error conexión (HTTPSConnectionPool(host='d3q93l5bumjyoq.cloudfront.net', port=443): Max retries exceeded with url: /index.m3u8 (Caused by NameResolutionError(\"HTTPSConnection(host='d3q93l5bumjyoq.cloudfront.net', port=443): Failed to resolve 'd3q93l5bumjyoq.cloudfront.net' ([Errno -5] No address associated with hostname)\")))",
+            "tipo": "Error conexión (HTTPSConnectionPool(host='cloud37.ecuatel.com', port=443): Max retries exceeded with url: /vostv/live/manifest.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='cloud37.ecuatel.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")))",
             "total": 1
           },
           {
@@ -404,6 +444,10 @@
           },
           {
             "tipo": "Error conexión (HTTPSConnectionPool(host='streaming.utn.edu.ec', port=443): Max retries exceeded with url: /hls/canal1.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='streaming.utn.edu.ec', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))",
+            "total": 1
+          },
+          {
+            "tipo": "Error conexión (HTTPSConnectionPool(host='www.uvatvhd.com', port=443): Max retries exceeded with url: /hls.php?file=live.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='www.uvatvhd.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))",
             "total": 1
           },
           {
@@ -418,7 +462,7 @@
       "nombre": "TV en Francés",
       "fuente": "Fuentes/TV en Francés",
       "archivoM3U": "tv-en-frances.m3u",
-      "actualizadoEn": "11/12/2026 13:23",
+      "actualizadoEn": "11/12/2026 14:12",
       "conteos": {
         "total": 260,
         "activos": 166,
@@ -486,7 +530,7 @@
         "errores": [
           {
             "tipo": "Bloqueado / 403 / HTML",
-            "total": 59
+            "total": 60
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
@@ -523,16 +567,48 @@
           {
             "tipo": "Error conexión (503)",
             "total": 1
-          },
-          {
-            "tipo": "Error conexión (HTTPSConnectionPool(host='pop14-ec2-ateme.tv360.vn', port=443): Max retries exceeded with url: /tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MDM4NTcwIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy8yODcvSExTX0NsZWFuX01ITF8ycy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImFjMmYxNTMzYmM4YTdmNzAiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE3Mi4yNC4xNzMuMTk2Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiIxMzciLCJzb3VyY2VzIjpbNDk1XX0=.APlnIfJqsuc2Tajhi-_jdUCcjzygoYZ_9xSBqWEVNF2VKPGXNLUJsIQdcw2XzICCfoXuQgbIQe0W2_l8-IBsUg==/live/eds/287/HLS_Clean_MHL_2s/index.m3u8?screen=MHL&uid=64230292 (Caused by NewConnectionError(\"HTTPSConnection(host='pop14-ec2-ateme.tv360.vn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))",
-            "total": 1
           }
         ]
       }
     }
   ],
   "historial": [
+    {
+      "nombreLista": "Colombia",
+      "fecha": "11/12/2026 14:10",
+      "tipoEjecucion": "Cambio en fuentes",
+      "conteos": {
+        "total": 184,
+        "activos": 134,
+        "agregados": 0,
+        "recuperados": 1,
+        "eliminados": 50
+      }
+    },
+    {
+      "nombreLista": "TV en Español",
+      "fecha": "11/12/2026 14:12",
+      "tipoEjecucion": "Cambio en fuentes",
+      "conteos": {
+        "total": 2484,
+        "activos": 1829,
+        "agregados": 0,
+        "recuperados": 9,
+        "eliminados": 655
+      }
+    },
+    {
+      "nombreLista": "TV en Francés",
+      "fecha": "11/12/2026 14:12",
+      "tipoEjecucion": "Cambio en fuentes",
+      "conteos": {
+        "total": 260,
+        "activos": 166,
+        "agregados": 0,
+        "recuperados": 0,
+        "eliminados": 94
+      }
+    },
     {
       "nombreLista": "Colombia",
       "fecha": "11/12/2026 13:21",
