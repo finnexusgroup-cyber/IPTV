@@ -50,13 +50,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"FoodNetworkLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png\" group-title=\"Cooking\",Food Network Latin America (1080p)"
     },
     {
-      "nombre": "Origen Channel (1080p) [Geo-blocked]",
-      "grupo": "Culture",
-      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
-    },
-    {
       "nombre": "Raizal TV (1080p)",
       "grupo": "Culture",
       "url": "http://190.60.41.52:25000/play/a03f/index.m3u8",
@@ -939,85 +932,7 @@
       "extinf": "#EXTINF:-1 tvg-id=\"USANetworkLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png\" group-title=\"Undefined\",USA Network Latin America (1080p)"
     }
   ],
-  "agregados": [
-    {
-      "nombre": "Canal 55 Telemorisco TV (1080p)",
-      "grupo": "General",
-      "url": "https://canal.mediaserver.com.co/live/telemorisco.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"Canal55TelemoriscoTV.co@SD\" tvg-logo=\"https://i.imgur.com/9BwZyhM.jpg\" group-title=\"General\",Canal 55 Telemorisco TV (1080p)"
-    },
-    {
-      "nombre": "Caracol TV (1080p)",
-      "grupo": "General",
-      "url": "http://38.211.118.56:50002/play/a0gq/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"CaracolTV.co@SD\" tvg-logo=\"https://i.imgur.com/WbfdJbk.png\" group-title=\"General\",Caracol TV (1080p)"
-    },
-    {
-      "nombre": "Memorias del Corazon (1080p)",
-      "grupo": "Music",
-      "url": "http://190.60.41.52:25000/play/a051/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"MemoriasdelCorazon.co@SD\" tvg-logo=\"https://i.imgur.com/sVLDzzM.png\" group-title=\"Music\",Memorias del Corazon (1080p)"
-    },
-    {
-      "nombre": "Memorias TV Series (1080p)",
-      "grupo": "Series",
-      "url": "http://190.60.41.52:25000/play/a053/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"MemoriasTVSeries.co@SD\" tvg-logo=\"https://i.imgur.com/ohCSMhY.png\" group-title=\"Series\",Memorias TV Series (1080p)"
-    },
-    {
-      "nombre": "Memorias TV Toons (1080p)",
-      "grupo": "Kids",
-      "url": "http://190.60.41.52:25000/play/a054/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"MemoriasTVToons.co@SD\" tvg-logo=\"https://i.imgur.com/2fiiNCz.png\" group-title=\"Kids\",Memorias TV Toons (1080p)"
-    },
-    {
-      "nombre": "Memorias TV Tropical (1080p)",
-      "grupo": "Music",
-      "url": "http://190.60.41.52:25000/play/a055/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"MemoriasTVTropical.co@SD\" tvg-logo=\"https://i.imgur.com/Y9GFDcV.png\" group-title=\"Music\",Memorias TV Tropical (1080p)"
-    },
-    {
-      "nombre": "Radionica (720p)",
-      "grupo": "Music",
-      "url": "https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"Radionica.co@SD\" tvg-logo=\"https://i.imgur.com/fMThEZ2.png\" group-title=\"Music\",Radionica (720p)"
-    },
-    {
-      "nombre": "Raizal TV (1080p)",
-      "grupo": "Culture",
-      "url": "http://190.60.41.52:25000/play/a03f/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"RaizalTV.co@SD\" tvg-logo=\"https://i.imgur.com/qWNSxq8.png\" group-title=\"Culture\",Raizal TV (1080p)"
-    },
-    {
-      "nombre": "TDI Colombia (1080p)",
-      "grupo": "General",
-      "url": "https://live.amelbatv.co:81/tdicolombiatv/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"TDIColombia.co@SD\" tvg-logo=\"https://i.imgur.com/svNeBNv.png\" group-title=\"General\",TDI Colombia (1080p)"
-    },
-    {
-      "nombre": "Tele San Jacinto (720p)",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"TeleSanJacinto.co@SD\" tvg-logo=\"https://i.imgur.com/t8aT4eT.png\" group-title=\"General\",Tele San Jacinto (720p)"
-    },
-    {
-      "nombre": "TV Ipiales (720p)",
-      "grupo": "Religious",
-      "url": "https://server.asilivehd.com/live/tvipiale.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"TVIpiales.co@SD\" tvg-logo=\"https://i.imgur.com/ONkLzdn.jpg\" group-title=\"Religious\",TV Ipiales (720p)"
-    }
-  ],
+  "agregados": [],
   "recuperados": [],
   "eliminados": [
     {
@@ -1198,6 +1113,12 @@
       "nombre": "Ondambiental TV (360p)",
       "grupo": "Culture;Music",
       "url": "https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Origen Channel (1080p) [Geo-blocked]",
+      "grupo": "Culture",
+      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
