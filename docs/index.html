@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#090c10">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -35,7 +35,7 @@
 
     html {
       width: 100%; max-width: 100%; overflow-x: hidden;
-      touch-action: manipulation; -webkit-text-size-adjust: 100%;
+      touch-action: pan-x pan-y; -webkit-text-size-adjust: 100%;
     }
 
     body {
@@ -440,6 +440,8 @@
   <div class="toast" id="toast"></div>
   <!-- === FIN PARTE 2 === -->
   <script>
+    document.addEventListener("gesturestart", e => e.preventDefault(), { passive: false });
+
     let datosResumen = null;
     let listas = [];
     let vistaActual = "360";
