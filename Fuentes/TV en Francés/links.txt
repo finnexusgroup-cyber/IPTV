@@ -1,1 +1,2 @@
 https://iptv-org.github.io/iptv/countries/fr.m3u
+https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_france.m3u8
