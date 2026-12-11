@@ -22,6 +22,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"DisneyJrLatinAmerica.ar@North\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg\" group-title=\"Animation;Kids\",Disney Jr. Latin America (1080p)"
     },
     {
+      "nombre": "Disney Jr. Latin America North HD (1080p)",
+      "grupo": "Animation;Kids",
+      "url": "http://181.78.14.26:4000/play/a073/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"DisneyJrLatinAmerica.ar@NorthHD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg\" group-title=\"Animation;Kids\",Disney Jr. Latin America North HD (1080p)"
+    },
+    {
       "nombre": "Tooncast (1080p)",
       "grupo": "Animation;Kids",
       "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8",
@@ -384,6 +391,13 @@
       "url": "https://live.amelbatv.co:81/cnctulualive/index.fmp4.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CNCTulua.co@SD\" tvg-logo=\"https://i.imgur.com/NCzpcqm.png\" group-title=\"General\",CNC Tulua (1080p)"
+    },
+    {
+      "nombre": "Enlace Television (1080p)",
+      "grupo": "General",
+      "url": "http://181.78.12.119:16123/play/ch33/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"EnlaceTelevision.co@SD\" tvg-logo=\"https://cdn.colombia.com/canales/enlace-television-3301.jpg\" group-title=\"General\",Enlace Television (1080p)"
     },
     {
       "nombre": "Huila TV (1080p)",
@@ -942,11 +956,18 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Origen Channel (1080p) [Geo-blocked]",
-      "grupo": "Culture",
-      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
+      "nombre": "Disney Jr. Latin America North HD (1080p)",
+      "grupo": "Animation;Kids",
+      "url": "http://181.78.14.26:4000/play/a073/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
+      "extinf": "#EXTINF:-1 tvg-id=\"DisneyJrLatinAmerica.ar@NorthHD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg\" group-title=\"Animation;Kids\",Disney Jr. Latin America North HD (1080p)"
+    },
+    {
+      "nombre": "Enlace Television (1080p)",
+      "grupo": "General",
+      "url": "http://181.78.12.119:16123/play/ch33/index.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"EnlaceTelevision.co@SD\" tvg-logo=\"https://cdn.colombia.com/canales/enlace-television-3301.jpg\" group-title=\"General\",Enlace Television (1080p)"
     }
   ],
   "eliminados": [
@@ -1035,12 +1056,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Disney Jr. Latin America North HD (1080p)",
-      "grupo": "Animation;Kids",
-      "url": "http://181.78.14.26:4000/play/a073/index.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "DSports (1080p)",
       "grupo": "Sports",
       "url": "http://38.187.7.252:8000/play/a03d/index.m3u8",
@@ -1057,12 +1072,6 @@
       "grupo": "General",
       "url": "https://edge.teveo.net/live/AeABskqaIsX1WZKZS3r45zTVRuvVFlIj3DyBnnUwbuU4zTF2AeO8WR7LUmMWN1uQvJ40x8117Npbd9NnklFPpzNXIENSbFHRowiangOw2pQiIc6lmg/playlist.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Enlace Television (1080p)",
-      "grupo": "General",
-      "url": "http://181.78.12.119:16123/play/ch33/index.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "ESPN 3 Latin America (1080p)",
