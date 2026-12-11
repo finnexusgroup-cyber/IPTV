@@ -1,329 +1,312 @@
-import json
 import os
 import re
+import json
+import unicodedata
+from datetime import datetime, timezone, timedelta
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timedelta, timezone
+from urllib.parse import urlparse
 import requests
-import urllib3
 
-urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+FUENTES_DIR = "fuentes"
+DOCS_DIR = "docs"
+DATA_DIR = os.path.join(DOCS_DIR, "data")
+TIMEOUT = 10
+MAX_WORKERS = 35
+HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) IPTV-Validator/2.0"}
 
-DIR_DOCS = "docs"
-DIR_DATA = os.path.join(DIR_DOCS, "data")
-os.makedirs(DIR_DATA, exist_ok=True)
 
-HILOS = 30
-TIMEOUT = (4, 5)  # 4s conexión, 5s lectura
-TZ_CO = timezone(timedelta(hours=-5))
+def slugify(texto):
+    norm = unicodedata.normalize("NFD", texto).encode("ascii", "ignore").decode("utf-8")
+    slug = re.sub(r"[^a-zA-Z0-9]+", "-", norm.lower()).strip("-")
+    return slug or "lista"
 
 
 def ahora_colombia():
-    return datetime.now(TZ_CO).strftime("%d/%m/%Y %H:%M")
+    tz = timezone(timedelta(hours=-5))
+    return datetime.now(tz).strftime("%d/%m/%Y %H:%M")
 
 
-def leer_json(ruta, defecto):
-    if not os.path.exists(ruta):
-        return defecto
-    try:
-        with open(ruta, "r", encoding="utf-8") as f:
-            return json.load(f)
-    except Exception:
-        return defecto
-
-
-def guardar_json(ruta, datos):
-    with open(ruta, "w", encoding="utf-8") as f:
-        json.dump(datos, f, ensure_ascii=False, indent=2)
-
-
-def obtener_contenido_fuente(cfg):
-    if cfg.get("archivo") and os.path.exists(cfg["archivo"]):
-        with open(cfg["archivo"], "r", encoding="utf-8", errors="ignore") as f:
-            return f.read()
-    url = cfg.get("url", "").strip()
-    if not url:
-        raise ValueError("La lista no tiene 'url' ni 'archivo' configurado.")
-    resp = requests.get(
-        url,
-        headers={"User-Agent": "Mozilla/5.0"},
-        timeout=20,
-        verify=False,
-    )
-    resp.raise_for_status()
-    return resp.text
-
-
-def parsear_m3u(texto):
-    entradas = []
-    extinf_actual = None
-    ua_actual = "VLC/3.0.20"
-
-    for raw in texto.splitlines():
-        linea = raw.strip()
-        if not linea or linea == "#EXTM3U":
-            continue
-        if linea.startswith("#EXTINF:"):
-            extinf_actual = linea
-            m_ua = re.search(r'http-user-agent="([^"]+)"', linea, re.I)
-            ua_actual = m_ua.group(1) if m_ua else "VLC/3.0.20"
-        elif linea.startswith("#EXTVLCOPT:http-user-agent="):
-            ua_actual = linea.split("=", 1)[1].strip()
-        elif not linea.startswith("#") and extinf_actual:
-            nombre = extinf_actual.split(",")[-1].strip() or "Canal"
-            m_grp = re.search(r'group-title="([^"]*)"', extinf_actual, re.I)
-            grupo = m_grp.group(1).strip() if m_grp and m_grp.group(1).strip() else "Sin grupo"
-            entradas.append({
-                "extinf": extinf_actual,
-                "nombre": nombre,
-                "grupo": grupo,
-                "url": linea,
-                "ua": ua_actual,
-            })
-            extinf_actual = None
-    return entradas
-
-
-def es_stream_continuo(url):
-    u = url.lower()
-    if ".m3u8" in u or ".m3u" in u:
-        return False
-    return u.endswith((".ts", ".mp4", ".mp3")) or "/udp/" in u
-
-
-def probar_canal(item):
-    url = item["url"]
-    if not re.match(r"^https?://", url, re.I):
-        return {**item, "ok": False, "motivo": "URL inválida"}
-
-    try:
-        r = requests.get(
-            url,
-            headers={"User-Agent": item.get("ua") or "VLC/3.0.20"},
-            stream=True,
-            timeout=TIMEOUT,
-            allow_redirects=True,
-            verify=False,
-        )
-        code = r.status_code
-        if code != 200:
-            r.close()
-            return {**item, "ok": False, "motivo": f"HTTP {code}"}
-
-        primeros = b""
-        for chunk in r.iter_content(chunk_size=256):
-            if chunk:
-                primeros = chunk
-                break
-        r.close()
-
-        if not primeros:
-            return {**item, "ok": False, "motivo": "Respuesta vacía"}
-
-        muestra = primeros.decode("utf-8", errors="ignore").strip().lower()
-        if "<html" in muestra or "<!doctype" in muestra:
-            return {**item, "ok": False, "motivo": "Bloqueado (HTML)"}
-
-        tipo = "Stream" if es_stream_continuo(url) else "HLS"
-        return {**item, "ok": True, "motivo": f"HTTP 200 ({tipo})"}
-
-    except requests.exceptions.ConnectTimeout:
-        return {**item, "ok": False, "motivo": "Timeout de conexión"}
-    except requests.exceptions.ReadTimeout:
-        return {**item, "ok": False, "motivo": "Timeout de lectura"}
-    except requests.exceptions.ConnectionError as e:
-        msg = str(e).lower()
-        if "nameresolutionerror" in msg or "failed to resolve" in msg:
-            return {**item, "ok": False, "motivo": "Dominio caído (DNS)"}
-        return {**item, "ok": False, "motivo": "Error de conexión"}
-    except Exception as e:
-        return {**item, "ok": False, "motivo": type(e).__name__}
-
-
-def calcular_estadisticas(activos, eliminados):
-    https = http = hls = continuo = geo = not247 = 0
-    mapa_grupos = {}
-    mapa_errores = {}
-
-    for a in activos:
-        u = a["url"].lower()
-        if u.startswith("https://"):
-            https += 1
-        else:
-            http += 1
-        if es_stream_continuo(u):
-            continuo += 1
-        else:
-            hls += 1
-
-        txt = f"{a['nombre']} {a.get('extinf', '')}".lower()
-        if "geo-blocked" in txt:
-            geo += 1
-        if "not 24/7" in txt:
-            not247 += 1
-
-        g = a.get("grupo") or "Sin grupo"
-        mapa_grupos[g] = mapa_grupos.get(g, 0) + 1
-
-    for e in eliminados:
-        m = e.get("motivo") or "Desconocido"
-        if "403" in m or "HTML" in m:
-            cat = "Bloqueado / 403 / HTML"
-        elif "404" in m:
-            cat = "No encontrado (404)"
-        elif re.search(r"HTTP 5\d\d", m):
-            cat = "Error de servidor (5xx)"
-        elif "DNS" in m:
-            cat = "Dominio caído (DNS)"
-        elif "Timeout" in m:
-            cat = "Timeout / Sin respuesta"
-        elif "Eliminado de la fuente" in m:
-            cat = "Quitado de la fuente"
-        else:
-            cat = m
-        mapa_errores[cat] = mapa_errores.get(cat, 0) + 1
-
-    top_grupos = [
-        {"nombre": k, "total": v}
-        for k, v in sorted(mapa_grupos.items(), key=lambda x: x[1], reverse=True)[:8]
-    ]
-    errores = [
-        {"tipo": k, "total": v}
-        for k, v in sorted(mapa_errores.items(), key=lambda x: x[1], reverse=True)[:6]
-    ]
-
+def parsear_extinf(linea_extinf, url, nombre_lista):
+    grupo_m = re.search(r'group-title="([^"]*)"', linea_extinf, re.IGNORECASE)
+    grupo = grupo_m.group(1).strip() if grupo_m and grupo_m.group(1).strip() else "General"
+    nombre = linea_extinf.split(",")[-1].strip() if "," in linea_extinf else "Canal sin nombre"
     return {
-        "https": https,
-        "http": http,
-        "hls": hls,
-        "continuo": continuo,
-        "geoBlocked": geo,
-        "not247": not247,
-        "topGrupos": top_grupos,
-        "errores": errores,
+        "nombre": nombre or "Canal sin nombre",
+        "grupo": grupo,
+        "extinf": linea_extinf.strip(),
+        "url": url.strip(),
+        "lista": nombre_lista,
     }
 
 
-def main():
-    listas_cfg = leer_json("listas.json", [])
-    resumen_previo = leer_json(os.path.join(DIR_DATA, "resumen.json"), {"listas": [], "historial": []})
-    historial = resumen_previo.get("historial", [])
-    resumen_listas = []
-    tipo_ejecucion = os.environ.get("TIPO_EJECUCION", "Automático semanal")
+def extraer_canales_de_texto(contenido, nombre_lista, permitir_sublistas=True):
+    canales = []
+    lineas = [l.strip() for l in contenido.splitlines() if l.strip()]
+    extinf_actual = None
 
-    for cfg in listas_cfg:
-        id_lista = cfg["id"]
-        nombre = cfg["nombre"]
-        print(f"\n=== Procesando: {nombre} ({id_lista}) ===")
-
-        try:
-            texto = obtener_contenido_fuente(cfg)
-            canales = parsear_m3u(texto)
-        except Exception as err:
-            print(f"Error al obtener {nombre}: {err}")
-            prev = next((l for l in resumen_previo.get("listas", []) if l["id"] == id_lista), None)
-            if prev:
-                resumen_listas.append(prev)
+    for linea in lineas:
+        if linea.startswith("#EXTM3U"):
+            continue
+        if linea.startswith("#EXTINF"):
+            extinf_actual = linea
+            continue
+        if linea.startswith("#"):
             continue
 
-        print(f"Validando {len(canales)} canales en paralelo...")
-        resultados = [None] * len(canales)
-        with ThreadPoolExecutor(max_workers=HILOS) as pool:
-            futuros = {pool.submit(probar_canal, c): i for i, c in enumerate(canales)}
-            for fut in as_completed(futuros):
-                resultados[futuros[fut]] = fut.result()
+        if linea.startswith(("http://", "https://")):
+            if extinf_actual:
+                canales.append(parsear_extinf(extinf_actual, linea, nombre_lista))
+                extinf_actual = None
+            elif permitir_sublistas:
+                sub = descargar_y_extraer(linea, nombre_lista)
+                if sub:
+                    canales.extend(sub)
+                else:
+                    canales.append({
+                        "nombre": linea.split("/")[-1][:45] or "Stream directo",
+                        "grupo": "General",
+                        "extinf": f'#EXTINF:-1 group-title="General",{linea.split("/")[-1][:45] or "Stream"}',
+                        "url": linea,
+                        "lista": nombre_lista,
+                    })
+            else:
+                canales.append({
+                    "nombre": linea.split("/")[-1][:45] or "Stream directo",
+                    "grupo": "General",
+                    "extinf": f'#EXTINF:-1 group-title="General",{linea.split("/")[-1][:45] or "Stream"}',
+                    "url": linea,
+                    "lista": nombre_lista,
+                })
+        else:
+            extinf_actual = None
 
-        ruta_previos = os.path.join(DIR_DATA, f"previos_{id_lista}.json")
-        previos = leer_json(ruta_previos, {})
-        urls_entrantes = {r["url"] for r in resultados}
+    return canales
+
+
+def descargar_y_extraer(url, nombre_lista):
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=15)
+        if r.status_code == 200 and ("#EXTM3U" in r.text[:300] or "#EXTINF" in r.text[:1000]):
+            return extraer_canales_de_texto(r.text, nombre_lista, permitir_sublistas=False)
+    except Exception:
+        pass
+    return []
+
+
+def cargar_canales_carpeta(ruta_carpeta, nombre_lista):
+    vistos = {}
+    for archivo in sorted(os.listdir(ruta_carpeta)):
+        if not archivo.lower().endswith((".txt", ".m3u", ".m3u8")):
+            continue
+        ruta_archivo = os.path.join(ruta_carpeta, archivo)
+        if not os.path.isfile(ruta_archivo):
+            continue
+        with open(ruta_archivo, "r", encoding="utf-8", errors="ignore") as f:
+            texto = f.read()
+        for ch in extraer_canales_de_texto(texto, nombre_lista, permitir_sublistas=True):
+            clave = ch["url"].strip()
+            if clave not in vistos:
+                vistos[clave] = ch
+    return list(vistos.values())
+
+
+def clasificar_error(exc_o_status):
+    s = str(exc_o_status).lower()
+    if "403" in s or "401" in s or "html" in s:
+        return "Bloqueado / 403 / HTML"
+    if "404" in s or "410" in s:
+        return "No encontrado (404)"
+    if "timeout" in s or "timed out" in s:
+        return "Tiempo agotado (Timeout)"
+    if "ssl" in s or "certificate" in s:
+        return "Error SSL / Certificado"
+    if "name or service not known" in s or "nodename" in s or "dns" in s:
+        return "Dominio caído / DNS"
+    return f"Error conexión ({exc_o_status})"
+
+
+def verificar_canal(canal):
+    url = canal["url"]
+    try:
+        with requests.get(url, headers=HEADERS, timeout=TIMEOUT, stream=True, allow_redirects=True) as r:
+            if r.status_code >= 400:
+                return False, clasificar_error(r.status_code)
+            ctype = (r.headers.get("Content-Type") or "").lower()
+            primer_bloque = b""
+            for chunk in r.iter_content(chunk_size=512):
+                if chunk:
+                    primer_bloque = chunk
+                    break
+            if "text/html" in ctype and b"#EXTM3U" not in primer_bloque:
+                return False, "Bloqueado / 403 / HTML"
+            if not primer_bloque:
+                return False, "Stream vacío"
+            return True, f"HTTP {r.status_code} OK"
+    except Exception as e:
+        return False, clasificar_error(e)
+
+
+def main():
+    os.makedirs(DATA_DIR, exist_ok=True)
+    if not os.path.isdir(FUENTES_DIR):
+        print(f"No existe la carpeta '{FUENTES_DIR}/'.")
+        return
+
+    carpetas = sorted([
+        d for d in os.listdir(FUENTES_DIR)
+        if os.path.isdir(os.path.join(FUENTES_DIR, d)) and not d.startswith(".")
+    ])
+
+    resumen_path = os.path.join(DATA_DIR, "resumen.json")
+    historial_previo = []
+    if os.path.exists(resumen_path):
+        try:
+            with open(resumen_path, "r", encoding="utf-8") as f:
+                historial_previo = json.load(f).get("historial", [])
+        except Exception:
+            historial_previo = []
+
+    listas_resumen = []
+    nuevos_eventos = []
+    fecha_global = ahora_colombia()
+    tipo_ejecucion = os.environ.get("TIPO_EJECUCION", "Automática")
+
+    for nombre_lista in carpetas:
+        list_id = slugify(nombre_lista)
+        ruta_carpeta = os.path.join(FUENTES_DIR, nombre_lista)
+        print(f"\n=== Procesando: {nombre_lista} ({list_id}) ===")
+
+        canales = cargar_canales_carpeta(ruta_carpeta, nombre_lista)
+        print(f"Validando {len(canales)} canales en paralelo...")
+
+        previos_path = os.path.join(DATA_DIR, f"previos_{list_id}.json")
+        previos = {}
+        if os.path.exists(previos_path):
+            try:
+                with open(previos_path, "r", encoding="utf-8") as f:
+                    previos = json.load(f)
+            except Exception:
+                previos = {}
 
         activos, agregados, recuperados, eliminados = [], [], [], []
-        nuevo_mapa_previos = {}
-        lineas_m3u = ["#EXTM3U\n"]
+        errores_count = {}
+        grupos_count = {}
+        https_c = http_c = hls_c = cont_c = geo_c = not247_c = 0
+        nuevo_estado_previos = {}
 
-        for r in resultados:
-            url = r["url"]
-            era_previo = url in previos
-            estaba_activo = era_previo and previos[url].get("activo") is True
+        with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
+            futuros = {executor.submit(verificar_canal, ch): ch for ch in canales}
+            for fut in as_completed(futuros):
+                ch = futuros[fut]
+                ok, motivo = fut.result()
+                url = ch["url"]
+                prev_info = previos.get(url)
 
-            reg = {
-                "nombre": r["nombre"],
-                "grupo": r["grupo"],
-                "url": url,
-                "motivo": r["motivo"],
-            }
+                if ok:
+                    item = {
+                        "nombre": ch["nombre"],
+                        "grupo": ch["grupo"],
+                        "url": url,
+                        "motivo": motivo,
+                        "extinf": ch["extinf"],
+                    }
+                    activos.append(item)
+                    nuevo_estado_previos[url] = {"activo": True, "nombre": ch["nombre"], "grupo": ch["grupo"]}
 
-            if r["ok"]:
-                activos.append({**reg, "extinf": r["extinf"]})
-                lineas_m3u.append(f"{r['extinf']}\n{url}\n")
-                if not era_previo:
-                    agregados.append({**reg, "motivo": "Nuevo canal activo"})
-                elif not estaba_activo:
-                    recuperados.append({**reg, "motivo": "Volvió a responder"})
-                nuevo_mapa_previos[url] = {"activo": True, "nombre": r["nombre"], "grupo": r["grupo"]}
-            else:
-                motivo_final = f"Dejó de funcionar ({r['motivo']})" if estaba_activo else r["motivo"]
-                eliminados.append({**reg, "motivo": motivo_final})
-                nuevo_mapa_previos[url] = {"activo": False, "nombre": r["nombre"], "grupo": r["grupo"]}
+                    if prev_info is None:
+                        agregados.append({**item, "motivo": "Nuevo canal"})
+                    elif not prev_info.get("activo", True):
+                        recuperados.append({**item, "motivo": "Recuperado"})
 
-        for url_prev, info_prev in previos.items():
-            if url_prev not in urls_entrantes:
-                eliminados.append({
-                    "nombre": info_prev.get("nombre", "Canal anterior"),
-                    "grupo": info_prev.get("grupo", "Previo"),
-                    "url": url_prev,
-                    "motivo": "Eliminado de la fuente",
-                })
+                    if url.lower().startswith("https://"):
+                        https_c += 1
+                    else:
+                        http_c += 1
+                    if ".m3u8" in url.lower():
+                        hls_c += 1
+                    else:
+                        cont_c += 1
+                    if "geo-blocked" in ch["nombre"].lower():
+                        geo_c += 1
+                    if "not 24/7" in ch["nombre"].lower():
+                        not247_c += 1
+                    grupos_count[ch["grupo"]] = grupos_count.get(ch["grupo"], 0) + 1
+                else:
+                    eliminados.append({
+                        "nombre": ch["nombre"],
+                        "grupo": ch["grupo"],
+                        "url": url,
+                        "motivo": motivo,
+                    })
+                    nuevo_estado_previos[url] = {"activo": False, "nombre": ch["nombre"], "grupo": ch["grupo"]}
+                    errores_count[motivo] = errores_count.get(motivo, 0) + 1
 
-        # Guardar archivo .m3u limpio en docs/<id>.m3u
-        with open(os.path.join(DIR_DOCS, f"{id_lista}.m3u"), "w", encoding="utf-8") as f:
-            f.write("\n".join(lineas_m3u))
+        activos.sort(key=lambda x: (x["grupo"].lower(), x["nombre"].lower()))
+        eliminados.sort(key=lambda x: x["nombre"].lower())
 
-        # Guardar detalle y estado previo
-        guardar_json(ruta_previos, nuevo_mapa_previos)
-        guardar_json(os.path.join(DIR_DATA, f"detalle_{id_lista}.json"), {
-            "activos": [{k: v for k, v in a.items() if k != "extinf"} for a in activos],
-            "agregados": agregados,
-            "recuperados": recuperados,
-            "eliminados": eliminados,
-        })
+        archivo_m3u = f"{list_id}.m3u"
+        with open(os.path.join(DOCS_DIR, archivo_m3u), "w", encoding="utf-8") as f:
+            f.write("#EXTM3U\n")
+            for ch in activos:
+                f.write(f"{ch['extinf']}\n{ch['url']}\n")
+
+        with open(os.path.join(DATA_DIR, f"detalle_{list_id}.json"), "w", encoding="utf-8") as f:
+            json.dump({
+                "activos": activos,
+                "agregados": agregados,
+                "recuperados": recuperados,
+                "eliminados": eliminados,
+            }, f, ensure_ascii=False, indent=2)
+
+        with open(previos_path, "w", encoding="utf-8") as f:
+            json.dump(nuevo_estado_previos, f, ensure_ascii=False)
 
         conteos = {
-            "total": len(resultados),
+            "total": len(canales),
             "activos": len(activos),
             "agregados": len(agregados),
             "recuperados": len(recuperados),
             "eliminados": len(eliminados),
         }
-        fecha = ahora_colombia()
-        stats = calcular_estadisticas(activos, eliminados)
+        actualizado_en = ahora_colombia()
+        top_grupos = [{"nombre": k, "total": v} for k, v in sorted(grupos_count.items(), key=lambda x: -x[1])[:12]]
+        errores_lista = [{"tipo": k, "total": v} for k, v in sorted(errores_count.items(), key=lambda x: -x[1])]
 
-        resumen_listas.append({
-            "id": id_lista,
-            "nombre": nombre,
-            "fuente": cfg.get("url") or cfg.get("archivo"),
-            "archivoM3U": f"{id_lista}.m3u",
-            "actualizadoEn": fecha,
+        listas_resumen.append({
+            "id": list_id,
+            "nombre": nombre_lista,
+            "fuente": ruta_carpeta,
+            "archivoM3U": archivo_m3u,
+            "actualizadoEn": actualizado_en,
             "conteos": conteos,
-            "stats": stats,
+            "stats": {
+                "https": https_c,
+                "http": http_c,
+                "hls": hls_c,
+                "continuo": cont_c,
+                "geoBlocked": geo_c,
+                "not247": not247_c,
+                "topGrupos": top_grupos,
+                "errores": errores_lista,
+            },
         })
 
-        historial.insert(0, {
-            "idLista": id_lista,
-            "nombreLista": nombre,
+        nuevos_eventos.append({
+            "nombreLista": nombre_lista,
+            "fecha": actualizado_en,
             "tipoEjecucion": tipo_ejecucion,
-            "fecha": fecha,
             "conteos": conteos,
         })
+        print(f"Listo {nombre_lista}: {len(activos)} activos | {len(eliminados)} caídos")
 
-        print(f"Listo {nombre}: {len(activos)} activos | {len(eliminados)} caídos")
-
-    guardar_json(os.path.join(DIR_DATA, "resumen.json"), {
-        "ultimaActualizacion": ahora_colombia(),
-        "listas": resumen_listas,
-        "historial": historial[:40],
-    })
+    historial_final = (nuevos_eventos + historial_previo)[:30]
+    with open(resumen_path, "w", encoding="utf-8") as f:
+        json.dump({
+            "ultimaActualizacion": fecha_global,
+            "listas": listas_resumen,
+            "historial": historial_final,
+        }, f, ensure_ascii=False, indent=2)
 
 
 if __name__ == "__main__":
     main()
-      
