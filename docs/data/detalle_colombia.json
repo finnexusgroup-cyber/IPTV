@@ -1087,22 +1087,7 @@
     }
   ],
   "agregados": [],
-  "recuperados": [
-    {
-      "nombre": "Los Simpson",
-      "grupo": "24/7",
-      "url": "https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_maniahd193.flv",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://imgur.com/2vMSu7w.png\" group-title=\"24/7\",Los Simpson"
-    },
-    {
-      "nombre": "Simpson Media",
-      "grupo": "24/7",
-      "url": "https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_media.flv",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://cdn.vaughnsoft.net/profile/1792284296/simpson_media.jpg\" group-title=\"24/7\",Simpson Media"
-    }
-  ],
+  "recuperados": [],
   "eliminados": [
     {
       "nombre": "Amordiscos TV | CO",

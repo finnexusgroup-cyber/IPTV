@@ -1185,15 +1185,7 @@
     }
   ],
   "agregados": [],
-  "recuperados": [
-    {
-      "nombre": "ILTV (720p)",
-      "grupo": "Undefined",
-      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ILTV.fr@SD\" tvg-logo=\"https://i.imgur.com/fVhrJHK.png\" group-title=\"Undefined\",ILTV (720p)"
-    }
-  ],
+  "recuperados": [],
   "eliminados": [
     {
       "nombre": "13eme Rue (1080p)",
@@ -1217,7 +1209,7 @@
       "nombre": "arte (France) (1080p)",
       "grupo": "Entertainment",
       "url": "http://5.180.164.197:8080/ARTEFR/index.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Arte Ⓖ",
@@ -1715,7 +1707,7 @@
       "nombre": "TZiK [Not 24/7]",
       "grupo": "Music",
       "url": "https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "ViaOccitanie (540p) [Not 24/7]",
