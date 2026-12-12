@@ -11,8 +11,10 @@ FUENTES_DIR = "Fuentes"
 DOCS_DIR = "docs"
 DATA_DIR = os.path.join(DOCS_DIR, "data")
 TIMEOUT = 10
+MOVIE_TIMEOUT = 5
 MAX_WORKERS = 35
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) IPTV-Validator/2.0"}
+VIDEO_EXTENSIONS = (".mp4", ".mkv", ".avi", ".mov")
 
 
 def slugify(texto):
@@ -126,6 +128,9 @@ def describir_fuente(fuente_id):
 
 
 def cargar_canales_carpeta(ruta_carpeta, nombre_lista):
+    if slugify(nombre_lista) == "peliculas":
+        return cargar_canales_peliculas(ruta_carpeta, nombre_lista)
+
     vistos = {}
     fuentes = {}
     for archivo in sorted(os.listdir(ruta_carpeta)):
@@ -150,6 +155,197 @@ def cargar_canales_carpeta(ruta_carpeta, nombre_lista):
             else:
                 fuente["duplicados"] += 1
     return list(vistos.values()), list(fuentes.values())
+
+
+def normalizar_url_pelicula(url):
+    return re.sub(r"\s+", "", url).rstrip("/")
+
+
+def crear_canal_pelicula(nombre, grupo, url, imagen, nombre_lista, fuente):
+    nombre = nombre.strip() or "Película sin nombre"
+    grupo = grupo.strip() or "Películas"
+    url = url.strip()
+    grupo = grupo.replace('"', "")
+    imagen = imagen.replace('"', "")
+    atributos = []
+    if imagen:
+        atributos.append(f'tvg-logo="{imagen}"')
+    atributos.append(f'group-title="{grupo}"')
+    extinf = f"#EXTINF:-1 {' '.join(atributos)},{nombre}"
+    return {
+        "nombre": nombre,
+        "grupo": grupo,
+        "extinf": extinf,
+        "url": url,
+        "lista": nombre_lista,
+        "fuente_id": fuente,
+    }
+
+
+def nombre_extinf(linea):
+    entre_comillas = False
+    for indice, caracter in enumerate(linea):
+        if caracter == '"':
+            entre_comillas = not entre_comillas
+        elif caracter == "," and not entre_comillas:
+            return linea[indice + 1:].strip()
+    return "Película sin nombre"
+
+
+def extraer_m3u_peliculas(contenido, nombre_lista, fuente):
+    canales = []
+    urls_sueltas = []
+    extinf_actual = None
+
+    for linea in contenido.splitlines():
+        linea = linea.strip()
+        if not linea:
+            continue
+        if linea.startswith("#EXTINF"):
+            extinf_actual = linea
+        elif linea.startswith("#"):
+            continue
+        elif linea.startswith(("http://", "https://")):
+            if extinf_actual:
+                grupo_match = re.search(r'group-title="([^"]*)"', extinf_actual, re.IGNORECASE)
+                imagen_match = re.search(r'tvg-logo="([^"]*)"', extinf_actual, re.IGNORECASE)
+                canales.append(crear_canal_pelicula(
+                    nombre_extinf(extinf_actual),
+                    grupo_match.group(1) if grupo_match else "Películas",
+                    linea,
+                    imagen_match.group(1) if imagen_match else "",
+                    nombre_lista,
+                    fuente,
+                ))
+                extinf_actual = None
+            else:
+                urls_sueltas.append(linea)
+    return canales, urls_sueltas
+
+
+def extraer_w3u_peliculas(contenido, nombre_lista, fuente):
+    try:
+        datos = json.loads(contenido)
+    except (json.JSONDecodeError, TypeError):
+        return []
+
+    canales = []
+
+    def recorrer(nodo, grupo_actual="", raiz=False):
+        if isinstance(nodo, list):
+            for elemento in nodo:
+                recorrer(elemento, grupo_actual)
+            return
+        if not isinstance(nodo, dict):
+            return
+
+        tiene_hijos = isinstance(nodo.get("groups"), list) or isinstance(nodo.get("stations"), list)
+        nombre_grupo = nodo.get("group") or grupo_actual
+        if tiene_hijos and not raiz:
+            nombre_grupo = nodo.get("group") or nodo.get("name") or grupo_actual
+
+        url = nodo.get("url")
+        if isinstance(url, str) and url.strip().startswith(("http://", "https://")):
+            canales.append(crear_canal_pelicula(
+                str(nodo.get("name") or ""),
+                str(nodo.get("group") or nombre_grupo or "Películas"),
+                url,
+                str(nodo.get("image") or nodo.get("tvg-logo") or ""),
+                nombre_lista,
+                fuente,
+            ))
+
+        for estacion in nodo.get("stations", []) if isinstance(nodo.get("stations"), list) else []:
+            recorrer(estacion, nombre_grupo)
+        for subgrupo in nodo.get("groups", []) if isinstance(nodo.get("groups"), list) else []:
+            recorrer(subgrupo, nombre_grupo)
+
+    recorrer(datos, raiz=True)
+    return canales
+
+
+def extraer_contenido_peliculas(contenido, nombre_lista, fuente):
+    canales_json = extraer_w3u_peliculas(contenido, nombre_lista, fuente)
+    if canales_json:
+        return canales_json, []
+    return extraer_m3u_peliculas(contenido, nombre_lista, fuente)
+
+
+def nombre_desde_url(url):
+    parsed = urlparse(url)
+    nombre = unquote(os.path.basename(parsed.path.rstrip("/")))
+    nombre = re.sub(r"\.[^.]+$", "", nombre)
+    return nombre or parsed.netloc or "Película"
+
+
+def cargar_url_pelicula(url, nombre_lista):
+    url = url.strip()
+    if not url.startswith(("http://", "https://")):
+        return []
+    parsed = urlparse(url)
+    if parsed.path.lower().rstrip("/").endswith(VIDEO_EXTENSIONS):
+        return [crear_canal_pelicula(
+            nombre_desde_url(url), "Películas", url, "", nombre_lista, url
+        )]
+    if parsed.path.lower().rstrip("/").endswith(".m3u8"):
+        return [crear_canal_pelicula(
+            nombre_desde_url(url), "Películas", url, "", nombre_lista, url
+        )]
+
+    try:
+        respuesta = requests.get(url, headers=HEADERS, timeout=15)
+        if respuesta.status_code == 200:
+            canales, urls_sueltas = extraer_contenido_peliculas(
+                respuesta.text, nombre_lista, url
+            )
+            for url_suelta in urls_sueltas:
+                canales.append(crear_canal_pelicula(
+                    nombre_desde_url(url_suelta),
+                    "Películas",
+                    url_suelta,
+                    "",
+                    nombre_lista,
+                    url,
+                ))
+            if canales:
+                return canales
+    except requests.RequestException:
+        pass
+
+    return [crear_canal_pelicula(
+        nombre_desde_url(url), "Películas", url, "", nombre_lista, url
+    )]
+
+
+def cargar_canales_peliculas(ruta_carpeta, nombre_lista):
+    canales_por_url = {}
+    fuentes = {}
+    for nombre_archivo in ("links.txt", "canales.txt"):
+        ruta_archivo = os.path.join(ruta_carpeta, nombre_archivo)
+        if not os.path.isfile(ruta_archivo):
+            continue
+
+        with open(ruta_archivo, "r", encoding="utf-8", errors="ignore") as archivo:
+            contenido = archivo.read()
+        canales, urls_sueltas = extraer_contenido_peliculas(
+            contenido, nombre_lista, nombre_archivo
+        )
+        for url in urls_sueltas:
+            canales.extend(cargar_url_pelicula(url, nombre_lista))
+
+        for canal in canales:
+            fuente_id = canal.get("fuente_id") or nombre_archivo
+            fuente = fuentes.setdefault(fuente_id, describir_fuente(fuente_id))
+            fuente["total"] += 1
+            canal["url"] = normalizar_url_pelicula(canal["url"])
+            clave = canal["url"]
+            if clave in canales_por_url:
+                fuente["duplicados"] += 1
+                continue
+            canales_por_url[clave] = canal
+            fuente["unicos"] += 1
+
+    return list(canales_por_url.values()), list(fuentes.values())
 
 
 def registrar_estado_fuente(fuentes, canal, activo):
@@ -181,10 +377,17 @@ def clasificar_error(exc_o_status):
     return "Error de conexión genérico"
 
 
-def verificar_canal(canal):
+def verificar_canal(canal, es_pelicula=False):
     url = canal["url"]
     try:
-        with requests.get(url, headers=HEADERS, timeout=TIMEOUT, stream=True, allow_redirects=True) as r:
+        url_path = urlparse(url).path.lower().rstrip("/")
+        es_video_directo = es_pelicula and url_path.endswith(VIDEO_EXTENSIONS)
+        timeout = MOVIE_TIMEOUT if es_video_directo else TIMEOUT
+        with requests.get(url, headers=HEADERS, timeout=timeout, stream=True, allow_redirects=True) as r:
+            if es_video_directo:
+                if r.status_code in (200, 206):
+                    return True, f"HTTP {r.status_code} OK"
+                return False, clasificar_error(r.status_code)
             if r.status_code >= 400:
                 return False, clasificar_error(r.status_code)
             ctype = (r.headers.get("Content-Type") or "").lower()
@@ -252,7 +455,11 @@ def main():
         nuevo_estado_previos = {}
 
         with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
-            futuros = {executor.submit(verificar_canal, ch): ch for ch in canales}
+            es_pelicula = list_id == "peliculas"
+            futuros = {
+                executor.submit(verificar_canal, ch, es_pelicula): ch
+                for ch in canales
+            }
             for fut in as_completed(futuros):
                 ch = futuros[fut]
                 ok, motivo = fut.result()

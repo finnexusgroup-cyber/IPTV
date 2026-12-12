@@ -1,3 +1,4 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -11,6 +12,21 @@ class RespuestaFuente:
 
     def __init__(self, text):
         self.text = text
+
+
+class RespuestaVideo:
+    def __init__(self, status_code):
+        self.status_code = status_code
+        self.cerrada = False
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *args):
+        self.cerrada = True
+
+    def iter_content(self, *args, **kwargs):
+        raise AssertionError("A direct video response must not be read")
 
 
 class CargaFuentesTests(unittest.TestCase):
@@ -119,6 +135,161 @@ class ClasificacionErrorTests(unittest.TestCase):
         for error, esperado in casos.items():
             with self.subTest(error=error):
                 self.assertEqual(validar.clasificar_error(error), esperado)
+
+
+class PeliculasTests(unittest.TestCase):
+    def test_extracts_m3u_pairs_from_markdown_wrapped_playlist(self):
+        contenido = "\n".join([
+            "# Playlist de películas",
+            "Texto descriptivo que debe ignorarse.",
+            "#EXTM3U",
+            '#EXTINF:-1 tvg-logo="https://img.test/poster.jpg" group-title="Drama",Pelicula Uno',
+            "Texto Markdown ignorado",
+            "https://media.test/uno.mp4",
+            "[Enlace de descarga](https://media.test/ignorado.mp4)",
+        ])
+
+        canales, urls_sueltas = validar.extraer_contenido_peliculas(
+            contenido, "Películas", "lista.md"
+        )
+
+        self.assertEqual(urls_sueltas, [])
+        self.assertEqual(len(canales), 1)
+        self.assertEqual(canales[0]["nombre"], "Pelicula Uno")
+        self.assertEqual(canales[0]["grupo"], "Drama")
+        self.assertIn('tvg-logo="https://img.test/poster.jpg"', canales[0]["extinf"])
+        self.assertEqual(canales[0]["url"], "https://media.test/uno.mp4")
+
+    def test_extracts_nested_w3u_groups_and_station_images(self):
+        contenido = json.dumps({
+            "groups": [{
+                "name": "Acción",
+                "groups": [{
+                    "name": "Clásicos",
+                    "stations": [{
+                        "name": "Película Dos",
+                        "image": "https://img.test/dos.jpg",
+                        "url": "https://media.test/dos.mkv",
+                    }],
+                }],
+            }],
+        })
+
+        canales, urls_sueltas = validar.extraer_contenido_peliculas(
+            contenido, "Películas", "canales.txt"
+        )
+
+        self.assertEqual(urls_sueltas, [])
+        self.assertEqual(len(canales), 1)
+        self.assertEqual(canales[0]["nombre"], "Película Dos")
+        self.assertEqual(canales[0]["grupo"], "Clásicos")
+        self.assertIn('tvg-logo="https://img.test/dos.jpg"', canales[0]["extinf"])
+
+    def test_loads_extensionless_playlist_urls_and_deduplicates_normalized_urls(self):
+        playlist_url = "https://example.test/playlist.md"
+        contenido_remoto = "\n".join([
+            "# Películas",
+            "#EXTINF:-1 group-title=\"Drama\",Uno",
+            "https://media.test/uno.mp4",
+        ])
+        with tempfile.TemporaryDirectory() as tmp:
+            carpeta = Path(tmp)
+            (carpeta / "links.txt").write_text(f"{playlist_url}\n", encoding="utf-8")
+            (carpeta / "canales.txt").write_text(
+                "\n".join([
+                    "#EXTINF:-1 group-title=\"Drama\",Uno duplicado",
+                    "https://media.test/uno.mp4/ ",
+                    "#EXTINF:-1 group-title=\"Comedia\",Dos",
+                    "https://media.test/dos.mkv",
+                ]),
+                encoding="utf-8",
+            )
+            with patch.object(
+                validar.requests, "get", return_value=RespuestaFuente(contenido_remoto)
+            ):
+                canales, fuentes = validar.cargar_canales_peliculas(
+                    str(carpeta), "Películas"
+                )
+
+        self.assertEqual(
+            {canal["url"] for canal in canales},
+            {"https://media.test/uno.mp4", "https://media.test/dos.mkv"},
+        )
+        self.assertEqual(sum(fuente["duplicados"] for fuente in fuentes), 1)
+
+    def test_direct_video_validation_accepts_200_and_206_without_reading_body(self):
+        for status in (200, 206):
+            with self.subTest(status=status):
+                respuesta = RespuestaVideo(status)
+                with patch.object(validar.requests, "get", return_value=respuesta) as get:
+                    ok, motivo = validar.verificar_canal(
+                        {"url": "https://media.test/video.mp4?token=abc"},
+                        es_pelicula=True,
+                    )
+
+                self.assertTrue(ok)
+                self.assertEqual(motivo, f"HTTP {status} OK")
+                self.assertTrue(respuesta.cerrada)
+                get.assert_called_once_with(
+                    "https://media.test/video.mp4?token=abc",
+                    headers=validar.HEADERS,
+                    timeout=validar.MOVIE_TIMEOUT,
+                    stream=True,
+                    allow_redirects=True,
+                )
+
+    def test_m3u8_source_is_kept_as_a_stream(self):
+        with patch.object(validar.requests, "get") as get:
+            canales = validar.cargar_url_pelicula(
+                "https://media.test/live.m3u8", "Películas"
+            )
+
+        get.assert_not_called()
+        self.assertEqual(len(canales), 1)
+        self.assertEqual(canales[0]["url"], "https://media.test/live.m3u8")
+
+    def test_main_generates_peliculas_runtime_files_and_summary_entry(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            fuentes = root / "Fuentes" / "Películas"
+            docs = root / "docs"
+            data = docs / "data"
+            fuentes.mkdir(parents=True)
+            data.mkdir(parents=True)
+            (fuentes / "links.txt").write_text(
+                "https://example.test/movies\n", encoding="utf-8"
+            )
+
+            with patch.multiple(
+                validar,
+                FUENTES_DIR=str(root / "Fuentes"),
+                DOCS_DIR=str(docs),
+                DATA_DIR=str(data),
+            ), patch.object(
+                validar.requests,
+                "get",
+                return_value=RespuestaFuente(
+                    '#EXTINF:-1 group-title="Drama",Final\n'
+                    "https://media.test/final.mp4"
+                ),
+            ), patch.object(validar, "verificar_canal", return_value=(True, "HTTP 200 OK")):
+                validar.main()
+
+            resumen = json.loads((data / "resumen.json").read_text(encoding="utf-8"))
+            detalle = json.loads(
+                (data / "detalle_peliculas.json").read_text(encoding="utf-8")
+            )
+            previos = json.loads(
+                (data / "previos_peliculas.json").read_text(encoding="utf-8")
+            )
+            lista = docs / "peliculas.m3u"
+            self.assertTrue(lista.is_file())
+            self.assertTrue(lista.read_text(encoding="utf-8").startswith("#EXTM3U\n"))
+            self.assertEqual(resumen["listas"][0]["id"], "peliculas")
+            self.assertEqual(resumen["listas"][0]["archivoM3U"], "peliculas.m3u")
+            self.assertEqual(resumen["listas"][0]["conteos"]["activos"], 1)
+            self.assertEqual(len(detalle["activos"]), 1)
+            self.assertEqual(len(previos), 1)
 
 
 if __name__ == "__main__":
