@@ -162,13 +162,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CartoonNetwork.us@HDEast\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png\" group-title=\"Animation;Kids\",Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked]"
     },
     {
-      "nombre": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
-      "grupo": "Animation;Kids",
-      "url": "http://212.5.144.156:8080/cartoon/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CartoonNetwork.us@West\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png\" group-title=\"Animation;Kids\",Cartoon Network (United States) West (1080p) [Geo-blocked]"
-    },
-    {
       "nombre": "Cartoon Network Latin America South Atlantic (1080p)",
       "grupo": "Animation;Kids",
       "url": "http://158.172.217.18:8000/play/a03a/index.m3u8",
@@ -2549,6 +2542,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"ATVColombia.co@SD\" tvg-logo=\"https://i.imgur.com/C4KVCRp.jpeg\" group-title=\"General\",ATV Colombia"
     },
     {
+      "nombre": "ATV Sur (1080p)",
+      "grupo": "General",
+      "url": "http://190.93.224.42/ATV-SUR/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"ATVSur.pe@SD\" tvg-logo=\"https://i.imgur.com/LnyVa5H.png\" group-title=\"General\",ATV Sur (1080p)"
+    },
+    {
       "nombre": "Aupur Television (1080p)",
       "grupo": "General",
       "url": "https://canal.aupurtv.co/live/stream/index.m3u8",
@@ -3081,6 +3081,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Canal7TalangaVision.hn@SD\" tvg-logo=\"https://i.ibb.co/0cqcyz4/Logo-2020-azul-El-lider-de-la-zona.png\" group-title=\"General\",Canal 7 Talanga Vision (720p)"
     },
     {
+      "nombre": "Canal 7 TeleValencia (576p)",
+      "grupo": "General",
+      "url": "https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Canal7TeleValencia.es@SD\" tvg-logo=\"https://i.imgur.com/ILfXDRs.png\" group-title=\"General\",Canal 7 TeleValencia (576p)"
+    },
+    {
       "nombre": "Canal 8 (720p) [Not 24/7]",
       "grupo": "General",
       "url": "https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8",
@@ -3179,6 +3186,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CanalCatorce.do@SD\" tvg-logo=\"https://i.imgur.com/iKLGBbA.png\" group-title=\"General\",Canal Catorce (1080p) [Not 24/7]"
     },
     {
+      "nombre": "Canal CHD",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalCHD.co@SD\" tvg-logo=\"https://i.imgur.com/cNv1MPs.jpeg\" group-title=\"General\",Canal CHD"
+    },
+    {
       "nombre": "Canal Coin TV",
       "grupo": "General",
       "url": "https://canalcoin.garjim.es/hls/directo.m3u8",
@@ -3191,6 +3205,13 @@
       "url": "https://stream.canaldelsol.com/sol26/live_1080.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CanaldelSol.do@SD\" tvg-logo=\"https://i.imgur.com/gK0M1jB.png\" group-title=\"General\",Canal del Sol (1080p) [Not 24/7]"
+    },
+    {
+      "nombre": "Canal Dos (720p)",
+      "grupo": "General",
+      "url": "http://131.221.41.94/hls/canal2.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalDos.co@SD\" tvg-logo=\"https://i.imgur.com/BYsyNHZ.jpg\" group-title=\"General\",Canal Dos (720p)"
     },
     {
       "nombre": "Canal DTV (720p)",
@@ -3352,13 +3373,6 @@
       "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/catatumbotv.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CatatumboTV.ve@SD\" tvg-logo=\"https://i.imgur.com/LBI2la0.png\" group-title=\"General\",Catatumbo TV (406p)"
-    },
-    {
-      "nombre": "CAtv (1080p) [Not 24/7]",
-      "grupo": "General",
-      "url": "https://video2.getstreamhosting.com:19360/8216/8216.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CAtv.pr@SD\" tvg-logo=\"https://caribbeanadvantage.com/images/CAtv-logo-512.png\" group-title=\"General\",CAtv (1080p) [Not 24/7]"
     },
     {
       "nombre": "CB TV Michoacan (720p)",
@@ -3625,13 +3639,6 @@
       "url": "https://fox.hostlagarto.com:8081/cromtv/tracks-v1a1/mono.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CromTV.do@SD\" tvg-logo=\"https://i.imgur.com/jk1lkOV.png\" group-title=\"General\",CromTV (1080p) [Not 24/7]"
-    },
-    {
-      "nombre": "CTT Canal 49 (1080p) [Not 24/7]",
-      "grupo": "General",
-      "url": "https://cdnfox.hostlagarto.com/cct49/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CTTCanal49.do@SD\" tvg-logo=\"https://i.imgur.com/jsi4qVb.jpg\" group-title=\"General\",CTT Canal 49 (1080p) [Not 24/7]"
     },
     {
       "nombre": "Cubavision Internacional (1080p)",
@@ -4460,13 +4467,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"MarsellaTV.co@SD\" tvg-logo=\"https://i.imgur.com/wwYOa00.png\" group-title=\"General\",Marsella TV"
     },
     {
-      "nombre": "Mas Radio TV (1080p)",
-      "grupo": "General",
-      "url": "https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"MasRadioTV.cl@SD\" tvg-logo=\"https://cdn.m3u.cl/logo/1495_Mas_Radio_TV.png\" group-title=\"General\",Mas Radio TV (1080p)"
-    },
-    {
       "nombre": "MAS TV",
       "grupo": "General",
       "url": "https://cdn.streamhispanatv.net:3011/live/mastvgtlive.m3u8",
@@ -5186,13 +5186,6 @@
       "url": "https://streaming.rtvmarbella.tv/hls/streamingweb.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"RadioTelevisionMarbella.es@SD\" tvg-logo=\"https://i.imgur.com/o9Ro8TR.png\" group-title=\"General\",Radio Television Marbella (720p)"
-    },
-    {
-      "nombre": "Radio TV Mega (720p)",
-      "grupo": "General",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"RadioTVMega.bo@SD\" tvg-logo=\"https://i.imgur.com/pwRhOHB.png\" group-title=\"General\",Radio TV Mega (720p)"
     },
     {
       "nombre": "Radio UNIACC (720p)",
@@ -7694,13 +7687,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"YumaChannel73.us@SD\" tvg-logo=\"https://i.imgur.com/QsFBCWv.png\" group-title=\"Legislative\",Yuma Channel 73 (1080p)"
     },
     {
-      "nombre": "Yuma77",
-      "grupo": "Legislative",
-      "url": "https://securestream10.champds.com/LIVE/YumaCoAZLIVE/YumaCoAZLIVE.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Yuma77.us@SD\" tvg-logo=\"https://i.imgur.com/KBriwwj.png\" group-title=\"Legislative\",Yuma77"
-    },
-    {
       "nombre": "13P (720p)",
       "grupo": "Lifestyle",
       "url": "https://origin.dpsgo.com/ssai/event/p4mmBxEzSmKAxY1GusOHrw/master.m3u8",
@@ -9059,6 +9045,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"MiMusicaPopular.us@SD\" tvg-logo=\"https://i.imgur.com/auW6Ve1.png\" group-title=\"Music\",Mi Musica Popular (1080p)"
     },
     {
+      "nombre": "Mi Musica Reggaeton (1080p)",
+      "grupo": "Music",
+      "url": "http://181.78.12.119:16123/play/ch53/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"MiMusicaReggaeton.us@SD\" tvg-logo=\"https://i.imgur.com/MMb9u4u.png\" group-title=\"Music\",Mi Musica Reggaeton (1080p)"
+    },
+    {
       "nombre": "Mi Musica Salsa (1080p)",
       "grupo": "Music",
       "url": "http://38.134.250.110:8000/play/a02m/index.m3u8",
@@ -9281,6 +9274,13 @@
       "url": "https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"Radionica.co@SD\" tvg-logo=\"https://i.imgur.com/fMThEZ2.png\" group-title=\"Music\",Radionica (720p)"
+    },
+    {
+      "nombre": "Ranchenato TV (1080p)",
+      "grupo": "Music",
+      "url": "http://181.78.12.119:16123/play/ch15/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"RanchenatoTV.co@SD\" tvg-logo=\"https://i.imgur.com/TCv5NqN.png\" group-title=\"Music\",Ranchenato TV (1080p)"
     },
     {
       "nombre": "Retromusica Television (720p)",
@@ -11292,6 +11292,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CMBTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/akGKPsk.png\" group-title=\"Religious\",CMB Television (1080p)"
     },
     {
+      "nombre": "Conectados con Dios",
+      "grupo": "Religious",
+      "url": "https://cdn.oktvus.com/ConectadoConDios/tracks-v2a1/mono.ts.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"ConectadosconDios.gt@SD\" tvg-logo=\"https://i.imgur.com/Drn8nql.png\" group-title=\"Religious\",Conectados con Dios"
+    },
+    {
       "nombre": "Conexion Positiva Television (1080p)",
       "grupo": "Religious",
       "url": "https://tvstream.conexionpositivaradio.com/memfs/69239c4d-4116-4f4f-b065-bf17e81b1411.m3u8",
@@ -12468,6 +12475,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"ESPN2LatinAmerica.us@Colombia\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png\" group-title=\"Sports\",ESPN 2 Latin America Colombia (1080p)"
     },
     {
+      "nombre": "ESPN 5 Latin America (1080p)",
+      "grupo": "Sports",
+      "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"ESPN5LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png\" group-title=\"Sports\",ESPN 5 Latin America (1080p)"
+    },
+    {
       "nombre": "ESPN Latin America Colombia (1080p)",
       "grupo": "Sports",
       "url": "http://181.78.211.244:8005/play/a08q/index.m3u8",
@@ -12732,6 +12746,13 @@
       "url": "https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"WIMNTV.pr@SD\" tvg-logo=\"https://i.imgur.com/5ntmgEg.png\" group-title=\"Travel\",WIMN-TV (1080p) [Not 24/7]"
+    },
+    {
+      "nombre": "America TeVe (1080p)",
+      "grupo": "Undefined",
+      "url": "https://live.gideo.video/americateve2/master.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"AmericaTeVe.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/a/af/Am%C3%A9rica_Tev%C3%A9_Logo.png\" group-title=\"Undefined\",America TeVe (1080p)"
     },
     {
       "nombre": "Bella Abanquina TV (720p)",
@@ -13714,6 +13735,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"TeleSURCostaRica.cr@SD\" tvg-logo=\"https://i.imgur.com/KUpgeOf.png\" group-title=\"Undefined\",TeleSUR Costa Rica (720p) [Not 24/7]"
     },
     {
+      "nombre": "Telpin TV Canal 2 HD (1080p)",
+      "grupo": "Undefined",
+      "url": "https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"TelpinTVCanal2HD.ar@SD\" tvg-logo=\"https://i.imgur.com/qcVSZvo.png\" group-title=\"Undefined\",Telpin TV Canal 2 HD (1080p)"
+    },
+    {
       "nombre": "Tendencias Prime (720p)",
       "grupo": "Undefined",
       "url": "https://v4.tustreaming.cl/tendenciastv/index.m3u8",
@@ -13903,6 +13931,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"ULosLagosTV.cl@SD\" tvg-logo=\"https://i.imgur.com/HxUZseV.png\" group-title=\"Undefined\",U Los Lagos TV (1080p) [Not 24/7]"
     },
     {
+      "nombre": "UATV (1080p) [Not 24/7]",
+      "grupo": "Undefined",
+      "url": "https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"UATV.cl@SD\" tvg-logo=\"https://i.imgur.com/BdZGS66.png\" group-title=\"Undefined\",UATV (1080p) [Not 24/7]"
+    },
+    {
       "nombre": "Ultra TV Puebla (720p) [Not 24/7]",
       "grupo": "Undefined",
       "url": "https://5e50264bd6766.streamlock.net/telemetrika2/smil:telemetrika2.smil/playlist.m3u8",
@@ -13964,6 +13999,13 @@
       "url": "https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"Uniteve.ar@SD\" tvg-logo=\"https://pbs.twimg.com/profile_images/720276300888453120/a_SDOmBc_400x400.jpg\" group-title=\"Undefined\",Uniteve (720p) [Not 24/7]"
+    },
+    {
+      "nombre": "Univalle Television (1080p)",
+      "grupo": "Undefined",
+      "url": "https://master.tucableip.com/univalletv/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"UnivalleTelevision.bo@SD\" tvg-logo=\"https://i.imgur.com/qgrWDIs.png\" group-title=\"Undefined\",Univalle Television (1080p)"
     },
     {
       "nombre": "Universal TV Latin America (1080p)",
@@ -14148,1674 +14190,91 @@
       "extinf": "#EXTINF:-1 tvg-id=\"WeatherSpy.mx@SD\" tvg-logo=\"https://i.imgur.com/KIEKOt1.png\" group-title=\"Weather\",WeatherSpy (Mexico) (720p)"
     }
   ],
-  "agregados": [
-    {
-      "nombre": "Las aventuras de Tintin - E1 Tintín en América",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%201%20%20TINTIN%20EN%20AMERICA.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E1_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E1 Tintín en América"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E2 Los cigarros del Faraón",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%202%20%20%20LOS%20CIGARROS%20DEL%20FARAON.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E2_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E2 Los cigarros del Faraón"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E3 El loto azul",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%203%20%20%20EL%20LOTO%20AZUL.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E3_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E3 El loto azul"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E4 La oreja rota",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%204%20%20LA%20OREJA%20ROTA.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E4_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E4 La oreja rota"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E6 El cetro de Ottokar",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%206%20%20EL%20CETRO%20DE%20OTTOKAR.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E6_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E6 El cetro de Ottokar"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E5 La isla negra",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%205%20%20LA%20ISLA%20NEGRA.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E5_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E5 La isla negra"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E8 La estrella misteriosa",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%208%20%20LA%20ESTRELLA%20MISTERIOSA.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E8_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E8 La estrella misteriosa"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E7 El cangrejo de las pinzas de oro",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%207%20%20EL%20CANGREJO%20DE%20LAS%20PINZAS%20DE%20ORO.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E7_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E7 El cangrejo de las pinzas de oro"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E10 El tesoro de Rackham el Rojo",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%2010%20%20EL%20TESORO%20DE%20RACKHAM%20EL%20ROJO.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E10_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E10 El tesoro de Rackham el Rojo"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E9 El secreto del unicornio",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%209%20%20EL%20SECRETO%20DEL%20UNICORNIO.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E9_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E9 El secreto del unicornio"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E11 Las 7 bolas de cristal",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%2011%20%20%20LAS%207%20BOLAS%20DE%20CRISTAL.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E11_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E11 Las 7 bolas de cristal"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E12 El templo del Sol",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%2012%20%20%20EL%20TEMPLO%20DEL%20SOL.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E12_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E12 El templo del Sol"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E13 Tintín en el país del Oro Negro",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%2013%20%20%20TINTIN%20EN%20EL%20PAIS%20DEL%20ORO%20NEGRO.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E13_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E13 Tintín en el país del Oro Negro"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E15 Aterrizaje en la Luna",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%2015%20%20%20ATERRIZAJE%20EN%20LA%20LUNA.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E15_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E15 Aterrizaje en la Luna"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E14 Objetivo: la Luna",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%2014%20%20%20OBJETIVO%20LA%20LUNA.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E14_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E14 Objetivo: la Luna"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E16 El asunto Tornasol",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%2016%20%20%20EL%20ASUNTO%20TORNASOL.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E16_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E16 El asunto Tornasol"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E17 Stock de coque",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%2017%20%20%20STOCK%20DE%20COQUE.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E17_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E17 Stock de coque"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E18 Tintín en el Tíbet",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%2018%20%20%20TINTIN%20EN%20EL%20TIBET.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E18_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E18 Tintín en el Tíbet"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E20 Vuelo 714 para Sídney",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%2020%20%20%20VUELO%20714%20PARA%20SIDNEY.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E20_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E20 Vuelo 714 para Sídney"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E19 Las joyas de la Castafiore",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%2019%20%20%20LAS%20JOYAS%20DE%20LA%20CASTAFIORE.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E19_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E19 Las joyas de la Castafiore"
-    },
-    {
-      "nombre": "Las aventuras de Tintin - E21 Tintín y los pícaros",
-      "grupo": "Las aventuras de Tintin",
-      "url": "https://archive.org/download/tintin-espanol/Cap%20%2021%20%20%20TINTIN%20Y%20LOS%20PICAROS.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/covers/episodes/E21_COVER.jpg\" group-title=\"Las aventuras de Tintin\",Las aventuras de Tintin - E21 Tintín y los pícaros"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E02",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%202%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E02"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E06",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%206%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E06"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E07",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%207%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E07"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E04",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%204%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E04"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E03",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%203%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E03"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E05",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%205%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E05"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E01",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%201%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E01"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E08",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%208%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E08"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E10",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2010%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E10"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E09",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%209%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E09"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E11",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2011%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E11"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E12",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2012%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E12"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E13",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2013%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E13"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E14",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2014%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E14"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E16",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2016%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E16"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E15",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2015%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E15"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E17",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2017%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E17"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E18",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2018%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E18"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E19",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2019%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E19"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E20",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2020%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E20"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E25",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2025%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E25"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E21",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2021%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E21"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E23",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2023%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E23"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E27",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2027%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E27"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E24",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2024%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E24"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E28",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2028%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E28"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E35",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2035%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E35"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E34",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/onegai%20my%20melody%20cap%C3%ADtulo%2034%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E34"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E29",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2029%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E29"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E36",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2036%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E36"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E33",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2033%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E33"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E30",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2030%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E30"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E40",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2040%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E40"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E38",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2038%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E38"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E37",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2037%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E37"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E39",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2039%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E39"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E22",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2022%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E22"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E26",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2026%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E26"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E32",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/onegai%20my%20melody%20cap%C3%ADtulo%2032%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E32"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E31",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2031%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E31"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E41",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2041%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E41"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E42",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2042%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E42"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E43",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2043%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E43"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E49",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2049%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E49"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E45",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2045%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E45"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E44",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2044%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E44"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E48",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2048%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E48"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E46",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2046%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E46"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E51",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2051%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E51"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E47",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2047%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E47"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E50",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2050%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E50"
-    },
-    {
-      "nombre": "Onegai My Melody - T1 E52",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-1-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2052%20temporada%201%20Fina.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T1 E52"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E13",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/onegai%20my%20melody%20cap%C3%ADtulo%2013%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E13"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E17",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/onegai%20my%20melody%20cap%C3%ADtulo%2017%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E17"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E21",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/onegai%20my%20melody%20cap%C3%ADtulo%2021%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E21"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E14",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2014%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E14"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E02",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%202%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E02"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E07",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%207%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E07"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E19",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2019%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E19"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E16",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2016%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E16"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E20",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2020%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E20"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E08",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%208%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E08"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E18",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2018%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E18"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E12",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/onegai%20my%20melody%20cap%C3%ADtulo%2012%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E12"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E15",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2015%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E15"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E09",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%209%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E09"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E22",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2022%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E22"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E33",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2033%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E33"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E26",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2026%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E26"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E34",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2034%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E34"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E23",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2023%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E23"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E11",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2011%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E11"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E35",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2035%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E35"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E10",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2010%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E10"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E40",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2040%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E40"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E24",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2024%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E24"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E43",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2043%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E43"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E31",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2031%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E31"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E32",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2032%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E32"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E29",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2029%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E29"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E36",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2036%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E36"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E27",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2027%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E27"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E03",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%203%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E03"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E51",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2051%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E51"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E30",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2030%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E30"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E28",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/onegai%20my%20melody%20cap%C3%ADtulo%2028%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E28"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E38",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/onegai%20my%20melody%20cap%C3%ADtulo%2038%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E38"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E39",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2039%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E39"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E44",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2044%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E44"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E01",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%201%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E01"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E37",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2037%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E37"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E52",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2052%20%20final%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E52"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E41",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2041%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E41"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E04",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/onegai%20my%20melody%20cap%C3%ADtulo%204%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E04"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E05",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%205%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E05"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E25",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2025%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E25"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E06",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%206%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E06"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E48",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2048%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E48"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E45",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2045%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E45"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T1 E13",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%201x13.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T1 E13"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T1 E11",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%201x11.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T1 E11"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E42",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2042%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E42"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E46",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2046%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E46"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E50",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2050%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E50"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E49",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2049%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E49"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T1 E1",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%201x01.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T1 E1"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T1 E2",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%201x02.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T1 E2"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T1 E4",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%201x04.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T1 E4"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E47",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2047%20temporada.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E47"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T1 E5",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%201x05.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T1 E5"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T1 E3",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%201x03.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T1 E3"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T1 E6",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%201x06.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T1 E6"
-    },
-    {
-      "nombre": "Pato Donald - Autocontrol",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Autocontrol.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Autocontrol"
-    },
-    {
-      "nombre": "Pato Donald - Disfrutar por una moneda",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Disfrutar%20por%20una%20moneda.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Disfrutar por una moneda"
-    },
-    {
-      "nombre": "Pato Donald - Buenos exploradores",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Buenos%20exploradores.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Buenos exploradores"
-    },
-    {
-      "nombre": "Pato Donald - Chef Donald",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Chef%20Donald.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Chef Donald"
-    },
-    {
-      "nombre": "Pato Donald - El Pato Donald no puede dormir",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20El%20Pato%20Donald%20no%20puede%20dormir.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - El Pato Donald no puede dormir"
-    },
-    {
-      "nombre": "Pato Donald - El Pato Donald y las ardillas",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20El%20Pato%20Donald%20y%20las%20ardillas.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - El Pato Donald y las ardillas"
-    },
-    {
-      "nombre": "Pato Donald - Donald en el país de las matematicas",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Donald%20en%20el%20pa%C3%ADs%20de%20las%20matematicas.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Donald en el país de las matematicas"
-    },
-    {
-      "nombre": "Pato Donald - Don Donald",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Don%20Donald.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Don Donald"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T1 E10",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%201x10.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T1 E10"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T1 E7",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%201x07.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T1 E7"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T1 E8",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%201x08.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T1 E8"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T1 E9",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%201x09.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T1 E9"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T2 E1",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%202x01.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T2 E1"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T1 E12",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%201x12.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T1 E12"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T2 E6",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%202x06.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T2 E6"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T2 E2",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%202x02.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T2 E2"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T2 E4",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%202x04.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T2 E4"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T2 E3",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%202x03.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T2 E3"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T2 E5",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%202x05.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T2 E5"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T2 E7",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%202x07.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T2 E7"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T2 E8",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%202x08.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T2 E8"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T2 E10",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%202x10.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T2 E10"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T2 E12",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%202x12.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T2 E12"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T2 E13",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%202x13.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T2 E13"
-    },
-    {
-      "nombre": "Mickey Mouse - El cuento de navidad de Mickey",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Mickey%20Mouse%20-%20El%20cuento%20de%20navidad%20de%20Mickey.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/MickeyMouse.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Mickey Mouse - El cuento de navidad de Mickey"
-    },
-    {
-      "nombre": "Mickey Mouse - Donald y Pluto",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Mickey%20Mouse%20-%20Donald%20y%20Pluto.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/MickeyMouse.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Mickey Mouse - Donald y Pluto"
-    },
-    {
-      "nombre": "Pato Donald - Abeja guardiana",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Abeja%20guardiana.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Abeja guardiana"
-    },
-    {
-      "nombre": "Mickey Mouse - La caravana de Mickey",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Mickey%20Mouse%20-%20La%20caravana%20de%20Mickey.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/MickeyMouse.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Mickey Mouse - La caravana de Mickey"
-    },
-    {
-      "nombre": "Pato Donald - Árbol va",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Arbol%20va.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Árbol va"
-    },
-    {
-      "nombre": "Pato Donald - El Campeon del Hockey",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20El%20Campeon%20del%20Hockey.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - El Campeon del Hockey"
-    },
-    {
-      "nombre": "Pato Donald - Dulce o truco",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Dulce%20o%20truco.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Dulce o truco"
-    },
-    {
-      "nombre": "Pato Donald - El amor es cosa de dos",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20El%20amor%20es%20cosa%20de%20dos.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - El amor es cosa de dos"
-    },
-    {
-      "nombre": "Pato Donald - El dia de suerte de Donald",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20El%20dia%20de%20suerte%20de%20Donald.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - El dia de suerte de Donald"
-    },
-    {
-      "nombre": "Pato Donald - El dia libre de Donald",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20El%20dia%20libre%20de%20Donald.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - El dia libre de Donald"
-    },
-    {
-      "nombre": "Pato Donald - El avestruz de Donald",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20El%20avestruz%20de%20Donald.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - El avestruz de Donald"
-    },
-    {
-      "nombre": "Pato Donald - El viejo McDonald",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20El%20viejo%20McDonald.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - El viejo McDonald"
-    },
-    {
-      "nombre": "Pato Donald - El remachador",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20El%20remachador.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - El remachador"
-    },
-    {
-      "nombre": "Pato Donald - Huevos de oro",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Huevos%20de%20oro.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Huevos de oro"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T2 E9",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%202x09.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T2 E9"
-    },
-    {
-      "nombre": "Bumpy y sus amigos - T2 E11",
-      "grupo": "Bumpy y sus amigos",
-      "url": "https://archive.org/download/bumpy-y-sus-amigos/Bumpy%20y%20sus%20amigos%202x11.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/Bumpy.png\" group-title=\"Bumpy y sus amigos\",Bumpy y sus amigos - T2 E11"
-    },
-    {
-      "nombre": "Pato Donald - La partida de golf de Donald",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20La%20partida%20de%20golf%20de%20Donald.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - La partida de golf de Donald"
-    },
-    {
-      "nombre": "Pato Donald - Inventos modernos",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Inventos%20modernos.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Inventos modernos"
-    },
-    {
-      "nombre": "Pato Donald - Jefe de bomberos",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Jefe%20de%20bomberos.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Jefe de bomberos"
-    },
-    {
-      "nombre": "Pato Donald - Limpiadores de Ventanas",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Limpiadores%20de%20Ventanas.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Limpiadores de Ventanas"
-    },
-    {
-      "nombre": "Pato Donald - Los sobrinitos de Donald",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Los%20sobrinitos%20de%20Donald.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Los sobrinitos de Donald"
-    },
-    {
-      "nombre": "Pato Donald - Pato curado",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Pato%20curado.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Pato curado"
-    },
-    {
-      "nombre": "Pato Donald - Picnic en la playa",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Picnic%20en%20la%20playa.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Picnic en la playa"
-    },
-    {
-      "nombre": "Pato Donald - Picaros Juguetes",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Picaros%20Juguetes.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Picaros Juguetes"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E17 Los Enmascarados Demoledores",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2017%20-%20Los%20Enmascarados%20Demoledores.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E17 Los Enmascarados Demoledores"
-    },
-    {
-      "nombre": "Pato Donald - Vacaciones de Donald",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Vacaciones%20de%20Donald.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Vacaciones de Donald"
-    },
-    {
-      "nombre": "Pato Donald - Te para doscientos",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20-%20Te%20para%20doscientos.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald - Te para doscientos"
-    },
-    {
-      "nombre": "Pato Donald y el gorila",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20y%20el%20gorila.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonald.jpg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald y el gorila"
-    },
-    {
-      "nombre": "Pato Donald y Goofy - Los pegacarteles",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20y%20Goofy%20-%20Los%20pegacarteles.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonaldYGoofy.jpeg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald y Goofy - Los pegacarteles"
-    },
-    {
-      "nombre": "Pato Donald y Goofy - La caza del Zorro",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20y%20Goofy%20-%20La%20caza%20del%20Zorro.MP4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonaldYGoofy.jpeg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald y Goofy - La caza del Zorro"
-    },
-    {
-      "nombre": "Pato Donald y Goofy - Marineros en apuros",
-      "grupo": "Mickey Mouse y el Pato Donald",
-      "url": "https://archive.org/download/pato-donald_202301/Pato%20Donald%20y%20Goofy%20-%20Marineros%20en%20apuros.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/PatoDonaldYGoofy.jpeg\" group-title=\"Mickey Mouse y el Pato Donald\",Pato Donald y Goofy - Marineros en apuros"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E2 Los Tramposos Mentirosos Intrigantes Koopas Ninjas Gig",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2002%20-%20Los%20Tramposos%20Mentirosos%20Intrigantes%20Koopas%20Ninjas%20Gig.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E2 Los Tramposos Mentirosos Intrigantes Koopas Ninjas Gig"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E1 Reptiles En El Jardín De Las Rosas",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2001%20-%20Reptiles%20En%20El%20Jard%C3%ADn%20De%20Las%20Rosas.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E1 Reptiles En El Jardín De Las Rosas"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E3 Pequeños Diablillos Viajan Por El Tiempo",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2003%20-%20Peque%C3%B1os%20Diablillos%20Viajan%20Por%20El%20Tiempo.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E3 Pequeños Diablillos Viajan Por El Tiempo"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E16 Las Desventuras del Buen Fontanero",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2016%20-%20Las%20Desventuras%20del%20Buen%20Fontanero.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E16 Las Desventuras del Buen Fontanero"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E15 Baile En Koopa",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2015%20-%20Baile%20En%20Koopa.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E15 Baile En Koopa"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E10 Que Hermanos",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2010%20-%20Que%20Hermanos.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E10 Que Hermanos"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E5 Reinado Tormentoso",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2005%20-%20Reinado%20Tormentoso.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E5 Reinado Tormentoso"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E7 Mima A Tu Mami Momia Mario",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2007%20-%20Mima%20A%20Tu%20Mami%20Momia%2C%20Mario.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E7 Mima A Tu Mami Momia Mario"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E6 Nunca Koopaconfies En Un Koopa",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2006%20-%20Nunca%20Koopaconfies%20En%20Un%20Koopa.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E6 Nunca Koopaconfies En Un Koopa"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E9 Una Aventura Total Mente Mágica",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2009%20-%20Una%20Aventura%20Total%20Mente%20M%C3%A1gica.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E9 Una Aventura Total Mente Mágica"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E8 Desventuras De Unas Niñeras",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2008%20-%20Desventuras%20De%20Unas%20Ni%C3%B1eras.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E8 Desventuras De Unas Niñeras"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E11 La Princesa Seta Para La Presidencia",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2011%20-%20La%20Princesa%20Seta%20Para%20La%20Presidencia.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E11 La Princesa Seta Para La Presidencia"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E12 Papzilla",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2012%20-%20Papzilla.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E12 Papzilla"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E13 Kootie Pie y El Rock And Roll",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2013%20-%20Kootie%20Pie%20y%20El%20Rock%20And%20Roll.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E13 Kootie Pie y El Rock And Roll"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E25 La Vida es Difícil",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2025%20-%20La%20Vida%20es%20Dif%C3%ADcil.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E25 La Vida es Difícil"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E26 La Amenaza Venecia",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2026%20-%20La%20Amenaza%20Venecia.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E26 La Amenaza Venecia"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E23 Super Koopa",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2023%20-%20Super%20Koopa.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E23 Super Koopa"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E18 Enemigo Publico Numero 1",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2018%20-%20Enemigo%20Publico%20Numero%201.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E18 Enemigo Publico Numero 1"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E19 Todo el Mundo Arriba",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2019%20-%20Todo%20el%20Mundo%20Arriba.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E19 Todo el Mundo Arriba"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E20 Rumores de Hongo",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2020%20-%20Rumores%20de%20Hongo.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E20 Rumores de Hongo"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E14 La Sirena Fea",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2014%20-%20La%20Sirena%20Fea.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E14 La Sirena Fea"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E21 7 Continentes para 7 Koopas",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2021%20-%207%20Continentes%20para%207%20Koopas.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E21 7 Continentes para 7 Koopas"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E4 La bella Kootie Pie",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2004%20-%20La%20bella%20Kootie%20Pie.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E4 La bella Kootie Pie"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E22 Colores Verdaderos",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2022%20-%20Colores%20Verdaderos.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E22 Colores Verdaderos"
-    },
-    {
-      "nombre": "Las aventuras de los Super Hermanos Mario - E24 Reciclen Koopa",
-      "grupo": "Las aventuras de los Super Hermanos Mario",
-      "url": "https://archive.org/download/las-aventuras-de-los-super-hermanos-mario/Super%20Mario%20Bros%203%20-%2024%20-%20Reciclen%20Koopa.mp4",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/super-mario-logo-A8E04F3EC2-seeklogo.com.png\" group-title=\"Las aventuras de los Super Hermanos Mario\",Las aventuras de los Super Hermanos Mario - E24 Reciclen Koopa"
-    }
-  ],
+  "agregados": [],
   "recuperados": [
     {
-      "nombre": "13E (720p)",
-      "grupo": "Entertainment",
-      "url": "https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8",
+      "nombre": "America TeVe (1080p)",
+      "grupo": "Undefined",
+      "url": "https://live.gideo.video/americateve2/master.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"13E.cl@SD\" tvg-logo=\"https://i.imgur.com/utI1tJV.png\" group-title=\"Entertainment\",13E (720p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"AmericaTeVe.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/a/af/Am%C3%A9rica_Tev%C3%A9_Logo.png\" group-title=\"Undefined\",America TeVe (1080p)"
     },
     {
-      "nombre": "Canal 13 (Chile) (1080p)",
+      "nombre": "ATV Sur (1080p)",
       "grupo": "General",
-      "url": "http://15.204.246.24:8080/Canal13HD/index.m3u8",
+      "url": "http://190.93.224.42/ATV-SUR/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Canal13.cl@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png\" group-title=\"General\",Canal 13 (Chile) (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"ATVSur.pe@SD\" tvg-logo=\"https://i.imgur.com/LnyVa5H.png\" group-title=\"General\",ATV Sur (1080p)"
     },
     {
-      "nombre": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
-      "grupo": "Animation;Kids",
-      "url": "http://212.5.144.156:8080/cartoon/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CartoonNetwork.us@West\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png\" group-title=\"Animation;Kids\",Cartoon Network (United States) West (1080p) [Geo-blocked]"
-    },
-    {
-      "nombre": "ChileVision (1080p)",
+      "nombre": "Canal 7 TeleValencia (576p)",
       "grupo": "General",
-      "url": "http://15.204.246.24:8080/CHVHD/index.m3u8",
+      "url": "https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ChileVision.cl@SD\" tvg-logo=\"https://i.imgur.com/PRijvR0.png\" group-title=\"General\",ChileVision (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"Canal7TeleValencia.es@SD\" tvg-logo=\"https://i.imgur.com/ILfXDRs.png\" group-title=\"General\",Canal 7 TeleValencia (576p)"
     },
     {
-      "nombre": "Cinecanal (1080p)",
-      "grupo": "Movies",
-      "url": "http://15.204.246.24:8080/CinecanalHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Cinecanal.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png\" group-title=\"Movies\",Cinecanal (1080p)"
-    },
-    {
-      "nombre": "Disney Channel Latin America (1080p)",
-      "grupo": "Animation;Kids",
-      "url": "http://15.204.246.24:8080/DisneyHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannelLatinAmerica.ar@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg\" group-title=\"Animation;Kids\",Disney Channel Latin America (1080p)"
-    },
-    {
-      "nombre": "El Gourmet (1080p)",
-      "grupo": "Cooking",
-      "url": "http://15.204.246.24:8080/ElGourmetHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ElGourmet.ar@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png\" group-title=\"Cooking\",El Gourmet (1080p)"
-    },
-    {
-      "nombre": "El Nueve (1080p)",
+      "nombre": "Canal CHD",
       "grupo": "General",
-      "url": "http://15.204.246.24:8080/elnueveHD/index.m3u8",
+      "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ElNueve.ar@SD\" tvg-logo=\"https://i.imgur.com/cJHP7bU.png\" group-title=\"General\",El Nueve (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalCHD.co@SD\" tvg-logo=\"https://i.imgur.com/cNv1MPs.jpeg\" group-title=\"General\",Canal CHD"
     },
     {
-      "nombre": "FX Latin America (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://15.204.246.24:8080/FXHD/index.m3u8",
+      "nombre": "Canal Dos (720p)",
+      "grupo": "General",
+      "url": "http://131.221.41.94/hls/canal2.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"FXLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png\" group-title=\"Entertainment\",FX Latin America (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalDos.co@SD\" tvg-logo=\"https://i.imgur.com/BYsyNHZ.jpg\" group-title=\"General\",Canal Dos (720p)"
     },
     {
-      "nombre": "Golf Channel Latin America (1080p)",
+      "nombre": "Conectados con Dios",
+      "grupo": "Religious",
+      "url": "https://cdn.oktvus.com/ConectadoConDios/tracks-v2a1/mono.ts.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"ConectadosconDios.gt@SD\" tvg-logo=\"https://i.imgur.com/Drn8nql.png\" group-title=\"Religious\",Conectados con Dios"
+    },
+    {
+      "nombre": "ESPN 5 Latin America (1080p)",
       "grupo": "Sports",
-      "url": "http://15.204.246.24:8080/GolfChannelHD/index.m3u8",
+      "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"GolfChannelLatinAmerica.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Golf_Channel_Logo_2018.png/960px-Golf_Channel_Logo_2018.png\" group-title=\"Sports\",Golf Channel Latin America (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"ESPN5LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png\" group-title=\"Sports\",ESPN 5 Latin America (1080p)"
     },
     {
-      "nombre": "History Latin America (1080p)",
-      "grupo": "Documentary",
-      "url": "http://15.204.246.24:8080/HistoryHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"HistoryLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png\" group-title=\"Documentary\",History Latin America (1080p)"
-    },
-    {
-      "nombre": "IVC Panregional (1080p)",
-      "grupo": "General",
-      "url": "http://186.33.57.100:8000/play/a25t/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"IVC.ve@Panregional\" tvg-logo=\"https://i.imgur.com/HyXYR2o.png\" group-title=\"General\",IVC Panregional (1080p)"
-    },
-    {
-      "nombre": "Las Estrellas Latin America (1080p)",
-      "grupo": "General",
-      "url": "http://15.204.246.24:8080/LasEstrellasHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"LasEstrellasLatinAmerica.mx@SD\" tvg-logo=\"https://i.imgur.com/g5ShxZ7.png\" group-title=\"General\",Las Estrellas Latin America (1080p)"
-    },
-    {
-      "nombre": "MTV Latin America (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://15.204.246.24:8080/MTVHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"MTVLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png\" group-title=\"Entertainment\",MTV Latin America (1080p)"
-    },
-    {
-      "nombre": "National Geographic Latin America (1080p)",
-      "grupo": "Documentary",
-      "url": "http://15.204.246.24:8080/NatGeoHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"NationalGeographicLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png\" group-title=\"Documentary\",National Geographic Latin America (1080p)"
-    },
-    {
-      "nombre": "Pasiones Latin America (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://15.204.246.24:8080/PasionesHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"PasionesLatinAmerica.us@SD\" tvg-logo=\"https://i.imgur.com/VGnbWjO.png\" group-title=\"Entertainment\",Pasiones Latin America (1080p)"
-    },
-    {
-      "nombre": "Origen Channel (1080p) [Geo-blocked]",
-      "grupo": "Culture",
-      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
-    },
-    {
-      "nombre": "Radio Online EC (720p)",
+      "nombre": "Mi Musica Reggaeton (1080p)",
       "grupo": "Music",
-      "url": "https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8",
+      "url": "http://181.78.12.119:16123/play/ch53/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"RadioOnlineEC.ec@SD\" tvg-logo=\"https://i.imgur.com/mZUtvkW.png\" group-title=\"Music\",Radio Online EC (720p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"MiMusicaReggaeton.us@SD\" tvg-logo=\"https://i.imgur.com/MMb9u4u.png\" group-title=\"Music\",Mi Musica Reggaeton (1080p)"
     },
     {
-      "nombre": "Sony Channel Andes (1080p)",
+      "nombre": "Ranchenato TV (1080p)",
+      "grupo": "Music",
+      "url": "http://181.78.12.119:16123/play/ch15/index.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"RanchenatoTV.co@SD\" tvg-logo=\"https://i.imgur.com/TCv5NqN.png\" group-title=\"Music\",Ranchenato TV (1080p)"
+    },
+    {
+      "nombre": "Telpin TV Canal 2 HD (1080p)",
       "grupo": "Undefined",
-      "url": "http://15.204.246.24:8080/SonyHD/index.m3u8",
+      "url": "https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"SonyChannelAndes.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png\" group-title=\"Undefined\",Sony Channel Andes (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"TelpinTVCanal2HD.ar@SD\" tvg-logo=\"https://i.imgur.com/qcVSZvo.png\" group-title=\"Undefined\",Telpin TV Canal 2 HD (1080p)"
     },
     {
-      "nombre": "Star Channel Latin America (1080p)",
-      "grupo": "Movies;Series",
-      "url": "http://15.204.246.24:8080/STARCHANNELHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"StarChannelLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png\" group-title=\"Movies;Series\",Star Channel Latin America (1080p)"
-    },
-    {
-      "nombre": "Studio Universal Latin America (1080p)",
+      "nombre": "UATV (1080p) [Not 24/7]",
       "grupo": "Undefined",
-      "url": "http://15.204.246.24:8080/StudioUniversalHD/index.m3u8",
+      "url": "https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"StudioUniversalLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png\" group-title=\"Undefined\",Studio Universal Latin America (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"UATV.cl@SD\" tvg-logo=\"https://i.imgur.com/BdZGS66.png\" group-title=\"Undefined\",UATV (1080p) [Not 24/7]"
     },
     {
-      "nombre": "TNT (United States) (720p) [Geo-blocked]",
-      "grupo": "General",
-      "url": "http://212.5.144.156/tnt/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"TNT.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png\" group-title=\"General\",TNT (United States) (720p) [Geo-blocked]"
-    },
-    {
-      "nombre": "TVN (Chile) (1080p)",
-      "grupo": "General",
-      "url": "http://15.204.246.24:8080/TVNHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"TVN.cl@SD\" tvg-logo=\"https://i.imgur.com/3FKZHL4.png\" group-title=\"General\",TVN (Chile) (1080p)"
-    },
-    {
-      "nombre": "Universal TV Latin America (1080p)",
+      "nombre": "Univalle Television (1080p)",
       "grupo": "Undefined",
-      "url": "http://15.204.246.24:8080/UniversalHD/index.m3u8",
+      "url": "https://master.tucableip.com/univalletv/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"UniversalTVLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png\" group-title=\"Undefined\",Universal TV Latin America (1080p)"
-    },
-    {
-      "nombre": "Warner Channel Mexico (1080p) [Geo-blocked]",
-      "grupo": "Movies",
-      "url": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"WarnerChannel.us@Mexico\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png\" group-title=\"Movies\",Warner Channel Mexico (1080p) [Geo-blocked]"
+      "extinf": "#EXTINF:-1 tvg-id=\"UnivalleTelevision.bo@SD\" tvg-logo=\"https://i.imgur.com/qgrWDIs.png\" group-title=\"Undefined\",Univalle Television (1080p)"
     }
   ],
   "eliminados": [
@@ -16006,12 +14465,6 @@
       "motivo": "No encontrado (404)"
     },
     {
-      "nombre": "America TeVe (1080p)",
-      "grupo": "Undefined",
-      "url": "https://live.gideo.video/americateve2/master.m3u8",
-      "motivo": "Error conexión (503)"
-    },
-    {
       "nombre": "Andina RTV (720p)",
       "grupo": "Music",
       "url": "https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8",
@@ -16028,6 +14481,12 @@
       "grupo": "Documentary",
       "url": "http://190.128.214.97:64333/play/a01n/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Animation 24/7",
+      "grupo": "Series",
+      "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00651-babytvanimallive-english/playlist.m3u8",
+      "motivo": "Error conexión (500)"
     },
     {
       "nombre": "Anime Vision (1080p)",
@@ -16117,12 +14576,6 @@
       "nombre": "Atlantis Radio TV (720p)",
       "grupo": "General",
       "url": "https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/playlist.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "ATV Sur (1080p)",
-      "grupo": "General",
-      "url": "http://190.93.224.42/ATV-SUR/index.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
@@ -16399,7 +14852,7 @@
       "nombre": "Canal 15 El Zamorano [Not 24/7]",
       "grupo": "General",
       "url": "https://vdo.tecnoservix.stream:3007/live/canal15zamoranolive.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Canal 15 Teleor (720p)",
@@ -16552,12 +15005,6 @@
       "motivo": "No encontrado (404)"
     },
     {
-      "nombre": "Canal 7 TeleValencia (576p)",
-      "grupo": "General",
-      "url": "https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
       "nombre": "Canal 70 (1080p)",
       "grupo": "General",
       "url": "https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8",
@@ -16588,12 +15035,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Canal CHD",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
       "nombre": "Canal Cvision (720p) [Not 24/7]",
       "grupo": "General",
       "url": "https://stream.cvision.live/cvision_stream.m3u8",
@@ -16604,12 +15045,6 @@
       "grupo": "General",
       "url": "https://secure5.todostreaming.es/live/division-alm.m3u8",
       "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "Canal Dos (720p)",
-      "grupo": "General",
-      "url": "http://131.221.41.94/hls/canal2.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Canal Iglesia Luz y Verdad (1080p)",
@@ -16720,6 +15155,12 @@
       "motivo": "Error conexión (HTTPSConnectionPool(host='acceso.mediosdecostarica.com', port=3511): Max retries exceeded with url: /stream/play.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='acceso.mediosdecostarica.com', port=3511): Failed to establish a new connection: [Errno 111] Connection refused\")))"
     },
     {
+      "nombre": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
+      "grupo": "Animation;Kids",
+      "url": "http://212.5.144.156:8080/cartoon/index.m3u8",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
       "nombre": "Cartoon Network Latin America",
       "grupo": "Animation;Kids",
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8",
@@ -16736,6 +15177,12 @@
       "grupo": "Animation;Kids",
       "url": "http://45.173.12.70:8000/play/a0hh",
       "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "CAtv (1080p) [Not 24/7]",
+      "grupo": "General",
+      "url": "https://video2.getstreamhosting.com:19360/8216/8216.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "CDN Deportes (720p) [Not 24/7]",
@@ -16828,12 +15275,6 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "Conectados con Dios",
-      "grupo": "Religious",
-      "url": "https://cdn.oktvus.com/ConectadoConDios/tracks-v2a1/mono.ts.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
       "nombre": "Coral 39 (1080p) [Not 24/7]",
       "grupo": "General",
       "url": "https://hls.tvabierta.net/hls/039.m3u8",
@@ -16868,6 +15309,12 @@
       "grupo": "Religious",
       "url": "https://stream.oursnetworktv.com/latin/CristoTV/playlist.m3u8",
       "motivo": "Error SSL / Certificado"
+    },
+    {
+      "nombre": "CTT Canal 49 (1080p) [Not 24/7]",
+      "grupo": "General",
+      "url": "https://cdnfox.hostlagarto.com/cct49/index.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "CTV (Bolivia) (1080p)",
@@ -17227,7 +15674,7 @@
       "nombre": "Enlace Television (1080p)",
       "grupo": "General",
       "url": "http://181.78.12.119:16123/play/ch33/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Espiritu Santo Y Fuego TV (480p)",
@@ -17258,12 +15705,6 @@
       "grupo": "Sports",
       "url": "https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "ESPN 5 Latin America (1080p)",
-      "grupo": "Sports",
-      "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "ESPN 6 Latin America (1080p)",
@@ -17863,7 +16304,7 @@
       "nombre": "La Que Buena Atlanta",
       "grupo": "Music",
       "url": "https://streamyes.alsolnet.com/quebuenaatlanta/live/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "La Reina TV (360p) [Geo-blocked]",
@@ -17980,6 +16421,12 @@
       "motivo": "No encontrado (404)"
     },
     {
+      "nombre": "Los Simpsons 24/7",
+      "grupo": "Series",
+      "url": "https://srv4.zcast.com.br/simpsons/simpsons/playlist.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "LotPlus TV (720p)",
       "grupo": "General",
       "url": "https://ontvcable.streamottmas.workers.dev/ontvcable.m3u8",
@@ -18046,6 +16493,12 @@
       "motivo": "Error SSL / Certificado"
     },
     {
+      "nombre": "Mas Radio TV (1080p)",
+      "grupo": "General",
+      "url": "https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
       "nombre": "Maxima TV",
       "grupo": "Entertainment",
       "url": "https://maximatv.net/hls/stream.m3u8",
@@ -18100,12 +16553,6 @@
       "motivo": "No encontrado (404)"
     },
     {
-      "nombre": "Mi Musica Reggaeton (1080p)",
-      "grupo": "Music",
-      "url": "http://181.78.12.119:16123/play/ch53/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
       "nombre": "Mi Musica Romantica (1080p)",
       "grupo": "Music",
       "url": "http://168.228.44.241:9999/play/a054/index.m3u8",
@@ -18127,7 +16574,7 @@
       "nombre": "Mis vecinos los Yamada",
       "grupo": "General",
       "url": "http://ia802200.us.archive.org/26/items/Peliculas-wii/Mis%20vecinos%20los%20Yamada.mp4",
-      "motivo": "No encontrado (404)"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "MiTV (1080p)",
@@ -18169,7 +16616,7 @@
       "nombre": "Movistar Plus (576p)",
       "grupo": "Entertainment",
       "url": "http://45.4.1.201:8000/play/a19y/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Mr. Bean - Ataque de rana",
@@ -18898,6 +17345,12 @@
       "motivo": "Dominio caído / DNS"
     },
     {
+      "nombre": "Radio TV Mega (720p)",
+      "grupo": "General",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "Radio Via Libre (720p)",
       "grupo": "General",
       "url": "https://live20.bozztv.com/akamaissh101/ssh101/vialibretv/playlist.m3u8",
@@ -18932,12 +17385,6 @@
       "grupo": "General",
       "url": "https://cloudvideo.servers10.com:8081/8072/index.m3u8",
       "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "Ranchenato TV (1080p)",
-      "grupo": "Music",
-      "url": "http://181.78.12.119:16123/play/ch15/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "RAV Espanol (720p)",
@@ -19303,7 +17750,7 @@
       "nombre": "Telearuba (1080p) [Not 24/7]",
       "grupo": "General",
       "url": "https://backend-server-dot-telearuba-app.appspot.com/media/livestream13/playlist.m3u8",
-      "motivo": "Error conexión (500)"
+      "motivo": "Error conexión (503)"
     },
     {
       "nombre": "TeleBilbao (384p)",
@@ -19538,12 +17985,6 @@
       "grupo": "General",
       "url": "http://190.128.214.97:64333/play/a008/index.m3u8",
       "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "Telpin TV Canal 2 HD (1080p)",
-      "grupo": "Undefined",
-      "url": "https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8",
-      "motivo": "Error conexión (HTTPSConnectionPool(host='mistserver.telpin.com.ar', port=8443): Max retries exceeded with url: /hls/telpinlive/index.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='mistserver.telpin.com.ar', port=8443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))"
     },
     {
       "nombre": "TEN Canal 10 (720p) [Not 24/7]",
@@ -19906,12 +18347,6 @@
       "motivo": "No encontrado (404)"
     },
     {
-      "nombre": "UATV (1080p) [Not 24/7]",
-      "grupo": "Undefined",
-      "url": "https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "Ucayalina de Television (720p)",
       "grupo": "Undefined",
       "url": "https://live-evg11.tv360.bitel.com.pe/bitel/utv/playlist.m3u8",
@@ -19994,12 +18429,6 @@
       "grupo": "General",
       "url": "https://play.agenciastreaming.com:8081/uniteltv/index.m3u8",
       "motivo": "Error conexión (HTTPSConnectionPool(host='play.agenciastreaming.com', port=8081): Max retries exceeded with url: /uniteltv/index.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='play.agenciastreaming.com', port=8081): Failed to establish a new connection: [Errno 111] Connection refused\")))"
-    },
-    {
-      "nombre": "Univalle Television (1080p)",
-      "grupo": "Undefined",
-      "url": "https://master.tucableip.com/univalletv/playlist.m3u8",
-      "motivo": "Error conexión (503)"
     },
     {
       "nombre": "Universitaria TV (720p)",
@@ -20198,6 +18627,12 @@
       "grupo": "Undefined",
       "url": "https://www.sccbolivia.com/dash/720p.mpd",
       "motivo": "Error SSL / Certificado"
+    },
+    {
+      "nombre": "Yuma77",
+      "grupo": "Legislative",
+      "url": "https://securestream10.champds.com/LIVE/YumaCoAZLIVE/YumaCoAZLIVE.m3u8",
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Zaracay TV (1080p) [Not 24/7]",
