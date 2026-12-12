@@ -78,6 +78,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"HistoryLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png\" group-title=\"Documentary\",History Latin America (1080p)"
     },
     {
+      "nombre": "Investigation Discovery Latin America (1080p)",
+      "grupo": "Documentary",
+      "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"InvestigationDiscoveryLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png\" group-title=\"Documentary\",Investigation Discovery Latin America (1080p)"
+    },
+    {
       "nombre": "National Geographic Latin America (1080p)",
       "grupo": "Documentary",
       "url": "http://15.204.246.24:8080/NatGeoHD/index.m3u8",
@@ -454,13 +461,6 @@
       "url": "https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8?PlaylistM3UCL",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"862\" tvg-name=\"Oasis TV\" tvg-logo=\"https://cdn.m3u.cl/logo/862_Oasis_TV.png\", Oasis TV | CO"
-    },
-    {
-      "nombre": "Panche Television",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
     },
     {
       "nombre": "RCN HD2 (1080p)",
@@ -1059,7 +1059,15 @@
     }
   ],
   "agregados": [],
-  "recuperados": [],
+  "recuperados": [
+    {
+      "nombre": "Investigation Discovery Latin America (1080p)",
+      "grupo": "Documentary",
+      "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"InvestigationDiscoveryLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png\" group-title=\"Documentary\",Investigation Discovery Latin America (1080p)"
+    }
+  ],
   "eliminados": [
     {
       "nombre": "Amordiscos TV | CO",
@@ -1266,12 +1274,6 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "Investigation Discovery Latin America (1080p)",
-      "grupo": "Documentary",
-      "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "MaxTV [Not 24/7]",
       "grupo": "Entertainment",
       "url": "https://inliveserver.com:1936/8078/8078/playlist.m3u8",
@@ -1305,6 +1307,12 @@
       "nombre": "Ondambiental TV (360p)",
       "grupo": "Culture;Music",
       "url": "https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Panche Television",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {

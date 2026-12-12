@@ -890,6 +890,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"MyZenTV.fr@SD\" tvg-logo=\"https://i.imgur.com/fIi8o0C.png\" group-title=\"Relax\",MyZen TV (720p)"
     },
     {
+      "nombre": "Evandis Gospel TV (1080p)",
+      "grupo": "Religious",
+      "url": "https://evandis.streamakaci.tv/str_evandis_evandis/str_evandis_multi/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"EvandisGospelTV.fr@SD\" tvg-logo=\"https://i.imgur.com/v8TiqhH.png\" group-title=\"Religious\",Evandis Gospel TV (1080p)"
+    },
+    {
       "nombre": "Science & Vie TV (720p)",
       "grupo": "Science",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8",
@@ -1178,7 +1185,15 @@
     }
   ],
   "agregados": [],
-  "recuperados": [],
+  "recuperados": [
+    {
+      "nombre": "Evandis Gospel TV (1080p)",
+      "grupo": "Religious",
+      "url": "https://evandis.streamakaci.tv/str_evandis_evandis/str_evandis_multi/playlist.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"EvandisGospelTV.fr@SD\" tvg-logo=\"https://i.imgur.com/v8TiqhH.png\" group-title=\"Religious\",Evandis Gospel TV (1080p)"
+    }
+  ],
   "eliminados": [
     {
       "nombre": "6ter",
@@ -1347,12 +1362,6 @@
       "grupo": "France",
       "url": "https://www.youtube.com/euronewsfr/live",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Evandis Gospel TV (1080p)",
-      "grupo": "Religious",
-      "url": "https://evandis.streamakaci.tv/str_evandis_evandis/str_evandis_multi/playlist.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "France 24 Ⓨ",
