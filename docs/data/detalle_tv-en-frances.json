@@ -1185,15 +1185,7 @@
     }
   ],
   "agregados": [],
-  "recuperados": [
-    {
-      "nombre": "Evandis Gospel TV (1080p)",
-      "grupo": "Religious",
-      "url": "https://evandis.streamakaci.tv/str_evandis_evandis/str_evandis_multi/playlist.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"EvandisGospelTV.fr@SD\" tvg-logo=\"https://i.imgur.com/v8TiqhH.png\" group-title=\"Religious\",Evandis Gospel TV (1080p)"
-    }
-  ],
+  "recuperados": [],
   "eliminados": [
     {
       "nombre": "6ter",

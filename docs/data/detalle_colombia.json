@@ -463,6 +463,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"862\" tvg-name=\"Oasis TV\" tvg-logo=\"https://cdn.m3u.cl/logo/862_Oasis_TV.png\", Oasis TV | CO"
     },
     {
+      "nombre": "Panche Television",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
+    },
+    {
       "nombre": "RCN HD2 (1080p)",
       "grupo": "General",
       "url": "http://181.78.14.26:4000/play/a07m/index.m3u8",
@@ -636,6 +643,20 @@
       "url": "https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"TVNGlobal.co@SD\" tvg-logo=\"https://i.imgur.com/1TcZUzH.png\" group-title=\"General\",TVN Global"
+    },
+    {
+      "nombre": "Veo Television",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"VeoTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/9tZae88.png\" group-title=\"General\",Veo Television"
+    },
+    {
+      "nombre": "Veo TV | CO",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"1157\" tvg-name=\"Veo TV\" tvg-logo=\"https://cdn.m3u.cl/logo/1157_Veo_TV.png\", Veo TV | CO"
     },
     {
       "nombre": "Discovery Kids Latin America Colombia (1080p)",
@@ -1061,11 +1082,25 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Investigation Discovery Latin America (1080p)",
-      "grupo": "Documentary",
-      "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
+      "nombre": "Panche Television",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"InvestigationDiscoveryLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png\" group-title=\"Documentary\",Investigation Discovery Latin America (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
+    },
+    {
+      "nombre": "Veo Television",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"VeoTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/9tZae88.png\" group-title=\"General\",Veo Television"
+    },
+    {
+      "nombre": "Veo TV | CO",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"1157\" tvg-name=\"Veo TV\" tvg-logo=\"https://cdn.m3u.cl/logo/1157_Veo_TV.png\", Veo TV | CO"
     }
   ],
   "eliminados": [
@@ -1310,12 +1345,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Panche Television",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
       "nombre": "Star Channel (Colombia) (1080p)",
       "grupo": "Movies;Series",
       "url": "http://190.61.47.54:8000/play/a035/index.m3u8",
@@ -1458,18 +1487,6 @@
       "grupo": "Music",
       "url": "https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8",
       "motivo": "Conexión rechazada (Servidor apagado)"
-    },
-    {
-      "nombre": "Veo Television",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "Veo TV | CO",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Vive TV (1080p)",
