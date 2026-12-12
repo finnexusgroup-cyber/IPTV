@@ -197,6 +197,19 @@
     .ql-info { min-width: 0; flex: 1; }
     .ql-name { font-weight: 700; font-size: 13px; margin-bottom: 3px; }
     .ql-url { font-family: monospace; font-size: 11px; color: var(--blue); overflow-wrap: anywhere; word-break: break-all; line-height: 1.35; }
+    .source-help { color: var(--muted); font-size: 12px; line-height: 1.5; margin-top: 6px; }
+    .source-list { display: grid; gap: 10px; margin-top: 12px; }
+    .source-item { min-width: 0; padding: 12px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--border); }
+    .source-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .source-info { min-width: 0; }
+    .source-name { color: var(--text); font-size: 13px; font-weight: 700; overflow-wrap: anywhere; }
+    a.source-name { color: var(--blue); text-decoration: none; }
+    a.source-name:hover { text-decoration: underline; }
+    .source-host { color: var(--muted); font-size: 11px; margin-top: 3px; overflow-wrap: anywhere; }
+    .source-count { flex-shrink: 0; color: var(--green); font-size: 14px; font-weight: 800; }
+    .source-bar { height: 5px; background: var(--bg); border-radius: 999px; overflow: hidden; margin-top: 10px; }
+    .source-bar-fill { height: 100%; background: linear-gradient(90deg, var(--green), #34d399); }
+    .source-metrics { display: flex; flex-wrap: wrap; gap: 6px 14px; color: var(--muted); font-size: 11px; margin-top: 7px; }
     .url-copy-row { display: flex; gap: 8px; margin-top: 8px; width: 100%; }
     .url-copy-row input { flex: 1; min-width: 0; font-family: monospace; font-size: 12px; color: var(--blue); }
 
@@ -395,6 +408,12 @@
         <div class="kpi-card"><div class="kpi-top"><span>Agregados</span></div><div class="kpi-val c-blue" id="kpiAgregados">0</div></div>
         <div class="kpi-card"><div class="kpi-top"><span>Recuperados</span></div><div class="kpi-val c-purple" id="kpiRecuperados">0</div></div>
         <div class="kpi-card"><div class="kpi-top"><span>Caídos</span></div><div class="kpi-val c-red" id="kpiEliminados">0</div></div>
+      </div>
+
+      <div class="card">
+        <div class="sec-title"><span>Aporte de fuentes a esta lista</span><span id="fuentesTotalActivos" style="color:var(--green);"></span></div>
+        <p class="source-help">Canales únicos que quedaron en la lista después de quitar duplicados y comprobar su estado. Si una URL aparece en varias fuentes, se atribuye a la primera.</p>
+        <div class="source-list" id="fuentesDetalle"></div>
       </div>
 
       <div class="grid-equal">
@@ -614,6 +633,29 @@
       document.getElementById("kpiAgregados").textContent = c.agregados || 0;
       document.getElementById("kpiRecuperados").textContent = c.recuperados || 0;
       document.getElementById("kpiEliminados").textContent = c.eliminados || 0;
+
+      const fuentes = Array.isArray(l.fuentes) ? l.fuentes : [];
+      const fuentesTotalActivos = fuentes.reduce((total, fuente) => total + (Number(fuente.activos) || 0), 0);
+      document.getElementById("fuentesTotalActivos").textContent = fuentes.length
+        ? `${fuentesTotalActivos} de ${c.activos || 0} activos`
+        : "";
+      document.getElementById("fuentesDetalle").innerHTML = fuentes.length ? fuentes.map(fuente => {
+        const activos = Number(fuente.activos) || 0;
+        const caidos = Number(fuente.caidos) || 0;
+        const duplicados = Number(fuente.duplicados) || 0;
+        const porcentaje = c.activos ? Math.min(100, (activos / c.activos) * 100) : 0;
+        const enlace = /^https?:\/\//i.test(fuente.url || "")
+          ? `<a class="source-name" href="${esc(fuente.url)}" target="_blank" rel="noopener">${esc(fuente.nombre)}</a>`
+          : `<span class="source-name">${esc(fuente.nombre)}</span>`;
+        return `<div class="source-item">
+          <div class="source-head">
+            <div class="source-info">${enlace}<div class="source-host">${esc(fuente.host || "")}</div></div>
+            <span class="source-count">${activos} activos</span>
+          </div>
+          <div class="source-bar"><div class="source-bar-fill" style="width:${porcentaje}%"></div></div>
+          <div class="source-metrics"><span>${Number(fuente.unicos) || 0} únicos</span><span>${caidos} caídos</span><span>${duplicados} duplicados</span></div>
+        </div>`;
+      }).join("") : `<div class="empty-state">El detalle por fuente se genera al actualizar las listas.<br><a class="btn-link btn-sec btn-sm" style="margin-top:10px;" href="https://github.com/finnexusgroup-cyber/IPTV/actions/workflows/actualizar.yml" target="_blank" rel="noopener">Ejecutar actualización</a></div>`;
 
       const s = l.stats || {};
       document.getElementById("techBreakdown").innerHTML = `
