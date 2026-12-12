@@ -281,6 +281,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Canal55TelemoriscoTV.co@SD\" tvg-logo=\"https://i.imgur.com/9BwZyhM.jpg\" group-title=\"General\",Canal 55 Telemorisco TV (1080p)"
     },
     {
+      "nombre": "Canal 8 Sincelejo (720p)",
+      "grupo": "General",
+      "url": "http://181.78.21.38:8000/play/a0df/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Canal8Sincelejo.co@SD\" tvg-logo=\"https://i.imgur.com/6lAA8lL.png\" group-title=\"General\",Canal 8 Sincelejo (720p)"
+    },
+    {
       "nombre": "Canal 8 TV+ (720p)",
       "grupo": "General",
       "url": "https://movil.ejeserver.com/live/canal8tv.m3u8",
@@ -393,13 +400,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CNCTulua.co@SD\" tvg-logo=\"https://i.imgur.com/NCzpcqm.png\" group-title=\"General\",CNC Tulua (1080p)"
     },
     {
-      "nombre": "Enlace Television (1080p)",
-      "grupo": "General",
-      "url": "http://181.78.12.119:16123/play/ch33/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"EnlaceTelevision.co@SD\" tvg-logo=\"https://cdn.colombia.com/canales/enlace-television-3301.jpg\" group-title=\"General\",Enlace Television (1080p)"
-    },
-    {
       "nombre": "Huila TV (1080p)",
       "grupo": "General",
       "url": "https://server.asilivehd.com:3333/live/huilatvlive.m3u8",
@@ -428,11 +428,25 @@
       "extinf": "#EXTINF:-1 tvg-id=\"NSTV.co@SD\" tvg-logo=\"https://i.imgur.com/ES6xFAv.png\" group-title=\"General\",NSTV (1080p)"
     },
     {
+      "nombre": "Panche Television",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
+    },
+    {
       "nombre": "RCN HD2 (1080p)",
       "grupo": "General",
       "url": "http://181.78.14.26:4000/play/a07m/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"RCNHD2.co@SD\" tvg-logo=\"https://i.imgur.com/SrMPTfc.png\" group-title=\"General\",RCN HD2 (1080p)"
+    },
+    {
+      "nombre": "Satel Canal 4",
+      "grupo": "General",
+      "url": "https://server.asilivehd.com/live/canal4tv.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"SatelCanal4.co@SD\" tvg-logo=\"https://i.imgur.com/DCBjzd6.png\" group-title=\"General\",Satel Canal 4"
     },
     {
       "nombre": "Senal Colombia (1080p)",
@@ -664,6 +678,13 @@
       "url": "https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"ParrandaVallenata.co@SD\" tvg-logo=\"https://i.imgur.com/BzBX7Qx.jpeg\" group-title=\"Music\",Parranda Vallenata (720p)"
+    },
+    {
+      "nombre": "Radiola TV (1080p)",
+      "grupo": "Music",
+      "url": "http://158.172.217.18:8000/play/a01k/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"RadiolaTV.co@SD\" tvg-logo=\"https://i.imgur.com/3AXjotA.jpg\" group-title=\"Music\",Radiola TV (1080p)"
     },
     {
       "nombre": "Radionica (720p)",
@@ -956,34 +977,35 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Canal CHD",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CanalCHD.co@SD\" tvg-logo=\"https://i.imgur.com/cNv1MPs.jpeg\" group-title=\"General\",Canal CHD"
-    },
-    {
-      "nombre": "NSTV (1080p)",
-      "grupo": "General",
-      "url": "https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"NSTV.co@SD\" tvg-logo=\"https://i.imgur.com/ES6xFAv.png\" group-title=\"General\",NSTV (1080p)"
-    },
-    {
-      "nombre": "Soona TV",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"SoonaTV.co@SD\" tvg-logo=\"https://i.imgur.com/Pk8zzTL.jpeg\" group-title=\"General\",Soona TV"
-    }
-  ],
-  "eliminados": [
-    {
       "nombre": "Canal 8 Sincelejo (720p)",
       "grupo": "General",
       "url": "http://181.78.21.38:8000/play/a0df/index.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"Canal8Sincelejo.co@SD\" tvg-logo=\"https://i.imgur.com/6lAA8lL.png\" group-title=\"General\",Canal 8 Sincelejo (720p)"
     },
+    {
+      "nombre": "Panche Television",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
+    },
+    {
+      "nombre": "Radiola TV (1080p)",
+      "grupo": "Music",
+      "url": "http://158.172.217.18:8000/play/a01k/index.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"RadiolaTV.co@SD\" tvg-logo=\"https://i.imgur.com/3AXjotA.jpg\" group-title=\"Music\",Radiola TV (1080p)"
+    },
+    {
+      "nombre": "Satel Canal 4",
+      "grupo": "General",
+      "url": "https://server.asilivehd.com/live/canal4tv.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"SatelCanal4.co@SD\" tvg-logo=\"https://i.imgur.com/DCBjzd6.png\" group-title=\"General\",Satel Canal 4"
+    }
+  ],
+  "eliminados": [
     {
       "nombre": "Canal Institucional (1080p)",
       "grupo": "General",
@@ -1057,6 +1079,12 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "Enlace Television (1080p)",
+      "grupo": "General",
+      "url": "http://181.78.12.119:16123/play/ch33/index.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "ESPN 3 Latin America (1080p)",
       "grupo": "Sports",
       "url": "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8",
@@ -1115,24 +1143,6 @@
       "grupo": "Culture;Music",
       "url": "https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Panche Television",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Radiola TV (1080p)",
-      "grupo": "Music",
-      "url": "http://158.172.217.18:8000/play/a01k/index.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "Satel Canal 4",
-      "grupo": "General",
-      "url": "https://server.asilivehd.com/live/canal4tv.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Star Channel (Colombia) (1080p)",

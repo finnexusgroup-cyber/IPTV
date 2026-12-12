@@ -1219,59 +1219,8 @@
       "extinf": "#EXTINF:-1 tvg-id=\"VosgesTV.fr@SD\" tvg-logo=\"https://i.imgur.com/7y7ancc.png\" group-title=\"Undefined\",Vosges TV (576p) [Not 24/7]"
     }
   ],
-  "agregados": [
-    {
-      "nombre": "TV Alsace (1080p)",
-      "grupo": "General",
-      "url": "https://tvs.kasumay.international/hls/radioalsace.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"TVAlsace.fr@HD\" tvg-logo=\"https://academie.kasumay.international/ico/radioalsace.png\" group-title=\"General\",TV Alsace (1080p)"
-    },
-    {
-      "nombre": "TV Mulhouse (1080p)",
-      "grupo": "General",
-      "url": "https://tvs.kasumay.international/hls/radiomulhouse.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"TVMulhouse.fr@HD\" tvg-logo=\"https://academie.kasumay.international/ico/radiomulhouse.png\" group-title=\"General\",TV Mulhouse (1080p)"
-    }
-  ],
-  "recuperados": [
-    {
-      "nombre": "Canal J (1080p)",
-      "grupo": "Kids",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CanalJ.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png\" group-title=\"Kids\",Canal J (1080p)"
-    },
-    {
-      "nombre": "Comedie+ (1080p)",
-      "grupo": "Comedy",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ComediePlus.fr@SD\" tvg-logo=\"https://i.imgur.com/ArgX0Af.png\" group-title=\"Comedy\",Comedie+ (1080p)"
-    },
-    {
-      "nombre": "Cine+ Classic (1080p)",
-      "grupo": "Movies",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CinePlusClassic.fr@SD\" tvg-logo=\"https://i.imgur.com/y2zeLS3.jpeg\" group-title=\"Movies\",Cine+ Classic (1080p)"
-    },
-    {
-      "nombre": "Disney Channel (France)",
-      "grupo": "Kids",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannel.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg\" group-title=\"Kids\",Disney Channel (France)"
-    },
-    {
-      "nombre": "France 24 (1080p)",
-      "grupo": "News",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-logo=\"https://i.imgur.com/u8N6uoj.png\" group-title=\"News\",France 24 (1080p)"
-    }
-  ],
+  "agregados": [],
+  "recuperados": [],
   "eliminados": [
     {
       "nombre": "6ter",

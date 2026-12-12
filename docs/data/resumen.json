@@ -1,37 +1,50 @@
 {
-  "ultimaActualizacion": "11/12/2026 20:51",
+  "ultimaActualizacion": "11/12/2026 21:17",
   "listas": [
     {
       "id": "colombia",
       "nombre": "Colombia",
       "fuente": "Fuentes/Colombia",
       "archivoM3U": "colombia.m3u",
-      "actualizadoEn": "11/12/2026 20:51",
+      "actualizadoEn": "11/12/2026 21:17",
       "conteos": {
         "total": 177,
-        "activos": 136,
+        "activos": 139,
         "agregados": 0,
-        "recuperados": 3,
-        "eliminados": 41
+        "recuperados": 4,
+        "eliminados": 38
       },
+      "fuentes": [
+        {
+          "id": "https://iptv-org.github.io/iptv/countries/co.m3u",
+          "nombre": "co.m3u",
+          "url": "https://iptv-org.github.io/iptv/countries/co.m3u",
+          "host": "iptv-org.github.io",
+          "total": 177,
+          "unicos": 177,
+          "duplicados": 0,
+          "activos": 139,
+          "caidos": 38
+        }
+      ],
       "stats": {
-        "https": 68,
-        "http": 68,
-        "hls": 133,
+        "https": 70,
+        "http": 69,
+        "hls": 136,
         "continuo": 3,
         "geoBlocked": 1,
         "not247": 8,
         "topGrupos": [
           {
             "nombre": "General",
-            "total": 46
-          },
-          {
-            "nombre": "Religious",
-            "total": 14
+            "total": 48
           },
           {
             "nombre": "Music",
+            "total": 15
+          },
+          {
+            "nombre": "Religious",
             "total": 14
           },
           {
@@ -67,26 +80,26 @@
             "total": 4
           },
           {
-            "nombre": "Education",
+            "nombre": "Outdoor",
             "total": 2
           }
         ],
         "errores": [
           {
             "tipo": "Bloqueado / 403 / HTML",
-            "total": 15
+            "total": 14
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
             "total": 9
           },
           {
-            "tipo": "No encontrado (404)",
-            "total": 7
-          },
-          {
             "tipo": "Error SSL / Certificado",
             "total": 6
+          },
+          {
+            "tipo": "No encontrado (404)",
+            "total": 5
           },
           {
             "tipo": "Dominio caído / DNS",
@@ -112,29 +125,108 @@
       "nombre": "TV en Español",
       "fuente": "Fuentes/TV en Español",
       "archivoM3U": "tv-en-espanol.m3u",
-      "actualizadoEn": "11/12/2026 20:52",
+      "actualizadoEn": "11/12/2026 21:19",
       "conteos": {
         "total": 2952,
-        "activos": 1813,
-        "agregados": 14,
-        "recuperados": 31,
-        "eliminados": 1139
+        "activos": 1817,
+        "agregados": 0,
+        "recuperados": 13,
+        "eliminados": 1135
       },
+      "fuentes": [
+        {
+          "id": "https://iptv-org.github.io/iptv/languages/spa.m3u",
+          "nombre": "spa.m3u",
+          "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
+          "host": "iptv-org.github.io",
+          "total": 2455,
+          "unicos": 2455,
+          "duplicados": 0,
+          "activos": 1817,
+          "caidos": 638
+        },
+        {
+          "id": "https://i.mjh.nz/PlutoTV/mx.m3u8",
+          "nombre": "mx.m3u8",
+          "url": "https://i.mjh.nz/PlutoTV/mx.m3u8",
+          "host": "i.mjh.nz",
+          "total": 1,
+          "unicos": 1,
+          "duplicados": 0,
+          "activos": 0,
+          "caidos": 1
+        },
+        {
+          "id": "https://i.mjh.nz/SamsungTVPlus/mx.m3u8",
+          "nombre": "mx.m3u8",
+          "url": "https://i.mjh.nz/SamsungTVPlus/mx.m3u8",
+          "host": "i.mjh.nz",
+          "total": 1,
+          "unicos": 1,
+          "duplicados": 0,
+          "activos": 0,
+          "caidos": 1
+        },
+        {
+          "id": "https://i.mjh.nz/PlutoTV/es.m3u8",
+          "nombre": "es.m3u8",
+          "url": "https://i.mjh.nz/PlutoTV/es.m3u8",
+          "host": "i.mjh.nz",
+          "total": 1,
+          "unicos": 1,
+          "duplicados": 0,
+          "activos": 0,
+          "caidos": 1
+        },
+        {
+          "id": "https://i.mjh.nz/SamsungTVPlus/es.m3u8",
+          "nombre": "es.m3u8",
+          "url": "https://i.mjh.nz/SamsungTVPlus/es.m3u8",
+          "host": "i.mjh.nz",
+          "total": 1,
+          "unicos": 1,
+          "duplicados": 0,
+          "activos": 0,
+          "caidos": 1
+        },
+        {
+          "id": "https://www.apsattv.com/distrotv.m3u",
+          "nombre": "distrotv.m3u",
+          "url": "https://www.apsattv.com/distrotv.m3u",
+          "host": "www.apsattv.com",
+          "total": 1,
+          "unicos": 1,
+          "duplicados": 0,
+          "activos": 0,
+          "caidos": 1
+        },
+        {
+          "id": "https://raw.githubusercontent.com/vivemastv/IPTV/refs/heads/master/PREMIUN/LATINOS/M3UP001",
+          "nombre": "M3UP001",
+          "url": "https://raw.githubusercontent.com/vivemastv/IPTV/refs/heads/master/PREMIUN/LATINOS/M3UP001",
+          "host": "raw.githubusercontent.com",
+          "total": 494,
+          "unicos": 492,
+          "duplicados": 2,
+          "activos": 0,
+          "caidos": 492
+        }
+      ],
       "stats": {
-        "https": 1498,
-        "http": 315,
-        "hls": 1791,
+        "https": 1499,
+        "http": 318,
+        "hls": 1795,
         "continuo": 22,
         "geoBlocked": 54,
         "not247": 296,
         "topGrupos": [
           {
             "nombre": "General",
-            "total": 658
+            "total": 660
           },
           {
             "nombre": "Undefined",
-            "total": 205
+            "total": 204
           },
           {
             "nombre": "Music",
@@ -146,11 +238,11 @@
           },
           {
             "nombre": "Entertainment",
-            "total": 132
+            "total": 133
           },
           {
             "nombre": "News",
-            "total": 84
+            "total": 85
           },
           {
             "nombre": "Movies",
@@ -166,7 +258,7 @@
           },
           {
             "nombre": "Kids",
-            "total": 32
+            "total": 31
           },
           {
             "nombre": "Legislative",
@@ -184,7 +276,7 @@
           },
           {
             "tipo": "No encontrado (404)",
-            "total": 227
+            "total": 224
           },
           {
             "tipo": "Bloqueado / 403 / HTML",
@@ -192,26 +284,26 @@
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
-            "total": 92
+            "total": 93
           },
           {
             "tipo": "Error SSL / Certificado",
             "total": 66
           },
           {
-            "tipo": "Error conexión (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-            "total": 4
-          },
-          {
             "tipo": "Error conexión (504)",
             "total": 4
           },
           {
-            "tipo": "Error conexión (500)",
+            "tipo": "Error conexión (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
             "total": 3
           },
           {
             "tipo": "Error conexión (503)",
+            "total": 3
+          },
+          {
+            "tipo": "Error conexión (500)",
             "total": 3
           },
           {
@@ -231,6 +323,10 @@
             "total": 1
           },
           {
+            "tipo": "Error conexión (HTTPSConnectionPool(host='bst.buin.cl', port=443): Max retries exceeded with url: /0.m3u8 (Caused by NameResolutionError(\"HTTPSConnection(host='bst.buin.cl', port=443): Failed to resolve 'bst.buin.cl' ([Errno -5] No address associated with hostname)\")))",
+            "total": 1
+          },
+          {
             "tipo": "Error conexión (HTTPSConnectionPool(host='d2hha8xu9trvi8.cloudfront.net', port=443): Max retries exceeded with url: /ts:abr.m3u8 (Caused by NameResolutionError(\"HTTPSConnection(host='d2hha8xu9trvi8.cloudfront.net', port=443): Failed to resolve 'd2hha8xu9trvi8.cloudfront.net' ([Errno -5] No address associated with hostname)\")))",
             "total": 1
           },
@@ -244,10 +340,6 @@
           },
           {
             "tipo": "Error conexión (HTTPSConnectionPool(host='play.agenciastreaming.com', port=8081): Max retries exceeded with url: /tvwanka/tracks-v1/index.fmp4.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='play.agenciastreaming.com', port=8081): Failed to establish a new connection: [Errno 111] Connection refused\")))",
-            "total": 1
-          },
-          {
-            "tipo": "Error conexión (HTTPSConnectionPool(host='bst.buin.cl', port=443): Max retries exceeded with url: /0.m3u8 (Caused by NameResolutionError(\"HTTPSConnection(host='bst.buin.cl', port=443): Failed to resolve 'bst.buin.cl' ([Errno -5] No address associated with hostname)\")))",
             "total": 1
           },
           {
@@ -268,10 +360,6 @@
           },
           {
             "tipo": "Error conexión (HTTPSConnectionPool(host='cloud37.ecuatel.com', port=443): Max retries exceeded with url: /ciracutv/live/manifest.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='cloud37.ecuatel.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")))",
-            "total": 1
-          },
-          {
-            "tipo": "Error conexión ((\"Connection broken: InvalidChunkLength(got length b'\\\\r\\\\n', 0 bytes read)\", InvalidChunkLength(got length b'\\r\\n', 0 bytes read)))",
             "total": 1
           },
           {
@@ -391,11 +479,11 @@
             "total": 1
           },
           {
-            "tipo": "Error conexión (HTTPSConnectionPool(host='cloud37.ecuatel.com', port=443): Max retries exceeded with url: /vostv/live/manifest.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='cloud37.ecuatel.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")))",
+            "tipo": "Error conexión (HTTPSConnectionPool(host='d3q93l5bumjyoq.cloudfront.net', port=443): Max retries exceeded with url: /index.m3u8 (Caused by NameResolutionError(\"HTTPSConnection(host='d3q93l5bumjyoq.cloudfront.net', port=443): Failed to resolve 'd3q93l5bumjyoq.cloudfront.net' ([Errno -5] No address associated with hostname)\")))",
             "total": 1
           },
           {
-            "tipo": "Error conexión (HTTPSConnectionPool(host='d3q93l5bumjyoq.cloudfront.net', port=443): Max retries exceeded with url: /index.m3u8 (Caused by NameResolutionError(\"HTTPSConnection(host='d3q93l5bumjyoq.cloudfront.net', port=443): Failed to resolve 'd3q93l5bumjyoq.cloudfront.net' ([Errno -5] No address associated with hostname)\")))",
+            "tipo": "Error conexión (HTTPSConnectionPool(host='cloud37.ecuatel.com', port=443): Max retries exceeded with url: /vostv/live/manifest.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='cloud37.ecuatel.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")))",
             "total": 1
           },
           {
@@ -418,14 +506,71 @@
       "nombre": "TV en Francés",
       "fuente": "Fuentes/TV en Francés",
       "archivoM3U": "tv-en-frances.m3u",
-      "actualizadoEn": "11/12/2026 20:52",
+      "actualizadoEn": "11/12/2026 21:19",
       "conteos": {
         "total": 265,
         "activos": 174,
-        "agregados": 2,
-        "recuperados": 5,
+        "agregados": 0,
+        "recuperados": 0,
         "eliminados": 91
       },
+      "fuentes": [
+        {
+          "id": "canales.txt",
+          "nombre": "canales.txt",
+          "url": "",
+          "host": "Archivo local",
+          "total": 232,
+          "unicos": 232,
+          "duplicados": 0,
+          "activos": 168,
+          "caidos": 64
+        },
+        {
+          "id": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+          "nombre": "fr.m3u",
+          "url": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+          "host": "iptv-org.github.io",
+          "total": 230,
+          "unicos": 2,
+          "duplicados": 228,
+          "activos": 2,
+          "caidos": 0
+        },
+        {
+          "id": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_france.m3u8",
+          "nombre": "playlist_france.m3u8",
+          "url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_france.m3u8",
+          "host": "raw.githubusercontent.com",
+          "total": 33,
+          "unicos": 29,
+          "duplicados": 4,
+          "activos": 4,
+          "caidos": 25
+        },
+        {
+          "id": "https://i.mjh.nz/PlutoTV/fr.m3u8",
+          "nombre": "fr.m3u8",
+          "url": "https://i.mjh.nz/PlutoTV/fr.m3u8",
+          "host": "i.mjh.nz",
+          "total": 1,
+          "unicos": 1,
+          "duplicados": 0,
+          "activos": 0,
+          "caidos": 1
+        },
+        {
+          "id": "https://i.mjh.nz/SamsungTVPlus/fr.m3u8",
+          "nombre": "fr.m3u8",
+          "url": "https://i.mjh.nz/SamsungTVPlus/fr.m3u8",
+          "host": "i.mjh.nz",
+          "total": 1,
+          "unicos": 1,
+          "duplicados": 0,
+          "activos": 0,
+          "caidos": 1
+        }
+      ],
       "stats": {
         "https": 166,
         "http": 8,
@@ -435,11 +580,11 @@
         "not247": 3,
         "topGrupos": [
           {
-            "nombre": "General",
+            "nombre": "Movies",
             "total": 21
           },
           {
-            "nombre": "Movies",
+            "nombre": "General",
             "total": 21
           },
           {
@@ -467,11 +612,11 @@
             "total": 8
           },
           {
-            "nombre": "Sports",
+            "nombre": "Documentary",
             "total": 7
           },
           {
-            "nombre": "Documentary",
+            "nombre": "Sports",
             "total": 7
           },
           {
@@ -525,6 +670,42 @@
     }
   ],
   "historial": [
+    {
+      "nombreLista": "Colombia",
+      "fecha": "11/12/2026 21:17",
+      "tipoEjecucion": "Cambio en fuentes",
+      "conteos": {
+        "total": 177,
+        "activos": 139,
+        "agregados": 0,
+        "recuperados": 4,
+        "eliminados": 38
+      }
+    },
+    {
+      "nombreLista": "TV en Español",
+      "fecha": "11/12/2026 21:19",
+      "tipoEjecucion": "Cambio en fuentes",
+      "conteos": {
+        "total": 2952,
+        "activos": 1817,
+        "agregados": 0,
+        "recuperados": 13,
+        "eliminados": 1135
+      }
+    },
+    {
+      "nombreLista": "TV en Francés",
+      "fecha": "11/12/2026 21:19",
+      "tipoEjecucion": "Cambio en fuentes",
+      "conteos": {
+        "total": 265,
+        "activos": 174,
+        "agregados": 0,
+        "recuperados": 0,
+        "eliminados": 91
+      }
+    },
     {
       "nombreLista": "Colombia",
       "fecha": "11/12/2026 20:51",
@@ -847,45 +1028,6 @@
         "agregados": 162,
         "recuperados": 0,
         "eliminados": 68
-      }
-    },
-    {
-      "idLista": "espanol",
-      "nombreLista": "TV en Español",
-      "tipoEjecucion": "Ejecución manual",
-      "fecha": "10/12/2026 14:35",
-      "conteos": {
-        "total": 2463,
-        "activos": 1849,
-        "agregados": 1849,
-        "recuperados": 0,
-        "eliminados": 614
-      }
-    },
-    {
-      "idLista": "frances",
-      "nombreLista": "TV en Francés",
-      "tipoEjecucion": "Ejecución manual",
-      "fecha": "10/12/2026 14:34",
-      "conteos": {
-        "total": 228,
-        "activos": 181,
-        "agregados": 181,
-        "recuperados": 0,
-        "eliminados": 47
-      }
-    },
-    {
-      "idLista": "colombia",
-      "nombreLista": "Colombia",
-      "tipoEjecucion": "Ejecución manual",
-      "fecha": "10/12/2026 14:34",
-      "conteos": {
-        "total": 186,
-        "activos": 130,
-        "agregados": 130,
-        "recuperados": 0,
-        "eliminados": 56
       }
     }
   ]
