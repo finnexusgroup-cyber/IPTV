@@ -1,0 +1,85 @@
+name: Preparar aporte de la comunidad
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  preparar:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'aporte-comunidad') &&
+      github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Revisar si ya existe un pull request
+        id: existente
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          BRANCH="aporte-issue-${ISSUE_NUMBER}"
+          PR_URL=$(gh pr list --repo "$REPOSITORY" --head "$REPOSITORY:$BRANCH" --state open --json url --jq '.[0].url // empty')
+          echo "url=$PR_URL" >> "$GITHUB_OUTPUT"
+
+      - name: Avisar que el aporte ya tiene pull request
+        if: steps.existente.outputs.url != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          PR_URL: ${{ steps.existente.outputs.url }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body "Este aporte ya tiene un pull request abierto: $PR_URL. Puedes revisar su estado allí."
+
+      - name: Preparar archivo con el formato correcto
+        id: aporte
+        if: steps.existente.outputs.url == ''
+        run: python3 scripts/preparar_aporte.py "$GITHUB_EVENT_PATH" "$GITHUB_OUTPUT"
+
+      - name: Avisar que el enlace ya existe
+        if: steps.existente.outputs.url == '' && steps.aporte.outputs.outcome == 'duplicate'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          TARGET_FILE: ${{ steps.aporte.outputs.target_file }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body "¡Gracias por aportar! Este enlace ya aparece en \`$TARGET_FILE\`, así que no hace falta crear otro pull request."
+
+      - name: Crear pull request para revisión
+        if: steps.existente.outputs.url == '' && steps.aporte.outputs.outcome == 'ready'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ steps.aporte.outputs.issue_number }}
+          TARGET_FILE: ${{ steps.aporte.outputs.target_file }}
+        run: |
+          git config user.name "IPTV Community Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          BRANCH="aporte-issue-${ISSUE_NUMBER}"
+          git switch -c "$BRANCH"
+          git add -- "$TARGET_FILE"
+          git commit -m "Prepare community contribution #${ISSUE_NUMBER}"
+          git push --set-upstream origin "$BRANCH"
+          PR_URL=$(gh pr create \
+            --base main \
+            --head "$BRANCH" \
+            --title "Aporte comunitario #${ISSUE_NUMBER}" \
+            --body "$(printf 'Propuesta preparada automáticamente desde el issue #%s. Revisa el enlace y el formato antes de integrar.\n\nCloses #%s' "$ISSUE_NUMBER" "$ISSUE_NUMBER")")
+          gh issue comment "$ISSUE_NUMBER" --body "¡Gracias por contribuir! Ya preparé el pull request con el formato y destino seleccionados: $PR_URL. Al integrarlo, el issue se cerrará automáticamente."
+
+      - name: Explicar cómo corregir el formulario
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body "No pude preparar el aporte: revisa que hayas seleccionado una lista y un tipo válidos, que la URL empiece por http:// o https:// y que hayas confirmado el uso responsable. Puedes corregir los campos y volver a enviar la sugerencia."

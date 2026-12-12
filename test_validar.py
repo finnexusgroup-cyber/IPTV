@@ -248,6 +248,41 @@ class PeliculasTests(unittest.TestCase):
         self.assertEqual(len(canales), 1)
         self.assertEqual(canales[0]["url"], "https://media.test/live.m3u8")
 
+    def test_reads_generated_contribution_files_for_movies(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            carpeta = Path(tmp)
+            (carpeta / "aporte-123.txt").write_text(
+                "#EXTINF:-1 group-title=\"Drama\",Película aportada\n"
+                "https://media.test/aportada.mp4\n",
+                encoding="utf-8",
+            )
+
+            canales, fuentes = validar.cargar_canales_peliculas(
+                str(carpeta), "Películas"
+            )
+
+        self.assertEqual(len(canales), 1)
+        self.assertEqual(canales[0]["nombre"], "Película aportada")
+        self.assertEqual(canales[0]["grupo"], "Drama")
+        self.assertEqual(fuentes[0]["id"], "aporte-123.txt")
+
+    def test_reads_generated_contribution_files_for_tv_lists(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            carpeta = Path(tmp)
+            (carpeta / "aporte-123.txt").write_text(
+                "#EXTINF:-1 group-title=\"Noticias\",Canal aportado\n"
+                "https://media.test/canal.m3u8\n",
+                encoding="utf-8",
+            )
+
+            canales, _ = validar.cargar_canales_carpeta(
+                str(carpeta), "TV en Español"
+            )
+
+        self.assertEqual(len(canales), 1)
+        self.assertEqual(canales[0]["nombre"], "Canal aportado")
+        self.assertEqual(canales[0]["url"], "https://media.test/canal.m3u8")
+
     def test_main_generates_peliculas_runtime_files_and_summary_entry(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

@@ -320,7 +320,11 @@ def cargar_url_pelicula(url, nombre_lista):
 def cargar_canales_peliculas(ruta_carpeta, nombre_lista):
     canales_por_url = {}
     fuentes = {}
-    for nombre_archivo in ("links.txt", "canales.txt"):
+    archivos_aporte = sorted(
+        nombre for nombre in os.listdir(ruta_carpeta)
+        if re.fullmatch(r"aporte-\d+\.txt", nombre)
+    )
+    for nombre_archivo in ("links.txt", "canales.txt", *archivos_aporte):
         ruta_archivo = os.path.join(ruta_carpeta, nombre_archivo)
         if not os.path.isfile(ruta_archivo):
             continue

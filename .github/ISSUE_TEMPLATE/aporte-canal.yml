@@ -1,0 +1,78 @@
+name: 🤝 Recomendar un canal o una fuente
+description: Sugiere un canal, una película o una fuente para una de las listas.
+title: "[Aporte IPTV] "
+labels:
+  - aporte-comunidad
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por ayudar a mejorar las listas! Elige el destino y el tipo de aporte.
+        Se preparará un pull request para revisión; nada se publica automáticamente.
+
+  - type: dropdown
+    id: lista
+    attributes:
+      label: ¿A qué lista quieres aportar?
+      options:
+        - Colombia
+        - TV en Español
+        - TV en Francés
+        - Películas
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: ¿Qué quieres aportar?
+      options:
+        - Lista fuente (M3U/M3U8/W3U)
+        - Canal o película individual
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: URL pública
+      description: Enlace directo a la lista, canal o película. Debe comenzar por https:// o http://. Las fuentes Wiseplay W3U se admiten en Películas.
+      placeholder: https://ejemplo.com/lista.m3u
+    validations:
+      required: true
+
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre del canal o película
+      description: Obligatorio para un aporte individual. Para una lista fuente, escribe "No aplica".
+      placeholder: Canal o película
+    validations:
+      required: true
+
+  - type: input
+    id: grupo
+    attributes:
+      label: Categoría o grupo (opcional)
+      description: Por ejemplo, Noticias, Deportes o Drama.
+      placeholder: General
+    validations:
+      required: false
+
+  - type: input
+    id: logo
+    attributes:
+      label: URL del logo o póster (opcional)
+      description: Debe ser una imagen pública con URL http o https.
+      placeholder: https://ejemplo.com/imagen.jpg
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: permisos
+    attributes:
+      label: Uso responsable
+      description: No envíes enlaces privados, credenciales ni contenido que no tengas autorización para compartir.
+      options:
+        - label: Confirmo que el enlace es público y que puedo recomendarlo para revisión.
+          required: true
