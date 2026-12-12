@@ -456,6 +456,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"862\" tvg-name=\"Oasis TV\" tvg-logo=\"https://cdn.m3u.cl/logo/862_Oasis_TV.png\", Oasis TV | CO"
     },
     {
+      "nombre": "Panche Television",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
+    },
+    {
       "nombre": "RCN HD2 (1080p)",
       "grupo": "General",
       "url": "http://181.78.14.26:4000/play/a07m/index.m3u8",
@@ -1054,11 +1061,11 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Buenisima Radio TV",
-      "grupo": "Music",
-      "url": "https://canal.mediaserver.com.co/live/buenisimatv.m3u8",
+      "nombre": "Panche Television",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"BuenisimaRadioTV.co@SD\" tvg-logo=\"https://i.imgur.com/URKDlOZ.png\" group-title=\"Music\",Buenisima Radio TV"
+      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
     }
   ],
   "eliminados": [
@@ -1306,12 +1313,6 @@
       "nombre": "Ondambiental TV (360p)",
       "grupo": "Culture;Music",
       "url": "https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Panche Television",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
