@@ -78,13 +78,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"HistoryLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png\" group-title=\"Documentary\",History Latin America (1080p)"
     },
     {
-      "nombre": "Investigation Discovery Latin America (1080p)",
-      "grupo": "Documentary",
-      "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"InvestigationDiscoveryLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png\" group-title=\"Documentary\",Investigation Discovery Latin America (1080p)"
-    },
-    {
       "nombre": "National Geographic Latin America (1080p)",
       "grupo": "Documentary",
       "url": "http://15.204.246.24:8080/NatGeoHD/index.m3u8",
@@ -463,13 +456,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"862\" tvg-name=\"Oasis TV\" tvg-logo=\"https://cdn.m3u.cl/logo/862_Oasis_TV.png\", Oasis TV | CO"
     },
     {
-      "nombre": "Panche Television",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
-    },
-    {
       "nombre": "RCN HD2 (1080p)",
       "grupo": "General",
       "url": "http://181.78.14.26:4000/play/a07m/index.m3u8",
@@ -720,6 +706,13 @@
       "url": "http://38.134.250.110:8000/play/a029/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"WarnerChannel.us@Colombia\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png\" group-title=\"Movies\",Warner Channel Colombia (1080p)"
+    },
+    {
+      "nombre": "Buenisima Radio TV",
+      "grupo": "Music",
+      "url": "https://canal.mediaserver.com.co/live/buenisimatv.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"BuenisimaRadioTV.co@SD\" tvg-logo=\"https://i.imgur.com/URKDlOZ.png\" group-title=\"Music\",Buenisima Radio TV"
     },
     {
       "nombre": "Claro Musica TV (1080p)",
@@ -1061,11 +1054,11 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Panche Television",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
+      "nombre": "Buenisima Radio TV",
+      "grupo": "Music",
+      "url": "https://canal.mediaserver.com.co/live/buenisimatv.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
+      "extinf": "#EXTINF:-1 tvg-id=\"BuenisimaRadioTV.co@SD\" tvg-logo=\"https://i.imgur.com/URKDlOZ.png\" group-title=\"Music\",Buenisima Radio TV"
     }
   ],
   "eliminados": [
@@ -1074,12 +1067,6 @@
       "grupo": "General",
       "url": "https://amordiscosretrotv.moxapps.shop/live/cdYgaZmmh2VPhscWTxBp1kd9Egb2/index.m3u8?PlaylistM3UCL",
       "motivo": "Error conexión (530)"
-    },
-    {
-      "nombre": "Buenisima Radio TV",
-      "grupo": "Music",
-      "url": "https://canal.mediaserver.com.co/live/buenisimatv.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Buenisima Radio TV | CO",
@@ -1127,7 +1114,7 @@
       "nombre": "Canal Institucional (1080p)",
       "grupo": "General",
       "url": "http://190.61.47.54:8000/play/a00v/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Canal Mas Television (720p)",
@@ -1280,6 +1267,12 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
+      "nombre": "Investigation Discovery Latin America (1080p)",
+      "grupo": "Documentary",
+      "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "MaxTV [Not 24/7]",
       "grupo": "Entertainment",
       "url": "https://inliveserver.com:1936/8078/8078/playlist.m3u8",
@@ -1316,10 +1309,16 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "Panche Television",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
       "nombre": "Star Channel (Colombia) (1080p)",
       "grupo": "Movies;Series",
       "url": "http://190.61.47.54:8000/play/a035/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Suram | CO",
@@ -1391,7 +1390,7 @@
       "nombre": "Teleislas (720p)",
       "grupo": "General",
       "url": "http://190.61.47.54:8000/play/a015/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Telemedellin (1080p)",
@@ -1451,7 +1450,7 @@
       "nombre": "TVAgro (1080p)",
       "grupo": "Outdoor",
       "url": "http://190.61.47.54:8000/play/a01k/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Vallenato Internacional (720p) [Not 24/7]",
