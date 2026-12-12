@@ -1,3 +1,2 @@
 https://iptv-org.github.io/iptv/languages/spa.m3u
-https://mametchikitty.github.io/Listas-IPTV/studio-ghibli-latino.m3u
 https://mametchikitty.github.io/Listas-IPTV/dibujos-animados.m3u
