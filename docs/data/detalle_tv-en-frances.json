@@ -162,13 +162,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Animaux.fr@SD\" tvg-logo=\"https://i.imgur.com/FM9FVAG.png\" group-title=\"Education\",Animaux (720p)"
     },
     {
-      "nombre": "13eme Rue (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://92.5.166.217:3000/direct/1295685361",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"13emeRue.fr@SD\" tvg-logo=\"https://i.imgur.com/k0DCMTL.png\" group-title=\"Entertainment\",13eme Rue (1080p)"
-    },
-    {
       "nombre": "6ter (720p)",
       "grupo": "Entertainment",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8",
@@ -1100,6 +1093,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"GenerationsTV.fr@SD\" tvg-logo=\"https://i.imgur.com/NgBrDMe.png\" group-title=\"Undefined\",Generations TV (576p)"
     },
     {
+      "nombre": "ILTV (720p)",
+      "grupo": "Undefined",
+      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"ILTV.fr@SD\" tvg-logo=\"https://i.imgur.com/fVhrJHK.png\" group-title=\"Undefined\",ILTV (720p)"
+    },
+    {
       "nombre": "MDL (720p)",
       "grupo": "Undefined",
       "url": "http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8",
@@ -1185,8 +1185,22 @@
     }
   ],
   "agregados": [],
-  "recuperados": [],
+  "recuperados": [
+    {
+      "nombre": "ILTV (720p)",
+      "grupo": "Undefined",
+      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"ILTV.fr@SD\" tvg-logo=\"https://i.imgur.com/fVhrJHK.png\" group-title=\"Undefined\",ILTV (720p)"
+    }
+  ],
   "eliminados": [
+    {
+      "nombre": "13eme Rue (1080p)",
+      "grupo": "Entertainment",
+      "url": "http://92.5.166.217:3000/direct/1295685361",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
     {
       "nombre": "6ter",
       "grupo": "France",
@@ -1203,7 +1217,7 @@
       "nombre": "arte (France) (1080p)",
       "grupo": "Entertainment",
       "url": "http://5.180.164.197:8080/ARTEFR/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Arte Ⓖ",
@@ -1404,12 +1418,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "ILTV (720p)",
-      "grupo": "Undefined",
-      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
       "nombre": "Investigation Discovery (France)",
       "grupo": "Documentary",
       "url": "http://192.99.186.30/stream/81/index.m3u8",
@@ -1497,7 +1505,7 @@
       "nombre": "Moselle TV (720p) [Not 24/7]",
       "grupo": "General",
       "url": "https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Museum TV French [Geo-blocked]",

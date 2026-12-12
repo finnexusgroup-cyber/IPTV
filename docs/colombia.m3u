@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://imgur.com/2vMSu7w.png" group-title="24/7",Los Simpson
+https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_maniahd193.flv
+#EXTINF:-1 tvg-logo="https://cdn.vaughnsoft.net/profile/1792284296/simpson_media.jpg" group-title="24/7",Simpson Media
+https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_media.flv
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Animation;Kids",Disney Channel Latin America (1080p)
 http://15.204.246.24:8080/DisneyHD/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Center" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Animation;Kids",Disney Channel Latin America Center (1080p)

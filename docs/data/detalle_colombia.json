@@ -1,6 +1,20 @@
 {
   "activos": [
     {
+      "nombre": "Los Simpson",
+      "grupo": "24/7",
+      "url": "https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_maniahd193.flv",
+      "motivo": "Conexión interrumpida por el servidor (considerado activo)",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://imgur.com/2vMSu7w.png\" group-title=\"24/7\",Los Simpson"
+    },
+    {
+      "nombre": "Simpson Media",
+      "grupo": "24/7",
+      "url": "https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_media.flv",
+      "motivo": "Conexión interrumpida por el servidor (considerado activo)",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://cdn.vaughnsoft.net/profile/1792284296/simpson_media.jpg\" group-title=\"24/7\",Simpson Media"
+    },
+    {
       "nombre": "Disney Channel Latin America (1080p)",
       "grupo": "Animation;Kids",
       "url": "http://15.204.246.24:8080/DisneyHD/index.m3u8",
@@ -1075,18 +1089,18 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Canal Mas Television (720p)",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/teledoradahd.m3u8",
+      "nombre": "Los Simpson",
+      "grupo": "24/7",
+      "url": "https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_maniahd193.flv",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CanalMasTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/ODMa27W.jpg\" group-title=\"General\",Canal Mas Television (720p)"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://imgur.com/2vMSu7w.png\" group-title=\"24/7\",Los Simpson"
     },
     {
-      "nombre": "Disney Jr. Latin America (1080p)",
-      "grupo": "Animation;Kids",
-      "url": "http://190.14.10.19:16000/play/a02d/index.m3u8",
+      "nombre": "Simpson Media",
+      "grupo": "24/7",
+      "url": "https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_media.flv",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"DisneyJrLatinAmerica.ar@North\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg\" group-title=\"Animation;Kids\",Disney Jr. Latin America (1080p)"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://cdn.vaughnsoft.net/profile/1792284296/simpson_media.jpg\" group-title=\"24/7\",Simpson Media"
     }
   ],
   "eliminados": [
@@ -1190,7 +1204,7 @@
       "nombre": "Cartoon Network Latin America North Atlantic (1080p)",
       "grupo": "Animation;Kids",
       "url": "http://45.173.12.70:8000/play/a0fj",
-      "motivo": "No encontrado (404)"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Claro Musica TV (1080p)",
@@ -1301,12 +1315,6 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "Los Simpson",
-      "grupo": "24/7",
-      "url": "https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_maniahd193.flv",
-      "motivo": "Conexión interrumpida por el servidor"
-    },
-    {
       "nombre": "MaxTV [Not 24/7]",
       "grupo": "Entertainment",
       "url": "https://inliveserver.com:1936/8078/8078/playlist.m3u8",
@@ -1341,12 +1349,6 @@
       "grupo": "Culture;Music",
       "url": "https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Simpson Media",
-      "grupo": "24/7",
-      "url": "https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_media.flv",
-      "motivo": "Conexión interrumpida por el servidor"
     },
     {
       "nombre": "Space (1080p)",
