@@ -1059,15 +1059,7 @@
     }
   ],
   "agregados": [],
-  "recuperados": [
-    {
-      "nombre": "Panche Television",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
-    }
-  ],
+  "recuperados": [],
   "eliminados": [
     {
       "nombre": "Amordiscos TV | CO",
