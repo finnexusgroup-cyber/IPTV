@@ -2,7 +2,7 @@
 
 ### Canales abiertos, organizados y revisados por la comunidad
 
-Explora las listas IPTV del proyecto, consulta el estado de los enlaces en el panel y ayuda a mejorar las fuentes compartiendo canales que tengas derecho a distribuir.
+Explora las listas IPTV del proyecto, consulta el estado de los enlaces en el panel y ayuda a mejorar las fuentes compartiendo canales.
 
 <p align="center">
   <a href="https://finnexusgroup-cyber.github.io/IPTV/"><strong>🌐 Abrir panel de control</strong></a>
