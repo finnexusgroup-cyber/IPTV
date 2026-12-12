@@ -57,6 +57,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"FoodNetworkLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png\" group-title=\"Cooking\",Food Network Latin America (1080p)"
     },
     {
+      "nombre": "Origen Channel (1080p) [Geo-blocked]",
+      "grupo": "Culture",
+      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
+    },
+    {
       "nombre": "Raizal TV (1080p)",
       "grupo": "Culture",
       "url": "http://190.60.41.52:25000/play/a03f/index.m3u8",
@@ -316,6 +323,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CanalCapital.co@SD\" tvg-logo=\"https://i.imgur.com/zAYtbYi.png\" group-title=\"General\",Canal Capital (1080p)"
     },
     {
+      "nombre": "Canal CHD",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalCHD.co@SD\" tvg-logo=\"https://i.imgur.com/cNv1MPs.jpeg\" group-title=\"General\",Canal CHD"
+    },
+    {
       "nombre": "Canal Dos (720p)",
       "grupo": "General",
       "url": "http://131.221.41.94/hls/canal2.m3u8",
@@ -454,13 +468,6 @@
       "url": "https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8?PlaylistM3UCL",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"862\" tvg-name=\"Oasis TV\" tvg-logo=\"https://cdn.m3u.cl/logo/862_Oasis_TV.png\", Oasis TV | CO"
-    },
-    {
-      "nombre": "Panche Television",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
     },
     {
       "nombre": "RCN HD2 (1080p)",
@@ -1068,53 +1075,18 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Cinecanal (1080p)",
-      "grupo": "Movies",
-      "url": "http://15.204.246.24:8080/CinecanalHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Cinecanal.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png\" group-title=\"Movies\",Cinecanal (1080p)"
-    },
-    {
-      "nombre": "Disney Channel Latin America (1080p)",
-      "grupo": "Animation;Kids",
-      "url": "http://15.204.246.24:8080/DisneyHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannelLatinAmerica.ar@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg\" group-title=\"Animation;Kids\",Disney Channel Latin America (1080p)"
-    },
-    {
-      "nombre": "Caracol TV (1080p)",
+      "nombre": "Canal CHD",
       "grupo": "General",
-      "url": "http://38.211.118.56:50002/play/a0gq/index.m3u8",
+      "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CaracolTV.co@SD\" tvg-logo=\"https://i.imgur.com/WbfdJbk.png\" group-title=\"General\",Caracol TV (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalCHD.co@SD\" tvg-logo=\"https://i.imgur.com/cNv1MPs.jpeg\" group-title=\"General\",Canal CHD"
     },
     {
-      "nombre": "FX Latin America (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://15.204.246.24:8080/FXHD/index.m3u8",
+      "nombre": "Origen Channel (1080p) [Geo-blocked]",
+      "grupo": "Culture",
+      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"FXLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png\" group-title=\"Entertainment\",FX Latin America (1080p)"
-    },
-    {
-      "nombre": "History Latin America (1080p)",
-      "grupo": "Documentary",
-      "url": "http://15.204.246.24:8080/HistoryHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"HistoryLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png\" group-title=\"Documentary\",History Latin America (1080p)"
-    },
-    {
-      "nombre": "MTV Latin America (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://15.204.246.24:8080/MTVHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"MTVLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png\" group-title=\"Entertainment\",MTV Latin America (1080p)"
-    },
-    {
-      "nombre": "National Geographic Latin America (1080p)",
-      "grupo": "Documentary",
-      "url": "http://15.204.246.24:8080/NatGeoHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"NationalGeographicLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png\" group-title=\"Documentary\",National Geographic Latin America (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
     }
   ],
   "eliminados": [
@@ -1152,12 +1124,6 @@
       "nombre": "Canal Capital | CO",
       "grupo": "General",
       "url": "https://play.cdn.enetres.net/C99D9A0676F3401589C768D47D31605C021/021/playlist.m3u8?PlaylistM3UCL",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Canal CHD",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
@@ -1365,9 +1331,9 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Origen Channel (1080p) [Geo-blocked]",
-      "grupo": "Culture",
-      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
+      "nombre": "Panche Television",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {

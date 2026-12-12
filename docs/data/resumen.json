@@ -1,18 +1,18 @@
 {
-  "ultimaActualizacion": "11/12/2026 22:22",
+  "ultimaActualizacion": "11/12/2026 23:11",
   "listas": [
     {
       "id": "colombia",
       "nombre": "Colombia",
       "fuente": "Fuentes/Colombia",
       "archivoM3U": "colombia.m3u",
-      "actualizadoEn": "11/12/2026 22:23",
+      "actualizadoEn": "11/12/2026 23:11",
       "conteos": {
         "total": 220,
-        "activos": 152,
+        "activos": 153,
         "agregados": 0,
-        "recuperados": 7,
-        "eliminados": 68
+        "recuperados": 2,
+        "eliminados": 67
       },
       "fuentes": [
         {
@@ -23,8 +23,8 @@
           "total": 177,
           "unicos": 177,
           "duplicados": 0,
-          "activos": 137,
-          "caidos": 40
+          "activos": 138,
+          "caidos": 39
         },
         {
           "id": "https://www.m3u.cl/lista/CO.m3u",
@@ -39,11 +39,11 @@
         }
       ],
       "stats": {
-        "https": 82,
+        "https": 83,
         "http": 70,
-        "hls": 149,
+        "hls": 150,
         "continuo": 3,
-        "geoBlocked": 0,
+        "geoBlocked": 1,
         "not247": 8,
         "topGrupos": [
           {
@@ -91,14 +91,14 @@
             "total": 4
           },
           {
-            "nombre": "Education",
+            "nombre": "Outdoor",
             "total": 2
           }
         ],
         "errores": [
           {
             "tipo": "Bloqueado / 403 / HTML",
-            "total": 30
+            "total": 29
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
@@ -132,13 +132,13 @@
       "nombre": "TV en Español",
       "fuente": "Fuentes/TV en Español",
       "archivoM3U": "tv-en-espanol.m3u",
-      "actualizadoEn": "11/12/2026 22:24",
+      "actualizadoEn": "11/12/2026 23:12",
       "conteos": {
         "total": 2766,
-        "activos": 2051,
+        "activos": 2033,
         "agregados": 0,
-        "recuperados": 34,
-        "eliminados": 715
+        "recuperados": 5,
+        "eliminados": 733
       },
       "fuentes": [
         {
@@ -149,8 +149,8 @@
           "total": 2455,
           "unicos": 2455,
           "duplicados": 0,
-          "activos": 1812,
-          "caidos": 643
+          "activos": 1794,
+          "caidos": 661
         },
         {
           "id": "https://mametchikitty.github.io/Listas-IPTV/dibujos-animados.m3u",
@@ -187,16 +187,16 @@
         }
       ],
       "stats": {
-        "https": 1715,
-        "http": 336,
-        "hls": 1816,
+        "https": 1699,
+        "http": 334,
+        "hls": 1798,
         "continuo": 235,
-        "geoBlocked": 57,
-        "not247": 297,
+        "geoBlocked": 53,
+        "not247": 294,
         "topGrupos": [
           {
             "nombre": "General",
-            "total": 654
+            "total": 642
           },
           {
             "nombre": "Undefined",
@@ -208,11 +208,11 @@
           },
           {
             "nombre": "Religious",
-            "total": 134
+            "total": 132
           },
           {
             "nombre": "Entertainment",
-            "total": 133
+            "total": 129
           },
           {
             "nombre": "Onegai My Melody",
@@ -220,7 +220,7 @@
           },
           {
             "nombre": "News",
-            "total": 84
+            "total": 85
           },
           {
             "nombre": "Movies",
@@ -232,7 +232,7 @@
           },
           {
             "nombre": "Sports",
-            "total": 45
+            "total": 46
           },
           {
             "nombre": "Mickey Mouse y el Pato Donald",
@@ -246,15 +246,15 @@
         "errores": [
           {
             "tipo": "No encontrado (404)",
-            "total": 232
+            "total": 239
           },
           {
             "tipo": "Bloqueado / 403 / HTML",
-            "total": 230
+            "total": 233
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
-            "total": 88
+            "total": 95
           },
           {
             "tipo": "Error SSL / Certificado",
@@ -294,7 +294,7 @@
           },
           {
             "tipo": "Error conexión (502)",
-            "total": 2
+            "total": 3
           },
           {
             "tipo": "Error de conexión genérico",
@@ -308,13 +308,13 @@
       "nombre": "TV en Francés",
       "fuente": "Fuentes/TV en Francés",
       "archivoM3U": "tv-en-frances.m3u",
-      "actualizadoEn": "11/12/2026 22:24",
+      "actualizadoEn": "11/12/2026 23:13",
       "conteos": {
         "total": 259,
-        "activos": 172,
+        "activos": 174,
         "agregados": 0,
-        "recuperados": 0,
-        "eliminados": 87
+        "recuperados": 2,
+        "eliminados": 85
       },
       "fuentes": [
         {
@@ -325,8 +325,8 @@
           "total": 230,
           "unicos": 230,
           "duplicados": 0,
-          "activos": 168,
-          "caidos": 62
+          "activos": 170,
+          "caidos": 60
         },
         {
           "id": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_france.m3u8",
@@ -341,19 +341,19 @@
         }
       ],
       "stats": {
-        "https": 164,
+        "https": 166,
         "http": 8,
-        "hls": 168,
-        "continuo": 4,
+        "hls": 169,
+        "continuo": 5,
         "geoBlocked": 1,
         "not247": 3,
         "topGrupos": [
           {
-            "nombre": "Movies",
+            "nombre": "General",
             "total": 21
           },
           {
-            "nombre": "General",
+            "nombre": "Movies",
             "total": 21
           },
           {
@@ -366,7 +366,7 @@
           },
           {
             "nombre": "Undefined",
-            "total": 14
+            "total": 15
           },
           {
             "nombre": "News",
@@ -374,7 +374,7 @@
           },
           {
             "nombre": "Kids",
-            "total": 11
+            "total": 12
           },
           {
             "nombre": "Music",
@@ -400,15 +400,15 @@
         "errores": [
           {
             "tipo": "Bloqueado / 403 / HTML",
-            "total": 59
+            "total": 57
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
-            "total": 13
+            "total": 12
           },
           {
             "tipo": "No encontrado (404)",
-            "total": 6
+            "total": 7
           },
           {
             "tipo": "Error SSL / Certificado",
@@ -439,6 +439,42 @@
     }
   ],
   "historial": [
+    {
+      "nombreLista": "Colombia",
+      "fecha": "11/12/2026 23:11",
+      "tipoEjecucion": "Cambio en fuentes",
+      "conteos": {
+        "total": 220,
+        "activos": 153,
+        "agregados": 0,
+        "recuperados": 2,
+        "eliminados": 67
+      }
+    },
+    {
+      "nombreLista": "TV en Español",
+      "fecha": "11/12/2026 23:12",
+      "tipoEjecucion": "Cambio en fuentes",
+      "conteos": {
+        "total": 2766,
+        "activos": 2033,
+        "agregados": 0,
+        "recuperados": 5,
+        "eliminados": 733
+      }
+    },
+    {
+      "nombreLista": "TV en Francés",
+      "fecha": "11/12/2026 23:13",
+      "tipoEjecucion": "Cambio en fuentes",
+      "conteos": {
+        "total": 259,
+        "activos": 174,
+        "agregados": 0,
+        "recuperados": 2,
+        "eliminados": 85
+      }
+    },
     {
       "nombreLista": "Colombia",
       "fecha": "11/12/2026 22:23",
@@ -759,42 +795,6 @@
         "total": 263,
         "activos": 167,
         "agregados": 0,
-        "recuperados": 0,
-        "eliminados": 96
-      }
-    },
-    {
-      "nombreLista": "Colombia",
-      "fecha": "11/12/2026 14:22",
-      "tipoEjecucion": "Cambio en fuentes",
-      "conteos": {
-        "total": 184,
-        "activos": 136,
-        "agregados": 0,
-        "recuperados": 2,
-        "eliminados": 48
-      }
-    },
-    {
-      "nombreLista": "TV en Español",
-      "fecha": "11/12/2026 14:23",
-      "tipoEjecucion": "Cambio en fuentes",
-      "conteos": {
-        "total": 2484,
-        "activos": 1850,
-        "agregados": 0,
-        "recuperados": 27,
-        "eliminados": 634
-      }
-    },
-    {
-      "nombreLista": "TV en Francés",
-      "fecha": "11/12/2026 14:23",
-      "tipoEjecucion": "Cambio en fuentes",
-      "conteos": {
-        "total": 263,
-        "activos": 167,
-        "agregados": 1,
         "recuperados": 0,
         "eliminados": 96
       }
