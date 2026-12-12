@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - 'Fuentes/**'
+      - 'validar.py'
   workflow_dispatch:
 
 permissions:

@@ -4,7 +4,7 @@ import json
 import unicodedata
 from datetime import datetime, timezone, timedelta
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from urllib.parse import urlparse
+from urllib.parse import unquote, urlparse
 import requests
 
 FUENTES_DIR = "Fuentes"
@@ -26,7 +26,7 @@ def ahora_colombia():
     return datetime.now(tz).strftime("%d/%m/%Y %H:%M")
 
 
-def parsear_extinf(linea_extinf, url, nombre_lista):
+def parsear_extinf(linea_extinf, url, nombre_lista, fuente):
     grupo_m = re.search(r'group-title="([^"]*)"', linea_extinf, re.IGNORECASE)
     grupo = grupo_m.group(1).strip() if grupo_m and grupo_m.group(1).strip() else "General"
     nombre = linea_extinf.split(",")[-1].strip() if "," in linea_extinf else "Canal sin nombre"
@@ -36,10 +36,11 @@ def parsear_extinf(linea_extinf, url, nombre_lista):
         "extinf": linea_extinf.strip(),
         "url": url.strip(),
         "lista": nombre_lista,
+        "fuente_id": fuente,
     }
 
 
-def extraer_canales_de_texto(contenido, nombre_lista, permitir_sublistas=True):
+def extraer_canales_de_texto(contenido, nombre_lista, permitir_sublistas=True, fuente=None):
     canales = []
     lineas = [l.strip() for l in contenido.splitlines() if l.strip()]
     extinf_actual = None
@@ -55,7 +56,7 @@ def extraer_canales_de_texto(contenido, nombre_lista, permitir_sublistas=True):
 
         if linea.startswith(("http://", "https://")):
             if extinf_actual:
-                canales.append(parsear_extinf(extinf_actual, linea, nombre_lista))
+                canales.append(parsear_extinf(extinf_actual, linea, nombre_lista, fuente))
                 extinf_actual = None
             elif permitir_sublistas:
                 sub = descargar_y_extraer(linea, nombre_lista)
@@ -68,6 +69,7 @@ def extraer_canales_de_texto(contenido, nombre_lista, permitir_sublistas=True):
                         "extinf": f'#EXTINF:-1 group-title="General",{linea.split("/")[-1][:45] or "Stream"}',
                         "url": linea,
                         "lista": nombre_lista,
+                        "fuente_id": linea,
                     })
             else:
                 canales.append({
@@ -76,6 +78,7 @@ def extraer_canales_de_texto(contenido, nombre_lista, permitir_sublistas=True):
                     "extinf": f'#EXTINF:-1 group-title="General",{linea.split("/")[-1][:45] or "Stream"}',
                     "url": linea,
                     "lista": nombre_lista,
+                    "fuente_id": fuente,
                 })
         else:
             extinf_actual = None
@@ -87,14 +90,44 @@ def descargar_y_extraer(url, nombre_lista):
     try:
         r = requests.get(url, headers=HEADERS, timeout=15)
         if r.status_code == 200 and ("#EXTM3U" in r.text[:300] or "#EXTINF" in r.text[:1000]):
-            return extraer_canales_de_texto(r.text, nombre_lista, permitir_sublistas=False)
+            return extraer_canales_de_texto(r.text, nombre_lista, permitir_sublistas=False, fuente=url)
     except Exception:
         pass
     return []
 
 
+def describir_fuente(fuente_id):
+    parsed = urlparse(fuente_id)
+    if parsed.scheme in ("http", "https") and parsed.netloc:
+        nombre = unquote(os.path.basename(parsed.path.rstrip("/"))) or parsed.netloc
+        return {
+            "id": fuente_id,
+            "nombre": nombre,
+            "url": fuente_id,
+            "host": parsed.netloc,
+            "total": 0,
+            "unicos": 0,
+            "duplicados": 0,
+            "activos": 0,
+            "caidos": 0,
+        }
+
+    return {
+        "id": fuente_id,
+        "nombre": os.path.basename(fuente_id) or fuente_id,
+        "url": "",
+        "host": "Archivo local",
+        "total": 0,
+        "unicos": 0,
+        "duplicados": 0,
+        "activos": 0,
+        "caidos": 0,
+    }
+
+
 def cargar_canales_carpeta(ruta_carpeta, nombre_lista):
     vistos = {}
+    fuentes = {}
     for archivo in sorted(os.listdir(ruta_carpeta)):
         if not archivo.lower().endswith((".txt", ".m3u", ".m3u8")):
             continue
@@ -103,11 +136,26 @@ def cargar_canales_carpeta(ruta_carpeta, nombre_lista):
             continue
         with open(ruta_archivo, "r", encoding="utf-8", errors="ignore") as f:
             texto = f.read()
-        for ch in extraer_canales_de_texto(texto, nombre_lista, permitir_sublistas=True):
+        fuente_archivo = os.path.relpath(ruta_archivo, ruta_carpeta)
+        for ch in extraer_canales_de_texto(
+            texto, nombre_lista, permitir_sublistas=True, fuente=fuente_archivo
+        ):
             clave = ch["url"].strip()
+            fuente_id = ch.get("fuente_id") or fuente_archivo
+            fuente = fuentes.setdefault(fuente_id, describir_fuente(fuente_id))
+            fuente["total"] += 1
             if clave not in vistos:
                 vistos[clave] = ch
-    return list(vistos.values())
+                fuente["unicos"] += 1
+            else:
+                fuente["duplicados"] += 1
+    return list(vistos.values()), list(fuentes.values())
+
+
+def registrar_estado_fuente(fuentes, canal, activo):
+    fuente = fuentes.get(canal.get("fuente_id"))
+    if fuente:
+        fuente["activos" if activo else "caidos"] += 1
 
 
 def clasificar_error(exc_o_status):
@@ -176,7 +224,8 @@ def main():
         ruta_carpeta = os.path.join(FUENTES_DIR, nombre_lista)
         print(f"\n=== Procesando: {nombre_lista} ({list_id}) ===")
 
-        canales = cargar_canales_carpeta(ruta_carpeta, nombre_lista)
+        canales, fuentes = cargar_canales_carpeta(ruta_carpeta, nombre_lista)
+        fuentes_por_id = {fuente["id"]: fuente for fuente in fuentes}
         print(f"Validando {len(canales)} canales en paralelo...")
 
         previos_path = os.path.join(DATA_DIR, f"previos_{list_id}.json")
@@ -201,6 +250,7 @@ def main():
                 ok, motivo = fut.result()
                 url = ch["url"]
                 prev_info = previos.get(url)
+                registrar_estado_fuente(fuentes_por_id, ch, ok)
 
                 if ok:
                     item = {
@@ -279,6 +329,7 @@ def main():
             "archivoM3U": archivo_m3u,
             "actualizadoEn": actualizado_en,
             "conteos": conteos,
+            "fuentes": fuentes,
             "stats": {
                 "https": https_c,
                 "http": http_c,
