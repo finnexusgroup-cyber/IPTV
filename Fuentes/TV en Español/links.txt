@@ -1,2 +1,4 @@
 https://iptv-org.github.io/iptv/languages/spa.m3u
 https://mametchikitty.github.io/Listas-IPTV/dibujos-animados.m3u
+https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/cine.m3u
+https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/cine_canales.m3u
