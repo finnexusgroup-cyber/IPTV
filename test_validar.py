@@ -1,4 +1,5 @@
 import json
+from http.client import RemoteDisconnected
 import tempfile
 import unittest
 from pathlib import Path
@@ -27,6 +28,13 @@ class RespuestaVideo:
 
     def iter_content(self, *args, **kwargs):
         raise AssertionError("A direct video response must not be read")
+
+
+class RespuestaStream(RespuestaVideo):
+    headers = {"Content-Type": "video/mp2t"}
+
+    def iter_content(self, *args, **kwargs):
+        return iter(())
 
 
 class CargaFuentesTests(unittest.TestCase):
@@ -325,6 +333,74 @@ class PeliculasTests(unittest.TestCase):
             self.assertEqual(resumen["listas"][0]["conteos"]["activos"], 1)
             self.assertEqual(len(detalle["activos"]), 1)
             self.assertEqual(len(previos), 1)
+
+
+class ValidacionFlvTests(unittest.TestCase):
+    def test_flv_checks_status_without_reading_stream_and_ignores_query(self):
+        respuesta = RespuestaVideo(200)
+        url = "https://media.test/canal.FLV?token=secreto"
+        with patch.object(validar.requests, "get", return_value=respuesta) as get:
+            resultado = validar.verificar_canal({"url": url})
+
+        self.assertEqual(resultado, (True, "HTTP 200 OK"))
+        self.assertTrue(respuesta.cerrada)
+        get.assert_called_once_with(
+            url,
+            headers={"User-Agent": "VLC/3.0.20 LibVLC/3.0.20"},
+            timeout=9,
+            stream=True,
+            allow_redirects=True,
+        )
+
+    def test_flv_http_404_and_410_are_dead(self):
+        for status in (404, 410):
+            with self.subTest(status=status):
+                with patch.object(validar.requests, "get", return_value=RespuestaVideo(status)):
+                    activo, motivo = validar.verificar_canal({
+                        "url": f"https://media.test/canal.flv?status={status}"
+                    })
+
+                self.assertFalse(activo)
+                self.assertEqual(motivo, "No encontrado (404)")
+
+    def test_flv_dns_errors_are_dead_and_abrupt_disconnects_are_active(self):
+        casos = [
+            (validar.requests.exceptions.ConnectionError(
+                "NameResolutionError: host unavailable"
+            ), False, "Dominio caído / DNS"),
+            (validar.requests.exceptions.ConnectionError(
+                "No address associated with hostname"
+            ), False, "Dominio caído / DNS"),
+            (RemoteDisconnected("remote end closed connection"), True,
+             "Conexión interrumpida por el servidor (considerado activo)"),
+            (validar.requests.exceptions.ConnectionError("Connection aborted."), True,
+             "Conexión interrumpida por el servidor (considerado activo)"),
+        ]
+        for error, esperado_activo, esperado_motivo in casos:
+            with self.subTest(error=str(error)):
+                with patch.object(validar.requests, "get", side_effect=error):
+                    activo, motivo = validar.verificar_canal({
+                        "url": "https://media.test/canal.flv"
+                    })
+
+                self.assertEqual(activo, esperado_activo)
+                self.assertEqual(motivo, esperado_motivo)
+
+    def test_non_flv_keeps_existing_validation_path(self):
+        with patch.object(validar.requests, "get", return_value=RespuestaStream(200)) as get:
+            activo, motivo = validar.verificar_canal(
+                {"url": "https://media.test/canal.m3u8?format=flv"}
+            )
+
+        self.assertFalse(activo)
+        self.assertEqual(motivo, "Stream vacío")
+        get.assert_called_once_with(
+            "https://media.test/canal.m3u8?format=flv",
+            headers=validar.HEADERS,
+            timeout=validar.TIMEOUT,
+            stream=True,
+            allow_redirects=True,
+        )
 
 
 if __name__ == "__main__":
