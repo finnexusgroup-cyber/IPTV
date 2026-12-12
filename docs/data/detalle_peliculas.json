@@ -820,13 +820,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvPLKQ8vWy4RP44oNEL53DUX56hjpVRxwwnQ&s\" group-title=\"Película\",Harry Potter y la cámara secreta (2002)"
     },
     {
-      "nombre": "Harry Potter y la Orden del Fénix (2007)",
-      "grupo": "Película",
-      "url": "http://archive.org/download/ezra_2_201904/subid0_p4r4_stre4m1ng_a85/5.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGTKkRXfYJ8m26p7Tk0PklJW3Jj2ONnIk2Ng&s\" group-title=\"Película\",Harry Potter y la Orden del Fénix (2007)"
-    },
-    {
       "nombre": "Harry Potter y la piedra filosofal (2001)",
       "grupo": "Película",
       "url": "https://dl.dropboxusercontent.com/s/gligbt29tryxc3b/SalynPM-H.P.1.mp4?dl=0",
@@ -965,13 +958,6 @@
       "url": "https://archive.org/download/las-locuras-de-dick-y-jane/Las%20locuras%20de%20Dick%20y%20Jane/Las%20locuras%20de%20Dick%20y%20Jane.avi",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/yatoroba/images/3/34/Laslocurasdedickyjane2005poster.png/revision/latest?cb=20250118184102&path-prefix=es\" group-title=\"Película\",Las locuras de Dick y Jane (2005)"
-    },
-    {
-      "nombre": "Los Increíbles 2 (2018)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/videoplayback21_20200319/sub1d0_p4r4_5tr34ming_P5F11X/videoplayback21.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://media.diariouno.com.ar/p/56cf88da4d2c227a1848dbc908a634f8/adjuntos/298/imagenes/001/390/0001390421/0019171555jpg.jpg\" group-title=\"Película\",Los Increíbles 2 (2018)"
     },
     {
       "nombre": "Los pequeños Focker (2010)",
@@ -1338,27 +1324,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://es.web.img3.acsta.net/medias/nmedia/18/67/41/66/20065424.jpg\" group-title=\"Película\",Virgen a los 40 (2005)"
     },
     {
-      "nombre": "Volver al Futuro (1985)",
-      "grupo": "Película",
-      "url": "https://ia903101.us.archive.org/0/items/volveralfuturo/Volver%20al%20Futuro.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://http2.mlstatic.com/D_NQ_NP_834120-MLA53101516422_122022-O.webp\" group-title=\"Película\",Volver al Futuro (1985)"
-    },
-    {
-      "nombre": "Volver al Futuro 2 (1989)",
-      "grupo": "Película",
-      "url": "https://ia803101.us.archive.org/0/items/volveralfuturo/Volver%20al%20Futuro%20II.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpmR94RDwqfln__Wp7sqTcMRjItBYNF1ONuw&s\" group-title=\"Película\",Volver al Futuro 2 (1989)"
-    },
-    {
-      "nombre": "Volver al Futuro 3 (1990)",
-      "grupo": "Película",
-      "url": "https://ia803101.us.archive.org/0/items/volveralfuturo/Volver%20al%20Futuro%20III.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/9/9a/Volver_al_Futuro_III_Poster.jpg/revision/latest/thumbnail/width/360/height/360?cb=20201122065552&path-prefix=es\" group-title=\"Película\",Volver al Futuro 3 (1990)"
-    },
-    {
       "nombre": "Wonka (2023)",
       "grupo": "Película",
       "url": "https://archive.org/download/captura-de-pantalla-2023-12-07-21-56-26_202401/Wonka.2023.1080p-Dual-Lat.mkv",
@@ -1522,14 +1487,7 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://archive.org/download/CC_1914_02_07_KidsAutoRaceAtVenice/CC_1914_02_07_KidsAutoRaceAtVenice_512kb.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
-    },
-    {
-      "nombre": "Película sin nombre",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/CC_1914_02_02_MakingALiving/CC_1914_02_02_MakingALiving_512kb.mp4",
+      "url": "https://ia800908.us.archive.org/11/items/taxi-turvy/taxi-turvy_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
@@ -1543,7 +1501,21 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800908.us.archive.org/11/items/taxi-turvy/taxi-turvy_512kb.mp4",
+      "url": "https://ia800705.us.archive.org/28/items/TheSpiritOf43_56/The_Spirit_of__43_512kb.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
+    },
+    {
+      "nombre": "Película sin nombre",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/CC_1914_02_02_MakingALiving/CC_1914_02_02_MakingALiving_512kb.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
+    },
+    {
+      "nombre": "Película sin nombre",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/CC_1914_02_07_KidsAutoRaceAtVenice/CC_1914_02_07_KidsAutoRaceAtVenice_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
@@ -4843,10 +4815,32 @@
       "url": "https://ia600607.us.archive.org/21/items/malcolm-el-de-en-medio-s-06/Malcolm%20El%20De%20En%20Medio%20S06E22.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 6\",Malcolm in the Middle E22"
+    },
+    {
+      "nombre": "Malcolm in the Middle E01",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E01.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E01"
     }
   ],
   "agregados": [],
-  "recuperados": [],
+  "recuperados": [
+    {
+      "nombre": "Película sin nombre",
+      "grupo": "Películas",
+      "url": "https://ia800705.us.archive.org/28/items/TheSpiritOf43_56/The_Spirit_of__43_512kb.mp4",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
+    },
+    {
+      "nombre": "Malcolm in the Middle E01",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E01.mp4",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E01"
+    }
+  ],
   "eliminados": [
     {
       "nombre": "*** pelicula clasicas ***",
@@ -4870,7 +4864,7 @@
       "nombre": "alias maria",
       "grupo": "Películas",
       "url": "https://ia601703.us.archive.org/9/items/alias-maria-2015/Alias%20Mar%C3%ADa%20%282015%29.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Amores materialistas (2025)",
@@ -5005,6 +4999,12 @@
       "motivo": "Conexión interrumpida por el servidor"
     },
     {
+      "nombre": "Harry Potter y la Orden del Fénix (2007)",
+      "grupo": "Película",
+      "url": "http://archive.org/download/ezra_2_201904/subid0_p4r4_stre4m1ng_a85/5.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
       "nombre": "Homo Argentum (2025)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_1/Homo.Argentum.2025.720.lat.mp4",
@@ -5053,15 +5053,15 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "losiete locos",
-      "grupo": "Películas",
-      "url": "https://ia802909.us.archive.org/0/items/los-siete-locos-1973/Los%20Siete%20Locos%20%281973%29.mp4",
+      "nombre": "Los Increíbles 2 (2018)",
+      "grupo": "Película",
+      "url": "https://archive.org/download/videoplayback21_20200319/sub1d0_p4r4_5tr34ming_P5F11X/videoplayback21.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "Malcolm in the Middle E01",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E01.mp4",
+      "nombre": "losiete locos",
+      "grupo": "Películas",
+      "url": "https://ia802909.us.archive.org/0/items/los-siete-locos-1973/Los%20Siete%20Locos%20%281973%29.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
@@ -5235,13 +5235,13 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800303.us.archive.org/16/items/CC_1916_09_04_TheCount/CC_1916_09_04_TheCount_512kb.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
+      "url": "https://ia800206.us.archive.org/13/items/CC_1916_05_15_TheFloorwalker/CC_1916_05_15_TheFloorwalker_512kb.mp4",
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800206.us.archive.org/13/items/CC_1916_05_15_TheFloorwalker/CC_1916_05_15_TheFloorwalker_512kb.mp4",
+      "url": "https://ia800303.us.archive.org/16/items/CC_1916_09_04_TheCount/CC_1916_09_04_TheCount_512kb.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
@@ -5266,12 +5266,6 @@
       "nombre": "Película sin nombre",
       "grupo": "Películas",
       "url": "https://ia802702.us.archive.org/27/items/Herman_CheeseBurglar/Herman_CheeseBurglar_512kb.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Película sin nombre",
-      "grupo": "Películas",
-      "url": "https://ia800705.us.archive.org/28/items/TheSpiritOf43_56/The_Spirit_of__43_512kb.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
@@ -5314,13 +5308,13 @@
       "nombre": "Up (2009)",
       "grupo": "Película",
       "url": "https://dn720004.ca.archive.org/0/items/Up.2009.720p.BluRay.x264.YIFY/Up.2009.720p.BluRay.x264.YIFY.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "video musical Guns_N_Roses_Welcome_To_The_Jungle",
       "grupo": "Películas",
       "url": "https://ia601201.us.archive.org/30/items/Guns_N_Roses_Welcome_To_The_Jungle/Guns%20N%20Roses_Welcome%20To%20The%20Jungle.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "video musical Incubus_Pardon_Me",
@@ -5350,6 +5344,24 @@
       "nombre": "video musical System_Of_A_Down_Toxicity",
       "grupo": "Películas",
       "url": "https://ia801204.us.archive.org/19/items/System_Of_A_Down_Toxicity/System%20Of%20A%20Down_Toxicity.mp4",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Volver al Futuro (1985)",
+      "grupo": "Película",
+      "url": "https://ia903101.us.archive.org/0/items/volveralfuturo/Volver%20al%20Futuro.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Volver al Futuro 2 (1989)",
+      "grupo": "Película",
+      "url": "https://ia803101.us.archive.org/0/items/volveralfuturo/Volver%20al%20Futuro%20II.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Volver al Futuro 3 (1990)",
+      "grupo": "Película",
+      "url": "https://ia803101.us.archive.org/0/items/volveralfuturo/Volver%20al%20Futuro%20III.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {

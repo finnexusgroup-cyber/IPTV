@@ -1,20 +1,6 @@
 {
   "activos": [
     {
-      "nombre": "Los Simpson",
-      "grupo": "24/7",
-      "url": "https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_maniahd193.flv",
-      "motivo": "Conexión interrumpida por el servidor (considerado activo)",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://imgur.com/2vMSu7w.png\" group-title=\"24/7\",Los Simpson"
-    },
-    {
-      "nombre": "Simpson Media",
-      "grupo": "24/7",
-      "url": "https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_media.flv",
-      "motivo": "Conexión interrumpida por el servidor (considerado activo)",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://cdn.vaughnsoft.net/profile/1792284296/simpson_media.jpg\" group-title=\"24/7\",Simpson Media"
-    },
-    {
       "nombre": "Disney Channel Latin America (1080p)",
       "grupo": "Animation;Kids",
       "url": "http://15.204.246.24:8080/DisneyHD/index.m3u8",
@@ -69,13 +55,6 @@
       "url": "http://168.196.127.137:6001/play/a09v/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"FoodNetworkLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png\" group-title=\"Cooking\",Food Network Latin America (1080p)"
-    },
-    {
-      "nombre": "Origen Channel (1080p) [Geo-blocked]",
-      "grupo": "Culture",
-      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
     },
     {
       "nombre": "Raizal TV (1080p)",
@@ -1201,7 +1180,7 @@
       "nombre": "CNC Medellin (1080p)",
       "grupo": "General",
       "url": "http://138.94.3.106:8000/play/a02o/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "CNC Valledupar (720p)",
@@ -1219,7 +1198,7 @@
       "nombre": "Cosmovisión | CO",
       "grupo": "General",
       "url": "https://videohls2.cosmovision.tv/hls/sd.m3u8?PlaylistM3UCL",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Error de conexión genérico"
     },
     {
       "nombre": "Cristovision | CO",
@@ -1336,6 +1315,12 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "Origen Channel (1080p) [Geo-blocked]",
+      "grupo": "Culture",
+      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
       "nombre": "Space (1080p)",
       "grupo": "Undefined",
       "url": "http://45.171.64.30:6060/play/a04n/index.m3u8",
@@ -1363,7 +1348,7 @@
       "nombre": "Tele Amiga (720p)",
       "grupo": "Culture",
       "url": "http://200.122.223.13:55000/play/tele-amiga-ses-6/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Tele Pasto | CO",
@@ -1417,7 +1402,7 @@
       "nombre": "Telemedellin (1080p)",
       "grupo": "General",
       "url": "http://181.78.82.130:8000/play/a0ru/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Telemedellin | CO",
@@ -1489,7 +1474,7 @@
       "nombre": "Zoom TV | CO",
       "grupo": "General",
       "url": "https://canalzoom.smoothcloud.co:3027/live/canalzoombr1live.m3u8?PlaylistM3UCL",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
     }
   ]
 }
