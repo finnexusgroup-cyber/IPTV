@@ -1,7 +1,3 @@
 https://iptv-org.github.io/iptv/languages/spa.m3u
-https://i.mjh.nz/PlutoTV/mx.m3u8
-https://i.mjh.nz/SamsungTVPlus/mx.m3u8
-https://i.mjh.nz/PlutoTV/es.m3u8
-https://i.mjh.nz/SamsungTVPlus/es.m3u8
-https://www.apsattv.com/distrotv.m3u
-https://raw.githubusercontent.com/vivemastv/IPTV/refs/heads/master/PREMIUN/LATINOS/M3UP001
+https://mametchikitty.github.io/Listas-IPTV/studio-ghibli-latino.m3u
+https://mametchikitty.github.io/Listas-IPTV/dibujos-animados.m3u
