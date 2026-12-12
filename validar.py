@@ -12,8 +12,10 @@ DOCS_DIR = "docs"
 DATA_DIR = os.path.join(DOCS_DIR, "data")
 TIMEOUT = 10
 MOVIE_TIMEOUT = 5
+FLV_TIMEOUT = 9
 MAX_WORKERS = 35
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) IPTV-Validator/2.0"}
+FLV_HEADERS = {"User-Agent": "VLC/3.0.20 LibVLC/3.0.20"}
 VIDEO_EXTENSIONS = (".mp4", ".mkv", ".avi", ".mov")
 
 
@@ -381,8 +383,32 @@ def clasificar_error(exc_o_status):
     return "Error de conexión genérico"
 
 
+def verificar_stream_flv(url):
+    try:
+        with requests.get(
+            url,
+            headers=FLV_HEADERS,
+            timeout=FLV_TIMEOUT,
+            stream=True,
+            allow_redirects=True,
+        ) as respuesta:
+            if respuesta.status_code == 200:
+                return True, "HTTP 200 OK"
+            return False, clasificar_error(respuesta.status_code)
+    except Exception as e:
+        error = f"{type(e).__name__} {e}".lower()
+        if "remotedisconnected" in error or "connection aborted" in error:
+            return True, "Conexión interrumpida por el servidor (considerado activo)"
+        if "nameresolutionerror" in error or "no address associated with hostname" in error:
+            return False, "Dominio caído / DNS"
+        return False, clasificar_error(e)
+
+
 def verificar_canal(canal, es_pelicula=False):
     url = canal["url"]
+    if urlparse(url).path.lower().endswith(".flv"):
+        return verificar_stream_flv(url)
+
     try:
         url_path = urlparse(url).path.lower().rstrip("/")
         es_video_directo = es_pelicula and url_path.endswith(VIDEO_EXTENSIONS)
