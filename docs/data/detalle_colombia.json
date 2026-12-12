@@ -295,13 +295,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Canal8TVPlus.co@SD\" tvg-logo=\"https://i.imgur.com/peOIG1F.png\" group-title=\"General\",Canal 8 TV+ (720p)"
     },
     {
-      "nombre": "Canal 9 Cosespu",
-      "grupo": "General",
-      "url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Canal9Cosespu.co@SD\" tvg-logo=\"https://i.imgur.com/w5e1d8k.png\" group-title=\"General\",Canal 9 Cosespu"
-    },
-    {
       "nombre": "Canal Calima TV (720p)",
       "grupo": "General",
       "url": "https://movil.ejeserver.com/live/calimatv.m3u8",
@@ -573,6 +566,13 @@
       "url": "https://5ab772334c39c.streamlock.net/live-teleislas/_definst_/teleislas/playlist.m3u8?PlaylistM3UCL",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"137\" tvg-name=\"Tele Islas\" tvg-logo=\"https://cdn.m3u.cl/logo/137_Tele_Islas.png\", Tele Islas | CO"
+    },
+    {
+      "nombre": "Tele Mocoa Canal 10 (720p)",
+      "grupo": "General",
+      "url": "https://live.amelbatv.co:81/telemocoalive/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"TeleMocoaCanal10.co@SD\" tvg-logo=\"https://i.imgur.com/XHtpEfu.png\" group-title=\"General\",Tele Mocoa Canal 10 (720p)"
     },
     {
       "nombre": "Tele San Jacinto (720p)",
@@ -1082,25 +1082,11 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Panche Television",
+      "nombre": "Tele Mocoa Canal 10 (720p)",
       "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
+      "url": "https://live.amelbatv.co:81/telemocoalive/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
-    },
-    {
-      "nombre": "Veo Television",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"VeoTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/9tZae88.png\" group-title=\"General\",Veo Television"
-    },
-    {
-      "nombre": "Veo TV | CO",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"1157\" tvg-name=\"Veo TV\" tvg-logo=\"https://cdn.m3u.cl/logo/1157_Veo_TV.png\", Veo TV | CO"
+      "extinf": "#EXTINF:-1 tvg-id=\"TeleMocoaCanal10.co@SD\" tvg-logo=\"https://i.imgur.com/XHtpEfu.png\" group-title=\"General\",Tele Mocoa Canal 10 (720p)"
     }
   ],
   "eliminados": [
@@ -1121,6 +1107,12 @@
       "grupo": "General",
       "url": "https://edge.teveo.com.co/live/AeAAAgAJAAFFA1IAyADIQCAAAAAAAAAAAmaBpKu1K3lYAAAA/playlist.m3u8?PlaylistM3UCL",
       "motivo": "Dominio caído / DNS"
+    },
+    {
+      "nombre": "Canal 9 Cosespu",
+      "grupo": "General",
+      "url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Canal Capital | CO",
@@ -1367,12 +1359,6 @@
       "grupo": "Culture",
       "url": "http://200.122.223.13:55000/play/tele-amiga-ses-6/index.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Tele Mocoa Canal 10 (720p)",
-      "grupo": "General",
-      "url": "https://live.amelbatv.co:81/telemocoalive/index.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Tele Pasto | CO",
