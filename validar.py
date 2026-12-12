@@ -170,7 +170,15 @@ def clasificar_error(exc_o_status):
         return "Error SSL / Certificado"
     if "name or service not known" in s or "nodename" in s or "dns" in s:
         return "Dominio caído / DNS"
-    return f"Error conexión ({exc_o_status})"
+    if isinstance(exc_o_status, int):
+        return f"Error conexión ({exc_o_status})"
+    if "connection refused" in s or "111" in s:
+        return "Conexión rechazada (Servidor apagado)"
+    if "no address associated with hostname" in s or "nameresolutionerror" in s:
+        return "Dominio caído / DNS"
+    if "remotedisconnected" in s or "connection aborted" in s:
+        return "Conexión interrumpida por el servidor"
+    return "Error de conexión genérico"
 
 
 def verificar_canal(canal):

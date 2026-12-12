@@ -84,5 +84,42 @@ class CargaFuentesTests(unittest.TestCase):
         self.assertEqual(fuentes["https://example.test/lista.m3u"]["caidos"], 1)
 
 
+class ClasificacionErrorTests(unittest.TestCase):
+    def test_classifies_connection_errors_without_raw_exception_text(self):
+        casos = {
+            "HTTPConnectionPool: Connection refused": "Conexión rechazada (Servidor apagado)",
+            "HTTPConnectionPool: [Errno 111]": "Conexión rechazada (Servidor apagado)",
+            "No address associated with hostname": "Dominio caído / DNS",
+            "NameResolutionError: failed to resolve": "Dominio caído / DNS",
+            "RemoteDisconnected: remote end closed connection": "Conexión interrumpida por el servidor",
+            "Connection aborted.": "Conexión interrumpida por el servidor",
+            "Max retries exceeded with unknown cause": "Error de conexión genérico",
+        }
+
+        for error, esperado in casos.items():
+            with self.subTest(error=error):
+                resultado = validar.clasificar_error(error)
+                self.assertEqual(resultado, esperado)
+                self.assertNotIn("HTTPConnectionPool", resultado)
+                self.assertNotIn("Max retries exceeded", resultado)
+
+    def test_preserves_existing_http_error_classification(self):
+        casos = {
+            400: "Error conexión (400)",
+            403: "Bloqueado / 403 / HTML",
+            404: "No encontrado (404)",
+            500: "Error conexión (500)",
+            502: "Error conexión (502)",
+            503: "Error conexión (503)",
+            504: "Error conexión (504)",
+            "Read timed out": "Tiempo agotado (Timeout)",
+            "SSL certificate verify failed": "Error SSL / Certificado",
+        }
+
+        for error, esperado in casos.items():
+            with self.subTest(error=error):
+                self.assertEqual(validar.clasificar_error(error), esperado)
+
+
 if __name__ == "__main__":
     unittest.main()
