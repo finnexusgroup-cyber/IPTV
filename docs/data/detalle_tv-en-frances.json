@@ -106,13 +106,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVCuisine.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/5f8ed48146ba9e00078424b6/colorLogoPNG_1733440509319.png\" group-title=\"Cooking;Lifestyle\",Pluto TV Cuisine"
     },
     {
-      "nombre": "Arte Français",
-      "grupo": "Culture",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/francetv/arte.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"arte.fr@SD\" tvg-logo=\"https://i.imgur.com/ecXMjNl.png\" group-title=\"Culture\",Arte Français"
-    },
-    {
       "nombre": "zenith (1080p)",
       "grupo": "Culture;General",
       "url": "https://live.azenagroup.com/zenith/index.ll.m3u8",
@@ -208,7 +201,7 @@
       "grupo": "Entertainment",
       "url": "http://99.27.51.147:8080/M6/index.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"M6.fr@HD\" tvg-logo=\"https://i.imgur.com/7GVp3fW.png\" group-title=\"Entertainment\",like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Entertainment\",M6 HD (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"M6.fr@HD\" tvg-logo=\"https://i.imgur.com/7GVp3fW.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Entertainment\",M6 HD (1080p)"
     },
     {
       "nombre": "M6 SD (1080p)",
@@ -516,7 +509,7 @@
       "grupo": "Kids",
       "url": "http://99.27.51.147:8080/Gulli/index.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Gulli.fr@SD\" tvg-logo=\"https://i.imgur.com/kqYssbW.png\" group-title=\"Kids\",like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Kids\",Gulli (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"Gulli.fr@SD\" tvg-logo=\"https://i.imgur.com/kqYssbW.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Kids\",Gulli (1080p)"
     },
     {
       "nombre": "Nickelodeon (France) (720p)",
@@ -1104,7 +1097,7 @@
       "grupo": "Sports",
       "url": "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"LEquipe.fr@SD\" tvg-logo=\"https://i.imgur.com/t35zhM9.png\" group-title=\"Sports\",like Gecko) Chrome/133.0.0.0 Safari/537.36\" group-title=\"Sports\",L'Equipe (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"LEquipe.fr@SD\" tvg-logo=\"https://i.imgur.com/t35zhM9.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36\" group-title=\"Sports\",L'Equipe (1080p)"
     },
     {
       "nombre": "MGG TV",
@@ -1232,12 +1225,6 @@
       "nombre": "Africanews Ⓨ",
       "grupo": "France",
       "url": "https://www.youtube.com/c/Africanewsfr/live",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Arte (Audio FR/DE)",
-      "grupo": "Culture",
-      "url": "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_de/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
@@ -1371,18 +1358,6 @@
       "grupo": "France",
       "url": "https://www.youtube.com/euronewsfr/live",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "fr.m3u8",
-      "grupo": "General",
-      "url": "https://i.mjh.nz/PlutoTV/fr.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "fr.m3u8",
-      "grupo": "General",
-      "url": "https://i.mjh.nz/SamsungTVPlus/fr.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "France 24 Ⓨ",
@@ -1689,18 +1664,6 @@
       "grupo": "Entertainment",
       "url": "https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8",
       "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "TV Alsace (1080p)",
-      "grupo": "General",
-      "url": "https://tvs.kasumay.international:8080/hls/radioalsace.m3u8",
-      "motivo": "Error SSL / Certificado"
-    },
-    {
-      "nombre": "TV Mulhouse (1080p)",
-      "grupo": "General",
-      "url": "https://tvs.kasumay.international:8080/hls/radiomulhouse.m3u8",
-      "motivo": "Error SSL / Certificado"
     },
     {
       "nombre": "TV5 Monde Europe",
