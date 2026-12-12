@@ -484,13 +484,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Boomerang.fr@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png\" group-title=\"Kids\",Boomerang (France) HD (720p)"
     },
     {
-      "nombre": "Canal J (1080p)",
-      "grupo": "Kids",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CanalJ.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png\" group-title=\"Kids\",Canal J (1080p)"
-    },
-    {
       "nombre": "Disney Channel (France)",
       "grupo": "Kids",
       "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5",
@@ -1243,7 +1236,7 @@
       "nombre": "beIN Sports 1 France (720p)",
       "grupo": "Sports",
       "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
-      "motivo": "Error conexión (HTTPConnectionPool(host='92.118.39.47', port=8081): Max retries exceeded with url: /bein1fr/index.m3u8 (Caused by NewConnectionError(\"HTTPConnection(host='92.118.39.47', port=8081): Failed to establish a new connection: [Errno 111] Connection refused\")))"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "BFM Alsace (1080p)",
@@ -1328,6 +1321,12 @@
       "grupo": "Religious",
       "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Canal J (1080p)",
+      "grupo": "Kids",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b",
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Clubbing TV France",
