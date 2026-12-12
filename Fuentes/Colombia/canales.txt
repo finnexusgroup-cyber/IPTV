@@ -1,0 +1,4 @@
+#EXTINF:-1 tvg-logo="https://imgur.com/2vMSu7w.png" group-title="24/7",Los Simpson
+https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_maniahd193.flv
+#EXTINF:-1 tvg-logo="https://cdn.vaughnsoft.net/profile/1792284296/simpson_media.jpg" group-title="24/7",Simpson Media
+https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_media.flv
