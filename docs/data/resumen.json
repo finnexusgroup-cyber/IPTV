@@ -1,17 +1,17 @@
 {
-  "ultimaActualizacion": "11/12/2026 21:32",
+  "ultimaActualizacion": "11/12/2026 21:41",
   "listas": [
     {
       "id": "colombia",
       "nombre": "Colombia",
       "fuente": "Fuentes/Colombia",
       "archivoM3U": "colombia.m3u",
-      "actualizadoEn": "11/12/2026 21:32",
+      "actualizadoEn": "11/12/2026 21:41",
       "conteos": {
         "total": 220,
         "activos": 148,
-        "agregados": 15,
-        "recuperados": 1,
+        "agregados": 0,
+        "recuperados": 6,
         "eliminados": 72
       },
       "fuentes": [
@@ -39,32 +39,36 @@
         }
       ],
       "stats": {
-        "https": 84,
-        "http": 64,
+        "https": 82,
+        "http": 66,
         "hls": 145,
         "continuo": 3,
-        "geoBlocked": 1,
+        "geoBlocked": 0,
         "not247": 8,
         "topGrupos": [
           {
             "nombre": "General",
-            "total": 63
-          },
-          {
-            "nombre": "Music",
-            "total": 15
+            "total": 60
           },
           {
             "nombre": "Religious",
             "total": 14
           },
           {
+            "nombre": "Music",
+            "total": 14
+          },
+          {
             "nombre": "Entertainment",
-            "total": 11
+            "total": 13
           },
           {
             "nombre": "Sports",
-            "total": 7
+            "total": 6
+          },
+          {
+            "nombre": "Animation;Kids",
+            "total": 5
           },
           {
             "nombre": "News",
@@ -75,20 +79,16 @@
             "total": 5
           },
           {
-            "nombre": "Animation;Kids",
+            "nombre": "Movies",
+            "total": 4
+          },
+          {
+            "nombre": "Documentary",
             "total": 4
           },
           {
             "nombre": "Kids",
             "total": 4
-          },
-          {
-            "nombre": "Movies",
-            "total": 3
-          },
-          {
-            "nombre": "Education",
-            "total": 2
           },
           {
             "nombre": "Outdoor",
@@ -98,18 +98,18 @@
         "errores": [
           {
             "tipo": "Bloqueado / 403 / HTML",
-            "total": 35
+            "total": 31
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
-            "total": 12
-          },
-          {
-            "tipo": "Error SSL / Certificado",
-            "total": 7
+            "total": 14
           },
           {
             "tipo": "No encontrado (404)",
+            "total": 9
+          },
+          {
+            "tipo": "Error SSL / Certificado",
             "total": 7
           },
           {
@@ -144,13 +144,13 @@
       "nombre": "TV en Español",
       "fuente": "Fuentes/TV en Español",
       "archivoM3U": "tv-en-espanol.m3u",
-      "actualizadoEn": "11/12/2026 21:33",
+      "actualizadoEn": "11/12/2026 21:42",
       "conteos": {
-        "total": 2952,
-        "activos": 1797,
-        "agregados": 0,
-        "recuperados": 9,
-        "eliminados": 1155
+        "total": 2757,
+        "activos": 2021,
+        "agregados": 213,
+        "recuperados": 25,
+        "eliminados": 736
       },
       "fuentes": [
         {
@@ -161,103 +161,63 @@
           "total": 2455,
           "unicos": 2455,
           "duplicados": 0,
-          "activos": 1797,
-          "caidos": 658
+          "activos": 1808,
+          "caidos": 647
         },
         {
-          "id": "https://i.mjh.nz/PlutoTV/mx.m3u8",
-          "nombre": "mx.m3u8",
-          "url": "https://i.mjh.nz/PlutoTV/mx.m3u8",
-          "host": "i.mjh.nz",
-          "total": 1,
-          "unicos": 1,
+          "id": "https://mametchikitty.github.io/Listas-IPTV/studio-ghibli-latino.m3u",
+          "nombre": "studio-ghibli-latino.m3u",
+          "url": "https://mametchikitty.github.io/Listas-IPTV/studio-ghibli-latino.m3u",
+          "host": "mametchikitty.github.io",
+          "total": 23,
+          "unicos": 23,
           "duplicados": 0,
           "activos": 0,
-          "caidos": 1
+          "caidos": 23
         },
         {
-          "id": "https://i.mjh.nz/SamsungTVPlus/mx.m3u8",
-          "nombre": "mx.m3u8",
-          "url": "https://i.mjh.nz/SamsungTVPlus/mx.m3u8",
-          "host": "i.mjh.nz",
-          "total": 1,
-          "unicos": 1,
+          "id": "https://mametchikitty.github.io/Listas-IPTV/dibujos-animados.m3u",
+          "nombre": "dibujos-animados.m3u",
+          "url": "https://mametchikitty.github.io/Listas-IPTV/dibujos-animados.m3u",
+          "host": "mametchikitty.github.io",
+          "total": 279,
+          "unicos": 279,
           "duplicados": 0,
-          "activos": 0,
-          "caidos": 1
-        },
-        {
-          "id": "https://i.mjh.nz/PlutoTV/es.m3u8",
-          "nombre": "es.m3u8",
-          "url": "https://i.mjh.nz/PlutoTV/es.m3u8",
-          "host": "i.mjh.nz",
-          "total": 1,
-          "unicos": 1,
-          "duplicados": 0,
-          "activos": 0,
-          "caidos": 1
-        },
-        {
-          "id": "https://i.mjh.nz/SamsungTVPlus/es.m3u8",
-          "nombre": "es.m3u8",
-          "url": "https://i.mjh.nz/SamsungTVPlus/es.m3u8",
-          "host": "i.mjh.nz",
-          "total": 1,
-          "unicos": 1,
-          "duplicados": 0,
-          "activos": 0,
-          "caidos": 1
-        },
-        {
-          "id": "https://www.apsattv.com/distrotv.m3u",
-          "nombre": "distrotv.m3u",
-          "url": "https://www.apsattv.com/distrotv.m3u",
-          "host": "www.apsattv.com",
-          "total": 1,
-          "unicos": 1,
-          "duplicados": 0,
-          "activos": 0,
-          "caidos": 1
-        },
-        {
-          "id": "https://raw.githubusercontent.com/vivemastv/IPTV/refs/heads/master/PREMIUN/LATINOS/M3UP001",
-          "nombre": "M3UP001",
-          "url": "https://raw.githubusercontent.com/vivemastv/IPTV/refs/heads/master/PREMIUN/LATINOS/M3UP001",
-          "host": "raw.githubusercontent.com",
-          "total": 494,
-          "unicos": 492,
-          "duplicados": 2,
-          "activos": 0,
-          "caidos": 492
+          "activos": 213,
+          "caidos": 66
         }
       ],
       "stats": {
-        "https": 1500,
-        "http": 297,
-        "hls": 1775,
-        "continuo": 22,
-        "geoBlocked": 50,
-        "not247": 297,
+        "https": 1707,
+        "http": 314,
+        "hls": 1786,
+        "continuo": 235,
+        "geoBlocked": 54,
+        "not247": 295,
         "topGrupos": [
           {
             "nombre": "General",
-            "total": 655
+            "total": 658
           },
           {
             "nombre": "Undefined",
-            "total": 203
+            "total": 201
           },
           {
             "nombre": "Music",
-            "total": 138
+            "total": 137
           },
           {
             "nombre": "Religious",
-            "total": 134
+            "total": 133
           },
           {
             "nombre": "Entertainment",
-            "total": 129
+            "total": 133
+          },
+          {
+            "nombre": "Onegai My Melody",
+            "total": 104
           },
           {
             "nombre": "News",
@@ -265,7 +225,7 @@
           },
           {
             "nombre": "Movies",
-            "total": 73
+            "total": 75
           },
           {
             "nombre": "Series",
@@ -276,53 +236,49 @@
             "total": 44
           },
           {
+            "nombre": "Mickey Mouse y el Pato Donald",
+            "total": 36
+          },
+          {
             "nombre": "Kids",
             "total": 31
-          },
-          {
-            "nombre": "Legislative",
-            "total": 26
-          },
-          {
-            "nombre": "Culture",
-            "total": 20
           }
         ],
         "errores": [
           {
-            "tipo": "Dominio caído / DNS",
-            "total": 522
+            "tipo": "Bloqueado / 403 / HTML",
+            "total": 234
           },
           {
             "tipo": "No encontrado (404)",
-            "total": 228
-          },
-          {
-            "tipo": "Bloqueado / 403 / HTML",
-            "total": 187
+            "total": 221
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
-            "total": 89
+            "total": 119
           },
           {
             "tipo": "Error SSL / Certificado",
             "total": 66
           },
           {
+            "tipo": "Dominio caído / DNS",
+            "total": 30
+          },
+          {
             "tipo": "Error conexión (504)",
             "total": 4
           },
           {
-            "tipo": "Error conexión (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-            "total": 3
+            "tipo": "Error conexión (503)",
+            "total": 4
           },
           {
             "tipo": "Error conexión (500)",
-            "total": 3
+            "total": 4
           },
           {
-            "tipo": "Error conexión (503)",
+            "tipo": "Error conexión (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
             "total": 3
           },
           {
@@ -406,6 +362,10 @@
             "total": 1
           },
           {
+            "tipo": "Error conexión (HTTPConnectionPool(host='audiotvserver.net', port=1935): Max retries exceeded with url: /livemedia/cholusat/playlist.m3u8 (Caused by NameResolutionError(\"HTTPConnection(host='audiotvserver.net', port=1935): Failed to resolve 'audiotvserver.net' ([Errno -3] Temporary failure in name resolution)\")))",
+            "total": 1
+          },
+          {
             "tipo": "Error conexión (HTTPSConnectionPool(host='streamtv.intervenhosting.net', port=3179): Max retries exceeded with url: /live/globaltvlive.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='streamtv.intervenhosting.net', port=3179): Failed to establish a new connection: [Errno 111] Connection refused\")))",
             "total": 1
           },
@@ -415,10 +375,6 @@
           },
           {
             "tipo": "Error conexión (HTTPSConnectionPool(host='cdn.streamhispanatv.net', port=3126): Max retries exceeded with url: /live/genesistvlive.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='cdn.streamhispanatv.net', port=3126): Failed to establish a new connection: [Errno 111] Connection refused\")))",
-            "total": 1
-          },
-          {
-            "tipo": "Error conexión (HTTPConnectionPool(host='audiotvserver.net', port=1935): Max retries exceeded with url: /livemedia/cholusat/playlist.m3u8 (Caused by NameResolutionError(\"HTTPConnection(host='audiotvserver.net', port=1935): Failed to resolve 'audiotvserver.net' ([Errno -3] Temporary failure in name resolution)\")))",
             "total": 1
           },
           {
@@ -506,6 +462,10 @@
             "total": 1
           },
           {
+            "tipo": "Error conexión (HTTPSConnectionPool(host='mistserver.telpin.com.ar', port=8443): Max retries exceeded with url: /hls/telpinlive/index.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='mistserver.telpin.com.ar', port=8443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))",
+            "total": 1
+          },
+          {
             "tipo": "Error conexión (HTTPSConnectionPool(host='acceso.radiosportstv.online', port=3022): Max retries exceeded with url: /stream/play.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='acceso.radiosportstv.online', port=3022): Failed to establish a new connection: [Errno 111] Connection refused\")))",
             "total": 1
           },
@@ -525,7 +485,7 @@
       "nombre": "TV en Francés",
       "fuente": "Fuentes/TV en Francés",
       "archivoM3U": "tv-en-frances.m3u",
-      "actualizadoEn": "11/12/2026 21:33",
+      "actualizadoEn": "11/12/2026 21:42",
       "conteos": {
         "total": 265,
         "activos": 174,
@@ -599,11 +559,11 @@
         "not247": 3,
         "topGrupos": [
           {
-            "nombre": "Movies",
+            "nombre": "General",
             "total": 21
           },
           {
-            "nombre": "General",
+            "nombre": "Movies",
             "total": 21
           },
           {
@@ -654,11 +614,11 @@
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
-            "total": 11
+            "total": 12
           },
           {
             "tipo": "No encontrado (404)",
-            "total": 9
+            "total": 8
           },
           {
             "tipo": "Error SSL / Certificado",
@@ -689,6 +649,42 @@
     }
   ],
   "historial": [
+    {
+      "nombreLista": "Colombia",
+      "fecha": "11/12/2026 21:41",
+      "tipoEjecucion": "Cambio en fuentes",
+      "conteos": {
+        "total": 220,
+        "activos": 148,
+        "agregados": 0,
+        "recuperados": 6,
+        "eliminados": 72
+      }
+    },
+    {
+      "nombreLista": "TV en Español",
+      "fecha": "11/12/2026 21:42",
+      "tipoEjecucion": "Cambio en fuentes",
+      "conteos": {
+        "total": 2757,
+        "activos": 2021,
+        "agregados": 213,
+        "recuperados": 25,
+        "eliminados": 736
+      }
+    },
+    {
+      "nombreLista": "TV en Francés",
+      "fecha": "11/12/2026 21:42",
+      "tipoEjecucion": "Cambio en fuentes",
+      "conteos": {
+        "total": 265,
+        "activos": 174,
+        "agregados": 0,
+        "recuperados": 0,
+        "eliminados": 91
+      }
+    },
     {
       "nombreLista": "Colombia",
       "fecha": "11/12/2026 21:32",
@@ -1011,42 +1007,6 @@
         "agregados": 5,
         "recuperados": 13,
         "eliminados": 79
-      }
-    },
-    {
-      "nombreLista": "Colombia",
-      "fecha": "11/12/2026 10:22",
-      "tipoEjecucion": "Ejecución manual",
-      "conteos": {
-        "total": 184,
-        "activos": 133,
-        "agregados": 0,
-        "recuperados": 0,
-        "eliminados": 51
-      }
-    },
-    {
-      "nombreLista": "TV en Español",
-      "fecha": "11/12/2026 10:23",
-      "tipoEjecucion": "Ejecución manual",
-      "conteos": {
-        "total": 2479,
-        "activos": 1816,
-        "agregados": 0,
-        "recuperados": 3,
-        "eliminados": 663
-      }
-    },
-    {
-      "nombreLista": "TV en Francés",
-      "fecha": "11/12/2026 10:24",
-      "tipoEjecucion": "Ejecución manual",
-      "conteos": {
-        "total": 230,
-        "activos": 162,
-        "agregados": 0,
-        "recuperados": 0,
-        "eliminados": 68
       }
     }
   ]
