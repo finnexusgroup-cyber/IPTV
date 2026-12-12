@@ -1,23 +1,23 @@
 {
-  "ultimaActualizacion": "11/12/2026 14:28",
+  "ultimaActualizacion": "11/12/2026 20:51",
   "listas": [
     {
       "id": "colombia",
       "nombre": "Colombia",
       "fuente": "Fuentes/Colombia",
       "archivoM3U": "colombia.m3u",
-      "actualizadoEn": "11/12/2026 14:28",
+      "actualizadoEn": "11/12/2026 20:51",
       "conteos": {
-        "total": 184,
-        "activos": 137,
+        "total": 177,
+        "activos": 136,
         "agregados": 0,
-        "recuperados": 1,
-        "eliminados": 47
+        "recuperados": 3,
+        "eliminados": 41
       },
       "stats": {
-        "https": 67,
-        "http": 70,
-        "hls": 134,
+        "https": 68,
+        "http": 68,
+        "hls": 133,
         "continuo": 3,
         "geoBlocked": 1,
         "not247": 8,
@@ -27,11 +27,11 @@
             "total": 46
           },
           {
-            "nombre": "Music",
-            "total": 15
+            "nombre": "Religious",
+            "total": 14
           },
           {
-            "nombre": "Religious",
+            "nombre": "Music",
             "total": 14
           },
           {
@@ -59,26 +59,26 @@
             "total": 4
           },
           {
-            "nombre": "Kids",
-            "total": 4
-          },
-          {
             "nombre": "Documentary",
             "total": 4
           },
           {
-            "nombre": "Outdoor",
+            "nombre": "Kids",
+            "total": 4
+          },
+          {
+            "nombre": "Education",
             "total": 2
           }
         ],
         "errores": [
           {
             "tipo": "Bloqueado / 403 / HTML",
-            "total": 20
+            "total": 15
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
-            "total": 10
+            "total": 9
           },
           {
             "tipo": "No encontrado (404)",
@@ -112,41 +112,41 @@
       "nombre": "TV en Español",
       "fuente": "Fuentes/TV en Español",
       "archivoM3U": "tv-en-espanol.m3u",
-      "actualizadoEn": "11/12/2026 14:29",
+      "actualizadoEn": "11/12/2026 20:52",
       "conteos": {
-        "total": 2484,
-        "activos": 1850,
-        "agregados": 0,
-        "recuperados": 6,
-        "eliminados": 634
+        "total": 2952,
+        "activos": 1813,
+        "agregados": 14,
+        "recuperados": 31,
+        "eliminados": 1139
       },
       "stats": {
-        "https": 1524,
-        "http": 326,
-        "hls": 1829,
-        "continuo": 21,
-        "geoBlocked": 50,
-        "not247": 304,
+        "https": 1498,
+        "http": 315,
+        "hls": 1791,
+        "continuo": 22,
+        "geoBlocked": 54,
+        "not247": 296,
         "topGrupos": [
           {
             "nombre": "General",
-            "total": 655
+            "total": 658
           },
           {
             "nombre": "Undefined",
-            "total": 243
+            "total": 205
           },
           {
             "nombre": "Music",
-            "total": 142
-          },
-          {
-            "nombre": "Entertainment",
-            "total": 131
+            "total": 138
           },
           {
             "nombre": "Religious",
-            "total": 130
+            "total": 133
+          },
+          {
+            "nombre": "Entertainment",
+            "total": 132
           },
           {
             "nombre": "News",
@@ -158,19 +158,19 @@
           },
           {
             "nombre": "Series",
-            "total": 56
+            "total": 54
           },
           {
             "nombre": "Sports",
-            "total": 48
+            "total": 47
           },
           {
             "nombre": "Kids",
-            "total": 31
+            "total": 32
           },
           {
             "nombre": "Legislative",
-            "total": 27
+            "total": 26
           },
           {
             "nombre": "Culture",
@@ -179,12 +179,16 @@
         ],
         "errores": [
           {
+            "tipo": "Dominio caído / DNS",
+            "total": 522
+          },
+          {
             "tipo": "No encontrado (404)",
-            "total": 213
+            "total": 227
           },
           {
             "tipo": "Bloqueado / 403 / HTML",
-            "total": 173
+            "total": 167
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
@@ -195,27 +199,27 @@
             "total": 66
           },
           {
-            "tipo": "Dominio caído / DNS",
-            "total": 30
+            "tipo": "Error conexión (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+            "total": 4
           },
           {
             "tipo": "Error conexión (504)",
             "total": 4
           },
           {
-            "tipo": "Error conexión (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-            "total": 3
-          },
-          {
             "tipo": "Error conexión (500)",
             "total": 3
           },
           {
-            "tipo": "Error conexión (502)",
+            "tipo": "Error conexión (503)",
+            "total": 3
+          },
+          {
+            "tipo": "Error conexión (530)",
             "total": 2
           },
           {
-            "tipo": "Error conexión (503)",
+            "tipo": "Error conexión (502)",
             "total": 2
           },
           {
@@ -224,10 +228,6 @@
           },
           {
             "tipo": "Error conexión (HTTPConnectionPool(host='38.194.226.190', port=8000): Max retries exceeded with url: /play/a02r/index.m3u8 (Caused by NewConnectionError(\"HTTPConnection(host='38.194.226.190', port=8000): Failed to establish a new connection: [Errno 111] Connection refused\")))",
-            "total": 1
-          },
-          {
-            "tipo": "Error conexión (HTTPSConnectionPool(host='bst.buin.cl', port=443): Max retries exceeded with url: /0.m3u8 (Caused by NameResolutionError(\"HTTPSConnection(host='bst.buin.cl', port=443): Failed to resolve 'bst.buin.cl' ([Errno -5] No address associated with hostname)\")))",
             "total": 1
           },
           {
@@ -243,7 +243,11 @@
             "total": 1
           },
           {
-            "tipo": "Error conexión (429)",
+            "tipo": "Error conexión (HTTPSConnectionPool(host='play.agenciastreaming.com', port=8081): Max retries exceeded with url: /tvwanka/tracks-v1/index.fmp4.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='play.agenciastreaming.com', port=8081): Failed to establish a new connection: [Errno 111] Connection refused\")))",
+            "total": 1
+          },
+          {
+            "tipo": "Error conexión (HTTPSConnectionPool(host='bst.buin.cl', port=443): Max retries exceeded with url: /0.m3u8 (Caused by NameResolutionError(\"HTTPSConnection(host='bst.buin.cl', port=443): Failed to resolve 'bst.buin.cl' ([Errno -5] No address associated with hostname)\")))",
             "total": 1
           },
           {
@@ -267,6 +271,10 @@
             "total": 1
           },
           {
+            "tipo": "Error conexión ((\"Connection broken: InvalidChunkLength(got length b'\\\\r\\\\n', 0 bytes read)\", InvalidChunkLength(got length b'\\r\\n', 0 bytes read)))",
+            "total": 1
+          },
+          {
             "tipo": "Error conexión (HTTPSConnectionPool(host='op-group1-swiftservehd-1.dens.tv', port=443): Max retries exceeded with url: /h/h250/index.m3u8 (Caused by NameResolutionError(\"HTTPSConnection(host='op-group1-swiftservehd-1.dens.tv', port=443): Failed to resolve 'op-group1-swiftservehd-1.dens.tv' ([Errno -5] No address associated with hostname)\")))",
             "total": 1
           },
@@ -283,15 +291,15 @@
             "total": 1
           },
           {
-            "tipo": "Error conexión (530)",
-            "total": 1
-          },
-          {
             "tipo": "Error conexión (HTTPSConnectionPool(host='streamunoapp.com', port=3511): Max retries exceeded with url: /live/femeninatvlive.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='streamunoapp.com', port=3511): Failed to establish a new connection: [Errno 111] Connection refused\")))",
             "total": 1
           },
           {
             "tipo": "Error conexión (HTTPSConnectionPool(host='vivatv.juanjuiserver.com', port=3349): Max retries exceeded with url: /live/frecuenciaamazonicalive.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='vivatv.juanjuiserver.com', port=3349): Failed to establish a new connection: [Errno 111] Connection refused\")))",
+            "total": 1
+          },
+          {
+            "tipo": "Error conexión (HTTPConnectionPool(host='audiotvserver.net', port=1935): Max retries exceeded with url: /livemedia/cholusat/playlist.m3u8 (Caused by NameResolutionError(\"HTTPConnection(host='audiotvserver.net', port=1935): Failed to resolve 'audiotvserver.net' ([Errno -3] Temporary failure in name resolution)\")))",
             "total": 1
           },
           {
@@ -304,10 +312,6 @@
           },
           {
             "tipo": "Error conexión (HTTPSConnectionPool(host='cdn.streamhispanatv.net', port=3126): Max retries exceeded with url: /live/genesistvlive.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='cdn.streamhispanatv.net', port=3126): Failed to establish a new connection: [Errno 111] Connection refused\")))",
-            "total": 1
-          },
-          {
-            "tipo": "Error conexión (HTTPConnectionPool(host='audiotvserver.net', port=1935): Max retries exceeded with url: /livemedia/cholusat/playlist.m3u8 (Caused by NameResolutionError(\"HTTPConnection(host='audiotvserver.net', port=1935): Failed to resolve 'audiotvserver.net' ([Errno -3] Temporary failure in name resolution)\")))",
             "total": 1
           },
           {
@@ -375,6 +379,10 @@
             "total": 1
           },
           {
+            "tipo": "Error conexión (HTTPSConnectionPool(host='play.agenciastreaming.com', port=8081): Max retries exceeded with url: /uniteltv/index.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='play.agenciastreaming.com', port=8081): Failed to establish a new connection: [Errno 111] Connection refused\")))",
+            "total": 1
+          },
+          {
             "tipo": "Error conexión (HTTPConnectionPool(host='45.6.4.35', port=80): Max retries exceeded with url: /TELENOVELAS/index.m3u8 (Caused by NewConnectionError(\"HTTPConnection(host='45.6.4.35', port=80): Failed to establish a new connection: [Errno 111] Connection refused\")))",
             "total": 1
           },
@@ -410,32 +418,32 @@
       "nombre": "TV en Francés",
       "fuente": "Fuentes/TV en Francés",
       "archivoM3U": "tv-en-frances.m3u",
-      "actualizadoEn": "11/12/2026 14:29",
+      "actualizadoEn": "11/12/2026 20:52",
       "conteos": {
-        "total": 263,
-        "activos": 167,
-        "agregados": 0,
-        "recuperados": 0,
-        "eliminados": 96
+        "total": 265,
+        "activos": 174,
+        "agregados": 2,
+        "recuperados": 5,
+        "eliminados": 91
       },
       "stats": {
-        "https": 159,
+        "https": 166,
         "http": 8,
-        "hls": 166,
-        "continuo": 1,
+        "hls": 169,
+        "continuo": 5,
         "geoBlocked": 1,
         "not247": 3,
         "topGrupos": [
           {
+            "nombre": "General",
+            "total": 21
+          },
+          {
             "nombre": "Movies",
-            "total": 20
+            "total": 21
           },
           {
             "nombre": "Series",
-            "total": 19
-          },
-          {
-            "nombre": "General",
             "total": 19
           },
           {
@@ -447,12 +455,12 @@
             "total": 14
           },
           {
-            "nombre": "News",
-            "total": 11
+            "nombre": "Kids",
+            "total": 12
           },
           {
-            "nombre": "Kids",
-            "total": 10
+            "nombre": "News",
+            "total": 12
           },
           {
             "nombre": "Music",
@@ -471,7 +479,7 @@
             "total": 4
           },
           {
-            "nombre": "France",
+            "nombre": "Comedy",
             "total": 4
           }
         ],
@@ -493,10 +501,6 @@
             "total": 5
           },
           {
-            "tipo": "Error conexión (429)",
-            "total": 4
-          },
-          {
             "tipo": "Dominio caído / DNS",
             "total": 2
           },
@@ -515,16 +519,48 @@
           {
             "tipo": "Error conexión (503)",
             "total": 1
-          },
-          {
-            "tipo": "Error conexión (HTTPSConnectionPool(host='pop14-ec2-ateme.tv360.vn', port=443): Max retries exceeded with url: /tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MDQyNTgyIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy8yODcvSExTX0NsZWFuX01ITF8ycy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjUwZTI4ODA4YmMyYzE2NjciLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE3Mi4yNC4xNzMuMTk2Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiIxMzciLCJzb3VyY2VzIjpbNDk1XX0=.Pnz_dc7lMgDh_is4CZchnP1n0Sa8zr9L9SxXr17554T37IXvUk46mtIs-uZqEnBX8tONxjaXCCS6YYdQyZGGMg==/live/eds/287/HLS_Clean_MHL_2s/index.m3u8?screen=MHL&uid=64230292 (Caused by NewConnectionError(\"HTTPSConnection(host='pop14-ec2-ateme.tv360.vn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))",
-            "total": 1
           }
         ]
       }
     }
   ],
   "historial": [
+    {
+      "nombreLista": "Colombia",
+      "fecha": "11/12/2026 20:51",
+      "tipoEjecucion": "Cambio en fuentes",
+      "conteos": {
+        "total": 177,
+        "activos": 136,
+        "agregados": 0,
+        "recuperados": 3,
+        "eliminados": 41
+      }
+    },
+    {
+      "nombreLista": "TV en Español",
+      "fecha": "11/12/2026 20:52",
+      "tipoEjecucion": "Cambio en fuentes",
+      "conteos": {
+        "total": 2952,
+        "activos": 1813,
+        "agregados": 14,
+        "recuperados": 31,
+        "eliminados": 1139
+      }
+    },
+    {
+      "nombreLista": "TV en Francés",
+      "fecha": "11/12/2026 20:52",
+      "tipoEjecucion": "Cambio en fuentes",
+      "conteos": {
+        "total": 265,
+        "activos": 174,
+        "agregados": 2,
+        "recuperados": 5,
+        "eliminados": 91
+      }
+    },
     {
       "nombreLista": "Colombia",
       "fecha": "11/12/2026 14:28",

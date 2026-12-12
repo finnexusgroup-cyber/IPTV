@@ -64,6 +64,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"MotorvisionPlus.de@SD\" tvg-logo=\"https://i.imgur.com/5cs5GkJ.png\" group-title=\"Auto\",Motorvision+ (720p)"
     },
     {
+      "nombre": "Comedie+ (1080p)",
+      "grupo": "Comedy",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"ComediePlus.fr@SD\" tvg-logo=\"https://i.imgur.com/ArgX0Af.png\" group-title=\"Comedy\",Comedie+ (1080p)"
+    },
+    {
       "nombre": "Comedy Central (France) (720p)",
       "grupo": "Comedy",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8",
@@ -435,11 +442,25 @@
       "extinf": "#EXTINF:-1 tvg-id=\"TMC.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png\" group-title=\"General\",TMC (1080p)"
     },
     {
+      "nombre": "TV Alsace (1080p)",
+      "grupo": "General",
+      "url": "https://tvs.kasumay.international/hls/radioalsace.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"TVAlsace.fr@HD\" tvg-logo=\"https://academie.kasumay.international/ico/radioalsace.png\" group-title=\"General\",TV Alsace (1080p)"
+    },
+    {
       "nombre": "TV Monaco (1080p)",
       "grupo": "General",
       "url": "https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"TVMonaco.mc@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/TVMonaco_2023.svg/960px-TVMonaco_2023.svg.png\" group-title=\"General\",TV Monaco (1080p)"
+    },
+    {
+      "nombre": "TV Mulhouse (1080p)",
+      "grupo": "General",
+      "url": "https://tvs.kasumay.international/hls/radiomulhouse.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"TVMulhouse.fr@HD\" tvg-logo=\"https://academie.kasumay.international/ico/radiomulhouse.png\" group-title=\"General\",TV Mulhouse (1080p)"
     },
     {
       "nombre": "TV3V (720p)",
@@ -468,6 +489,20 @@
       "url": "http://41.205.93.154/BOOMERANG/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"Boomerang.fr@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png\" group-title=\"Kids\",Boomerang (France) HD (720p)"
+    },
+    {
+      "nombre": "Canal J (1080p)",
+      "grupo": "Kids",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalJ.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png\" group-title=\"Kids\",Canal J (1080p)"
+    },
+    {
+      "nombre": "Disney Channel (France)",
+      "grupo": "Kids",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannel.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg\" group-title=\"Kids\",Disney Channel (France)"
     },
     {
       "nombre": "France 4 (1080p)",
@@ -673,6 +708,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CineWesternbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoPNG_1751272826143.png\" group-title=\"Movies\",Cine Western by Pluto TV"
     },
     {
+      "nombre": "Cine+ Classic (1080p)",
+      "grupo": "Movies",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CinePlusClassic.fr@SD\" tvg-logo=\"https://i.imgur.com/y2zeLS3.jpeg\" group-title=\"Movies\",Cine+ Classic (1080p)"
+    },
+    {
       "nombre": "Emotion L (1080p)",
       "grupo": "Movies",
       "url": "https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8",
@@ -832,6 +874,13 @@
       "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"Europe1TV.fr@HD\" tvg-logo=\"https://i.ibb.co/rGqB5FcH/Europe1-TV.png\" group-title=\"News\",Europe 1 TV (1080p)"
+    },
+    {
+      "nombre": "France 24 (1080p)",
+      "grupo": "News",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-logo=\"https://i.imgur.com/u8N6uoj.png\" group-title=\"News\",France 24 (1080p)"
     },
     {
       "nombre": "Franceinfo (720p)",
@@ -1170,8 +1219,59 @@
       "extinf": "#EXTINF:-1 tvg-id=\"VosgesTV.fr@SD\" tvg-logo=\"https://i.imgur.com/7y7ancc.png\" group-title=\"Undefined\",Vosges TV (576p) [Not 24/7]"
     }
   ],
-  "agregados": [],
-  "recuperados": [],
+  "agregados": [
+    {
+      "nombre": "TV Alsace (1080p)",
+      "grupo": "General",
+      "url": "https://tvs.kasumay.international/hls/radioalsace.m3u8",
+      "motivo": "Nuevo canal",
+      "extinf": "#EXTINF:-1 tvg-id=\"TVAlsace.fr@HD\" tvg-logo=\"https://academie.kasumay.international/ico/radioalsace.png\" group-title=\"General\",TV Alsace (1080p)"
+    },
+    {
+      "nombre": "TV Mulhouse (1080p)",
+      "grupo": "General",
+      "url": "https://tvs.kasumay.international/hls/radiomulhouse.m3u8",
+      "motivo": "Nuevo canal",
+      "extinf": "#EXTINF:-1 tvg-id=\"TVMulhouse.fr@HD\" tvg-logo=\"https://academie.kasumay.international/ico/radiomulhouse.png\" group-title=\"General\",TV Mulhouse (1080p)"
+    }
+  ],
+  "recuperados": [
+    {
+      "nombre": "Canal J (1080p)",
+      "grupo": "Kids",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalJ.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png\" group-title=\"Kids\",Canal J (1080p)"
+    },
+    {
+      "nombre": "Comedie+ (1080p)",
+      "grupo": "Comedy",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"ComediePlus.fr@SD\" tvg-logo=\"https://i.imgur.com/ArgX0Af.png\" group-title=\"Comedy\",Comedie+ (1080p)"
+    },
+    {
+      "nombre": "Cine+ Classic (1080p)",
+      "grupo": "Movies",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"CinePlusClassic.fr@SD\" tvg-logo=\"https://i.imgur.com/y2zeLS3.jpeg\" group-title=\"Movies\",Cine+ Classic (1080p)"
+    },
+    {
+      "nombre": "Disney Channel (France)",
+      "grupo": "Kids",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannel.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg\" group-title=\"Kids\",Disney Channel (France)"
+    },
+    {
+      "nombre": "France 24 (1080p)",
+      "grupo": "News",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-logo=\"https://i.imgur.com/u8N6uoj.png\" group-title=\"News\",France 24 (1080p)"
+    }
+  ],
   "eliminados": [
     {
       "nombre": "6ter",
@@ -1294,18 +1394,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Canal J (1080p)",
-      "grupo": "Kids",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b",
-      "motivo": "Error conexión (429)"
-    },
-    {
-      "nombre": "Cine+ Classic (1080p)",
-      "grupo": "Movies",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027",
-      "motivo": "Error conexión (429)"
-    },
-    {
       "nombre": "Clubbing TV France",
       "grupo": "Music",
       "url": "https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8",
@@ -1318,22 +1406,10 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Comedie+ (1080p)",
-      "grupo": "Comedy",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b",
-      "motivo": "Error conexión (429)"
-    },
-    {
       "nombre": "CStar",
       "grupo": "France",
       "url": "http://145.239.5.177/361/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Disney Channel (France)",
-      "grupo": "Kids",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5",
-      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "Disney Jr. (France) (1080p)",
@@ -1358,12 +1434,6 @@
       "grupo": "General",
       "url": "https://i.mjh.nz/SamsungTVPlus/fr.m3u8",
       "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "France 24 (1080p)",
-      "grupo": "News",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
-      "motivo": "Error conexión (HTTPSConnectionPool(host='pop14-ec2-ateme.tv360.vn', port=443): Max retries exceeded with url: /tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MDQyNTgyIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy8yODcvSExTX0NsZWFuX01ITF8ycy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjUwZTI4ODA4YmMyYzE2NjciLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE3Mi4yNC4xNzMuMTk2Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiIxMzciLCJzb3VyY2VzIjpbNDk1XX0=.Pnz_dc7lMgDh_is4CZchnP1n0Sa8zr9L9SxXr17554T37IXvUk46mtIs-uZqEnBX8tONxjaXCCS6YYdQyZGGMg==/live/eds/287/HLS_Clean_MHL_2s/index.m3u8?screen=MHL&uid=64230292 (Caused by NewConnectionError(\"HTTPSConnection(host='pop14-ec2-ateme.tv360.vn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))"
     },
     {
       "nombre": "France 24 Ⓨ",

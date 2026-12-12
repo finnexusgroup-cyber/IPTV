@@ -281,13 +281,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Canal55TelemoriscoTV.co@SD\" tvg-logo=\"https://i.imgur.com/9BwZyhM.jpg\" group-title=\"General\",Canal 55 Telemorisco TV (1080p)"
     },
     {
-      "nombre": "Canal 8 Sincelejo (720p)",
-      "grupo": "General",
-      "url": "http://181.78.21.38:8000/play/a0df/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Canal8Sincelejo.co@SD\" tvg-logo=\"https://i.imgur.com/6lAA8lL.png\" group-title=\"General\",Canal 8 Sincelejo (720p)"
-    },
-    {
       "nombre": "Canal 8 TV+ (720p)",
       "grupo": "General",
       "url": "https://movil.ejeserver.com/live/canal8tv.m3u8",
@@ -314,6 +307,13 @@
       "url": "http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CanalCapital.co@SD\" tvg-logo=\"https://i.imgur.com/zAYtbYi.png\" group-title=\"General\",Canal Capital (1080p)"
+    },
+    {
+      "nombre": "Canal CHD",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalCHD.co@SD\" tvg-logo=\"https://i.imgur.com/cNv1MPs.jpeg\" group-title=\"General\",Canal CHD"
     },
     {
       "nombre": "Canal Dos (720p)",
@@ -421,11 +421,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"MarsellaTV.co@SD\" tvg-logo=\"https://i.imgur.com/wwYOa00.png\" group-title=\"General\",Marsella TV"
     },
     {
-      "nombre": "Panche Television",
+      "nombre": "NSTV (1080p)",
       "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
+      "url": "https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
+      "extinf": "#EXTINF:-1 tvg-id=\"NSTV.co@SD\" tvg-logo=\"https://i.imgur.com/ES6xFAv.png\" group-title=\"General\",NSTV (1080p)"
     },
     {
       "nombre": "RCN HD2 (1080p)",
@@ -440,6 +440,13 @@
       "url": "http://138.121.15.230:9002/SENAL-COLOMBIA/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"SenalColombia.co@SD\" tvg-logo=\"https://i.imgur.com/Y9x16vl.png\" group-title=\"General\",Senal Colombia (1080p)"
+    },
+    {
+      "nombre": "Soona TV",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"SoonaTV.co@SD\" tvg-logo=\"https://i.imgur.com/Pk8zzTL.jpeg\" group-title=\"General\",Soona TV"
     },
     {
       "nombre": "Suram TV (720p)",
@@ -531,13 +538,6 @@
       "url": "https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"TVNGlobal.co@SD\" tvg-logo=\"https://i.imgur.com/1TcZUzH.png\" group-title=\"General\",TVN Global"
-    },
-    {
-      "nombre": "Veo Television",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"VeoTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/9tZae88.png\" group-title=\"General\",Veo Television"
     },
     {
       "nombre": "Discovery Kids Latin America Colombia (1080p)",
@@ -664,13 +664,6 @@
       "url": "https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"ParrandaVallenata.co@SD\" tvg-logo=\"https://i.imgur.com/BzBX7Qx.jpeg\" group-title=\"Music\",Parranda Vallenata (720p)"
-    },
-    {
-      "nombre": "Radiola TV (1080p)",
-      "grupo": "Music",
-      "url": "http://158.172.217.18:8000/play/a01k/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"RadiolaTV.co@SD\" tvg-logo=\"https://i.imgur.com/3AXjotA.jpg\" group-title=\"Music\",Radiola TV (1080p)"
     },
     {
       "nombre": "Radionica (720p)",
@@ -963,30 +956,32 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Panche Television",
+      "nombre": "Canal CHD",
       "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
+      "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"PancheTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/BJVlOVA.jpeg\" group-title=\"General\",Panche Television"
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalCHD.co@SD\" tvg-logo=\"https://i.imgur.com/cNv1MPs.jpeg\" group-title=\"General\",Canal CHD"
+    },
+    {
+      "nombre": "NSTV (1080p)",
+      "grupo": "General",
+      "url": "https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"NSTV.co@SD\" tvg-logo=\"https://i.imgur.com/ES6xFAv.png\" group-title=\"General\",NSTV (1080p)"
+    },
+    {
+      "nombre": "Soona TV",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"SoonaTV.co@SD\" tvg-logo=\"https://i.imgur.com/Pk8zzTL.jpeg\" group-title=\"General\",Soona TV"
     }
   ],
   "eliminados": [
     {
-      "nombre": "Canal C (720p)",
+      "nombre": "Canal 8 Sincelejo (720p)",
       "grupo": "General",
-      "url": "https://edge.teveo.net/live/AeABOlYHoQDRhjDuzE8yZuPnxYgy8KguQj3-RcKWFrJe5mP5_c8G23Jd-F0S87B3iFD1wUWAna7a3xsv51YUYPQdL1TbVkViD4q-usyf3VZoGdqRlA/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Canal Cartagena (1080p)",
-      "grupo": "General",
-      "url": "https://edge.teveo.net/live/AeABZ8RuZMgANNctBwFHTmmkz-S1iw7OR8vjN8_sLs6rY0NNJ4IBRBcHqXbiMICuHVQBMuAXmnuHkdwJT8Z4lkjMI6rXEuefPfFSAxl80xK2Eo5ALA/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Canal CHD",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
+      "url": "http://181.78.21.38:8000/play/a0df/index.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
@@ -1044,12 +1039,6 @@
       "motivo": "Dominio caído / DNS"
     },
     {
-      "nombre": "Cristiaccion Plus (720p)",
-      "grupo": "Religious",
-      "url": "https://edge.teveo.net/live/AeABXf-PqpGyr88FNcEJ8K1kRJ7q9_7ogXmjYN1fPNUHaVjK5j7lvpclUoaWvsvbir0EDXPiv-kOY3XcB1isVvsBzDRsRpVm3bV86-K9A6mmpw2RsQ/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
       "nombre": "Disney Channel Latin America Panregional HD (1080p)",
       "grupo": "Animation;Kids",
       "url": "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8",
@@ -1065,12 +1054,6 @@
       "nombre": "DSports 2",
       "grupo": "Sports",
       "url": "http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "ElCanal.co (720p)",
-      "grupo": "General",
-      "url": "https://edge.teveo.net/live/AeABskqaIsX1WZKZS3r45zTVRuvVFlIj3DyBnnUwbuU4zTF2AeO8WR7LUmMWN1uQvJ40x8117Npbd9NnklFPpzNXIENSbFHRowiangOw2pQiIc6lmg/playlist.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
@@ -1110,12 +1093,6 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "La Kalle (1080p)",
-      "grupo": "Music",
-      "url": "http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
       "nombre": "MaxTV [Not 24/7]",
       "grupo": "Entertainment",
       "url": "https://inliveserver.com:1936/8078/8078/playlist.m3u8",
@@ -1126,12 +1103,6 @@
       "grupo": "Family;General;Movies",
       "url": "https://video.ejeserver.com/live/mcitelevision.m3u8",
       "motivo": "Error SSL / Certificado"
-    },
-    {
-      "nombre": "NSTV (1080p)",
-      "grupo": "General",
-      "url": "https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Nuestra Tele Internacional (1080p)",
@@ -1146,15 +1117,21 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Satel Canal 4",
+      "nombre": "Panche Television",
       "grupo": "General",
-      "url": "https://server.asilivehd.com/live/canal4tv.m3u8",
+      "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Radiola TV (1080p)",
+      "grupo": "Music",
+      "url": "http://158.172.217.18:8000/play/a01k/index.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
-      "nombre": "Soona TV",
+      "nombre": "Satel Canal 4",
       "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8",
+      "url": "https://server.asilivehd.com/live/canal4tv.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
@@ -1200,12 +1177,6 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "Telepetroleo (720p)",
-      "grupo": "General",
-      "url": "https://edge.teveo.net/live/AeABzztR4HGO7DDwh76zg0m4PVY0CpPGiRVg5Ni5F0D18guUzoddtPfttbSg2rP9G1MvpIHXAS_RP8FjlMZNiD6tVF5bcTHDS9mhxpanRfPaY1ufAQ/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
       "nombre": "TeleQuindio (1080p)",
       "grupo": "General",
       "url": "https://live20.bozztv.com/akamaissh101/ssh101/telequindio/playlist.m3u8",
@@ -1216,12 +1187,6 @@
       "grupo": "General",
       "url": "https://live20.bozztv.com/akamaissh101/ssh101/telesangil/playlist.m3u8",
       "motivo": "Error SSL / Certificado"
-    },
-    {
-      "nombre": "TeleSucre (1080p)",
-      "grupo": "General",
-      "url": "https://edge.teveo.net/live/AeABJJCCSJdweS6WIv5LUdM6sCAS7nLlpTST7azpzMLb66Hsq5maaw3AS2YqCH5ZRo2HqwahpZVchLRAMrR0bXAglC7EMhLOz0EEvsa0j3-MUXbwKQ/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "TNT Series Latin America (1080p)",
@@ -1246,6 +1211,12 @@
       "grupo": "Music",
       "url": "https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8",
       "motivo": "Error conexión (HTTPSConnectionPool(host='59a564764e2b6.streamlock.net', port=443): Max retries exceeded with url: /vallenato/vallenatom/playlist.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='59a564764e2b6.streamlock.net', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")))"
+    },
+    {
+      "nombre": "Veo Television",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Vive TV (1080p)",
