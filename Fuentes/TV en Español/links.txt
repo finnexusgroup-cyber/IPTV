@@ -4,3 +4,4 @@ https://i.mjh.nz/SamsungTVPlus/mx.m3u8
 https://i.mjh.nz/PlutoTV/es.m3u8
 https://i.mjh.nz/SamsungTVPlus/es.m3u8
 https://www.apsattv.com/distrotv.m3u
+https://raw.githubusercontent.com/vivemastv/IPTV/refs/heads/master/PREMIUN/LATINOS/M3UP001
