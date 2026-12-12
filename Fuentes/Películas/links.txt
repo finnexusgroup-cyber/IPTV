@@ -1,1 +1,2 @@
 https://raw.githubusercontent.com/Tito1973-hg/listas3u/refs/heads/master/peliculas.w3u
+https://raw.githubusercontent.com/Macieles/Peliculas.m3u/refs/heads/main/README.md
