@@ -162,6 +162,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Animaux.fr@SD\" tvg-logo=\"https://i.imgur.com/FM9FVAG.png\" group-title=\"Education\",Animaux (720p)"
     },
     {
+      "nombre": "13eme Rue (1080p)",
+      "grupo": "Entertainment",
+      "url": "http://92.5.166.217:3000/direct/1295685361",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"13emeRue.fr@SD\" tvg-logo=\"https://i.imgur.com/k0DCMTL.png\" group-title=\"Entertainment\",13eme Rue (1080p)"
+    },
+    {
       "nombre": "6ter (720p)",
       "grupo": "Entertainment",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8",
@@ -743,6 +750,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"M6Music.fr@SD\" tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630\" group-title=\"Music\",M6 Music (1080p)"
     },
     {
+      "nombre": "MCM Top (France) (576p)",
+      "grupo": "Music",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"MCMTop.fr@SD\" tvg-logo=\"https://i.imgur.com/EVtWQLd.png\" group-title=\"Music\",MCM Top (France) (576p)"
+    },
+    {
       "nombre": "Melody (720p)",
       "grupo": "Music",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8",
@@ -832,13 +846,6 @@
       "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"Europe1TV.fr@HD\" tvg-logo=\"https://i.ibb.co/rGqB5FcH/Europe1-TV.png\" group-title=\"News\",Europe 1 TV (1080p)"
-    },
-    {
-      "nombre": "France 24 (1080p)",
-      "grupo": "News",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-logo=\"https://i.imgur.com/u8N6uoj.png\" group-title=\"News\",France 24 (1080p)"
     },
     {
       "nombre": "Franceinfo (720p)",
@@ -1058,6 +1065,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"FIFAPlus.uk@French\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png\" group-title=\"Sports\",FIFA+ French (720p)"
     },
     {
+      "nombre": "Kozoom TV (1080p)",
+      "grupo": "Sports",
+      "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"KozoomTV.fr@SD\" tvg-logo=\"https://i.imgur.com/M1Ee79b.png\" group-title=\"Sports\",Kozoom TV (1080p)"
+    },
+    {
       "nombre": "L'Equipe (1080p)",
       "grupo": "Sports",
       "url": "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8",
@@ -1177,15 +1191,32 @@
       "extinf": "#EXTINF:-1 tvg-id=\"VosgesTV.fr@SD\" tvg-logo=\"https://i.imgur.com/7y7ancc.png\" group-title=\"Undefined\",Vosges TV (576p) [Not 24/7]"
     }
   ],
-  "agregados": [],
-  "recuperados": [],
-  "eliminados": [
+  "agregados": [
+    {
+      "nombre": "MCM Top (France) (576p)",
+      "grupo": "Music",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
+      "motivo": "Nuevo canal",
+      "extinf": "#EXTINF:-1 tvg-id=\"MCMTop.fr@SD\" tvg-logo=\"https://i.imgur.com/EVtWQLd.png\" group-title=\"Music\",MCM Top (France) (576p)"
+    }
+  ],
+  "recuperados": [
     {
       "nombre": "13eme Rue (1080p)",
       "grupo": "Entertainment",
       "url": "http://92.5.166.217:3000/direct/1295685361",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"13emeRue.fr@SD\" tvg-logo=\"https://i.imgur.com/k0DCMTL.png\" group-title=\"Entertainment\",13eme Rue (1080p)"
     },
+    {
+      "nombre": "Kozoom TV (1080p)",
+      "grupo": "Sports",
+      "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"KozoomTV.fr@SD\" tvg-logo=\"https://i.imgur.com/M1Ee79b.png\" group-title=\"Sports\",Kozoom TV (1080p)"
+    }
+  ],
+  "eliminados": [
     {
       "nombre": "6ter",
       "grupo": "France",
@@ -1355,6 +1386,12 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "France 24 (1080p)",
+      "grupo": "News",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
       "nombre": "France 24 Ⓨ",
       "grupo": "France",
       "url": "https://www.youtube.com/c/FRANCE24/live",
@@ -1415,12 +1452,6 @@
       "motivo": "No encontrado (404)"
     },
     {
-      "nombre": "Kozoom TV (1080p)",
-      "grupo": "Sports",
-      "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8",
-      "motivo": "Error conexión (503)"
-    },
-    {
       "nombre": "KTO (404p) [Not 24/7]",
       "grupo": "Religious",
       "url": "https://live-kto.akamaized.net/hls/live/2033284/KTO/master.m3u8",
@@ -1467,12 +1498,6 @@
       "grupo": "Music",
       "url": "http://176.65.153.78:8201/play/a070/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "MCM Top (France)",
-      "grupo": "Music",
-      "url": "http://185.228.163.146:8000/play/a00g/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Mezzo",

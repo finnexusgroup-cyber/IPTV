@@ -141,6 +141,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CanicaTV.co@SD\" tvg-logo=\"https://i.imgur.com/RuQDwTt.jpeg\" group-title=\"Entertainment\",Canica TV (240p)"
     },
     {
+      "nombre": "Discovery Channel Latin America (1080p)",
+      "grupo": "Entertainment",
+      "url": "http://45.171.64.30:6060/play/a032/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryChannelLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png\" group-title=\"Entertainment\",Discovery Channel Latin America (1080p)"
+    },
+    {
       "nombre": "FX Latin America (1080p)",
       "grupo": "Entertainment",
       "url": "http://15.204.246.24:8080/FXHD/index.m3u8",
@@ -153,13 +160,6 @@
       "url": "http://138.121.15.230:9002/LIFETIME/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"LifetimeLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png\" group-title=\"Entertainment\",Lifetime Latin America (1080p)"
-    },
-    {
-      "nombre": "MTV Latin America (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://15.204.246.24:8080/MTVHD/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"MTVLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png\" group-title=\"Entertainment\",MTV Latin America (1080p)"
     },
     {
       "nombre": "RCN Mas (1080p)",
@@ -645,20 +645,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"TVNGlobal.co@SD\" tvg-logo=\"https://i.imgur.com/1TcZUzH.png\" group-title=\"General\",TVN Global"
     },
     {
-      "nombre": "Veo Television",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"VeoTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/9tZae88.png\" group-title=\"General\",Veo Television"
-    },
-    {
-      "nombre": "Veo TV | CO",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"1157\" tvg-name=\"Veo TV\" tvg-logo=\"https://cdn.m3u.cl/logo/1157_Veo_TV.png\", Veo TV | CO"
-    },
-    {
       "nombre": "Discovery Kids Latin America Colombia (1080p)",
       "grupo": "Kids",
       "url": "http://38.134.250.110:8000/play/a003/index.m3u8",
@@ -701,13 +687,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"HogarTV.co@SD\" tvg-logo=\"https://i.imgur.com/zqovMhf.png\" group-title=\"Lifestyle\",Hogar TV (1080p)"
     },
     {
-      "nombre": "TLC Latin America (1080p)",
-      "grupo": "Lifestyle",
-      "url": "http://38.134.250.110:8000/play/a00n/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TLCLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png\" group-title=\"Lifestyle\",TLC Latin America (1080p)"
-    },
-    {
       "nombre": "AXN Latin America Andes (1080p)",
       "grupo": "Movies",
       "url": "http://181.78.8.199:8000/play/a0cu/index.m3u8",
@@ -741,6 +720,13 @@
       "url": "https://canal.mediaserver.com.co/live/buenisimatv.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"BuenisimaRadioTV.co@SD\" tvg-logo=\"https://i.imgur.com/URKDlOZ.png\" group-title=\"Music\",Buenisima Radio TV"
+    },
+    {
+      "nombre": "Claro Musica TV (1080p)",
+      "grupo": "Music",
+      "url": "http://45.171.64.30:6060/play/a010",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"ClaroMusicaTV.co@SD\" tvg-logo=\"https://i.imgur.com/vrSFUwv.png\" group-title=\"Music\",Claro Musica TV (1080p)"
     },
     {
       "nombre": "La Morada Radio TV (720p)",
@@ -1037,6 +1023,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"WinPlusFutbol.co@SD\" tvg-logo=\"https://i.imgur.com/0UN87vB.png\" group-title=\"Sports\",Win+ Futbol (1080p)"
     },
     {
+      "nombre": "Space (1080p)",
+      "grupo": "Undefined",
+      "url": "http://45.171.64.30:6060/play/a04n/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Space.ar@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png\" group-title=\"Undefined\",Space (1080p)"
+    },
+    {
       "nombre": "Studio Universal Latin America Colombia (1080p)",
       "grupo": "Undefined",
       "url": "http://45.171.64.30:2000/play/a04o/index.m3u8",
@@ -1066,7 +1059,29 @@
     }
   ],
   "agregados": [],
-  "recuperados": [],
+  "recuperados": [
+    {
+      "nombre": "Discovery Channel Latin America (1080p)",
+      "grupo": "Entertainment",
+      "url": "http://45.171.64.30:6060/play/a032/index.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryChannelLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png\" group-title=\"Entertainment\",Discovery Channel Latin America (1080p)"
+    },
+    {
+      "nombre": "Space (1080p)",
+      "grupo": "Undefined",
+      "url": "http://45.171.64.30:6060/play/a04n/index.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"Space.ar@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png\" group-title=\"Undefined\",Space (1080p)"
+    },
+    {
+      "nombre": "Claro Musica TV (1080p)",
+      "grupo": "Music",
+      "url": "http://45.171.64.30:6060/play/a010",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"ClaroMusicaTV.co@SD\" tvg-logo=\"https://i.imgur.com/vrSFUwv.png\" group-title=\"Music\",Claro Musica TV (1080p)"
+    }
+  ],
   "eliminados": [
     {
       "nombre": "Amordiscos TV | CO",
@@ -1171,16 +1186,10 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "Claro Musica TV (1080p)",
-      "grupo": "Music",
-      "url": "http://45.171.64.30:6060/play/a010",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
       "nombre": "CNC Medellin (1080p)",
       "grupo": "General",
       "url": "http://138.94.3.106:8000/play/a02o/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "CNC Valledupar (720p)",
@@ -1211,12 +1220,6 @@
       "grupo": "General",
       "url": "https://59a564764e2b6.streamlock.net/ctvbarranquilla/ctv/playlist.m3u8?PlaylistM3UCL",
       "motivo": "Conexión rechazada (Servidor apagado)"
-    },
-    {
-      "nombre": "Discovery Channel Latin America (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://45.171.64.30:6060/play/a032/index.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Disney Channel Latin America Panregional HD (1080p)",
@@ -1297,6 +1300,12 @@
       "motivo": "Error conexión (530)"
     },
     {
+      "nombre": "MTV Latin America (1080p)",
+      "grupo": "Entertainment",
+      "url": "http://15.204.246.24:8080/MTVHD/index.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "Noticiero 90 Minutos | CO",
       "grupo": "General",
       "url": "https://play.cdn.enetres.net/184784E1D210401F8041E3E1266822CC021/026/playlist.m3u8?PlaylistM3UCL",
@@ -1321,10 +1330,10 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Space (1080p)",
-      "grupo": "Undefined",
-      "url": "http://45.171.64.30:6060/play/a04n/index.m3u8",
-      "motivo": "No encontrado (404)"
+      "nombre": "Radio La Kalle 96.9 FM Bogota (1080p)",
+      "grupo": "Music",
+      "url": "http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8",
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Star Channel (Colombia) (1080p)",
@@ -1348,7 +1357,7 @@
       "nombre": "Tele Amiga (720p)",
       "grupo": "Culture",
       "url": "http://200.122.223.13:55000/play/tele-amiga-ses-6/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Tele Pasto | CO",
@@ -1402,7 +1411,7 @@
       "nombre": "Telemedellin (1080p)",
       "grupo": "General",
       "url": "http://181.78.82.130:8000/play/a0ru/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Telemedellin | CO",
@@ -1427,6 +1436,12 @@
       "grupo": "General",
       "url": "https://live20.bozztv.com/akamaissh101/ssh101/telesangil/playlist.m3u8",
       "motivo": "Error SSL / Certificado"
+    },
+    {
+      "nombre": "TLC Latin America (1080p)",
+      "grupo": "Lifestyle",
+      "url": "http://38.134.250.110:8000/play/a00n/index.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "TNT Series Latin America (1080p)",
@@ -1465,6 +1480,18 @@
       "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
+      "nombre": "Veo Television",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
+      "nombre": "Veo TV | CO",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "Vive TV (1080p)",
       "grupo": "General",
       "url": "http://192.144.113.132:1935/live/ViveTV/playlist.m3u8",
@@ -1474,7 +1501,7 @@
       "nombre": "Zoom TV | CO",
       "grupo": "General",
       "url": "https://canalzoom.smoothcloud.co:3027/live/canalzoombr1live.m3u8?PlaylistM3UCL",
-      "motivo": "Bloqueado / 403 / HTML"
+      "motivo": "Tiempo agotado (Timeout)"
     }
   ]
 }
