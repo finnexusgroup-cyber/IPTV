@@ -428,6 +428,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"TMC.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png\" group-title=\"General\",TMC (1080p)"
     },
     {
+      "nombre": "TMC HD (1080p) [Geo-blocked]",
+      "grupo": "General",
+      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"TMC.fr@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png\" group-title=\"General\",TMC HD (1080p) [Geo-blocked]"
+    },
+    {
       "nombre": "TV Alsace (1080p)",
       "grupo": "General",
       "url": "https://tvs.kasumay.international/hls/radioalsace.m3u8",
@@ -1072,6 +1079,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"FIFAPlus.uk@French\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png\" group-title=\"Sports\",FIFA+ French (720p)"
     },
     {
+      "nombre": "Golf + (1080p) [Geo-blocked]",
+      "grupo": "Sports",
+      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"GolfPlus.fr@SD\" tvg-logo=\"https://i.imgur.com/WHnddkg.png\" group-title=\"Sports\",Golf + (1080p) [Geo-blocked]"
+    },
+    {
       "nombre": "Kozoom TV (1080p)",
       "grupo": "Sports",
       "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8",
@@ -1198,16 +1212,23 @@
       "extinf": "#EXTINF:-1 tvg-id=\"VosgesTV.fr@SD\" tvg-logo=\"https://i.imgur.com/7y7ancc.png\" group-title=\"Undefined\",Vosges TV (576p) [Not 24/7]"
     }
   ],
-  "agregados": [
+  "agregados": [],
+  "recuperados": [
     {
-      "nombre": "beIN Sports 1 France (1080p)",
+      "nombre": "Golf + (1080p) [Geo-blocked]",
       "grupo": "Sports",
-      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"beINSports1.qa@France\" tvg-logo=\"https://i.imgur.com/Vtk2cGI.png\" group-title=\"Sports\",beIN Sports 1 France (1080p)"
+      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"GolfPlus.fr@SD\" tvg-logo=\"https://i.imgur.com/WHnddkg.png\" group-title=\"Sports\",Golf + (1080p) [Geo-blocked]"
+    },
+    {
+      "nombre": "TMC HD (1080p) [Geo-blocked]",
+      "grupo": "General",
+      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"TMC.fr@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png\" group-title=\"General\",TMC HD (1080p) [Geo-blocked]"
     }
   ],
-  "recuperados": [],
   "eliminados": [
     {
       "nombre": "6ter",
@@ -1232,6 +1253,12 @@
       "grupo": "France",
       "url": "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "beIN Sports 2 France",
+      "grupo": "Sports",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "BFM Alsace (1080p)",
@@ -1420,12 +1447,6 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "Golf + (1080p) [Geo-blocked]",
-      "grupo": "Sports",
-      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
       "nombre": "ILTV (720p)",
       "grupo": "Undefined",
       "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
@@ -1568,12 +1589,6 @@
       "grupo": "France",
       "url": "http://151.80.18.177:86/TMC/index.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "TMC HD (1080p) [Geo-blocked]",
-      "grupo": "General",
-      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Trace Africa (1080p)",
