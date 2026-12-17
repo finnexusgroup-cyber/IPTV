@@ -631,6 +631,13 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvNLmHF7KI3WPUq3NCk2Njpd7cC7vrcVU5-w&s\" group-title=\"Película\",Como si fuera la primera vez (2004)"
     },
     {
+      "nombre": "Cruella (2021)",
+      "grupo": "Película",
+      "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Cruella%20%282021%29.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.blogs.es/4d807c/cruella-cartel/1366_2000.jpeg\" group-title=\"Película\",Cruella (2021)"
+    },
+    {
       "nombre": "Django desencadenado (2012)",
       "grupo": "Película",
       "url": "https://archive.org/download/02_20260502_20260502/upload/02.mp4",
@@ -1156,6 +1163,13 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/bb052ba84c88a55ee40fe7c19d86a6d46a30093d10685b7772ed0a1c98cbd247.jpg\" group-title=\"Película\",Scary Movie: Terroríficamente incorrecta (2026)"
     },
     {
+      "nombre": "Shrek (2001)",
+      "grupo": "Película",
+      "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Shrek%20%282001%29.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/6/69/Shrekban.png/revision/latest?cb=20200731225428&path-prefix=es\" group-title=\"Película\",Shrek (2001)"
+    },
+    {
       "nombre": "Shrek 2 (2004)",
       "grupo": "Película",
       "url": "https://dl.dropboxusercontent.com/s/ityoodit9ly3mgg/SalynPM-S.2.mp4?dl=0",
@@ -1168,6 +1182,13 @@
       "url": "https://ia601400.us.archive.org/5/items/shrek-tercero-2007/Shrek%2C%20felices%20para%20siempre%20%282010%29.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDO6miNoFMIvEHE74mUH_5reRjYRJBXHkBFNzxUafGkng71opE4x8bnVE&s=10\" group-title=\"Película\",Shrek felices para siempre (2010)"
+    },
+    {
+      "nombre": "Shrek Tercero (2007)",
+      "grupo": "Película",
+      "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Shrek%20the%20Third%20%282007%29.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://es.web.img3.acsta.net/medias/nmedia/18/68/23/20/20054548.jpg\" group-title=\"Película\",Shrek Tercero (2007)"
     },
     {
       "nombre": "Son como niños (2011)",
@@ -1515,6 +1536,13 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
+      "url": "https://archive.org/download/CC_1914_02_07_KidsAutoRaceAtVenice/CC_1914_02_07_KidsAutoRaceAtVenice_512kb.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
+    },
+    {
+      "nombre": "Película sin nombre",
+      "grupo": "Películas",
       "url": "https://archive.org/download/CC_1914_02_02_MakingALiving/CC_1914_02_02_MakingALiving_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
@@ -1529,14 +1557,14 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800705.us.archive.org/28/items/TheSpiritOf43_56/The_Spirit_of__43_512kb.mp4",
+      "url": "https://ia800705.us.archive.org/13/items/Jolly_Fish_1932/Tom_and_Jerry_Jolly_Fish_1932_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800705.us.archive.org/13/items/Jolly_Fish_1932/Tom_and_Jerry_Jolly_Fish_1932_512kb.mp4",
+      "url": "https://ia800705.us.archive.org/28/items/TheSpiritOf43_56/The_Spirit_of__43_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
@@ -4995,81 +5023,32 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Intensamente 2 (2024)",
+      "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://github.com/ValentinoProM123/MDMP4/releases/download/mp32/INMT2.mp4",
+      "url": "https://archive.org/download/CC_1914_02_07_KidsAutoRaceAtVenice/CC_1914_02_07_KidsAutoRaceAtVenice_512kb.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i0.wp.com/www.sol915.com.ar/wp-content/uploads/2024/06/intensamente-2-cine-america-flyer-santa-fe-agenda-cultural-disney-pixar2.jpg?resize=696%2C940&ssl=1\" group-title=\"Películas\",Intensamente 2 (2024)"
+      "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
     {
-      "nombre": "Toy Story 3 (2010)",
+      "nombre": "Shrek Tercero (2007)",
       "grupo": "Película",
-      "url": "https://github.com/ValentinoProM123/MDMP4/releases/download/mp32/TSY3.mp4",
+      "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Shrek%20the%20Third%20%282007%29.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/7/74/Toy_Story_3_portada.jpg/revision/latest?cb=20230618165417&path-prefix=es\" group-title=\"Película\",Toy Story 3 (2010)"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://es.web.img3.acsta.net/medias/nmedia/18/68/23/20/20054548.jpg\" group-title=\"Película\",Shrek Tercero (2007)"
     },
     {
-      "nombre": "Toy Story 4 (2019)",
+      "nombre": "Shrek (2001)",
       "grupo": "Película",
-      "url": "https://github.com/ValentinoProM123/MDMP4/releases/download/mp32/TSY4.mkv",
+      "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Shrek%20%282001%29.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://moviepostermexico.com/cdn/shop/products/1553788375115586850_1500x.png?v=1596552490\" group-title=\"Película\",Toy Story 4 (2019)"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/6/69/Shrekban.png/revision/latest?cb=20200731225428&path-prefix=es\" group-title=\"Película\",Shrek (2001)"
     },
     {
-      "nombre": "El Rito (2011)",
+      "nombre": "Cruella (2021)",
       "grupo": "Película",
-      "url": "https://archive.org/download/06_20251117_20251117/vim/06.mkv",
+      "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Cruella%20%282021%29.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/7b1b867312c8c161f5c68ddf1dd99e976dd7bf985873c4cd878c919b41a0f4a2.jpg\" group-title=\"Película\",El Rito (2011)"
-    },
-    {
-      "nombre": "Guerra de Papás (2015)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/la-pas-1i-0on-d-3-cr-1i-5to-2004-1080p-4-33-gb/CkOP4pas%201%20%282015%29%201080p%203%2C54%20GB.mkv",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/M/MV5BMTc3NDMwODY4Nl5BMl5BanBnXkFtZTgwNTAyNTMwNzE@._V1_.jpg\" group-title=\"Película\",Guerra de Papás (2015)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E03",
-      "grupo": "Temporada 2",
-      "url": "https://ia800603.us.archive.org/3/items/malcolm-el-de-en-medio-s-02/Malcolm%20El%20De%20En%20Medio%20S02E03.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 2\",Malcolm in the Middle E03"
-    },
-    {
-      "nombre": "Malcolm in the Middle E17",
-      "grupo": "Temporada 3",
-      "url": "https://ia800606.us.archive.org/35/items/malcolm-el-de-en-medio-s-03_202412/Malcolm%20El%20De%20En%20Medio%20S03E17.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 3\",Malcolm in the Middle E17"
-    },
-    {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E37",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E37.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E37"
-    },
-    {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E56",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E56.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E56"
-    },
-    {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E196",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E196.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E196"
-    },
-    {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E270",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E270.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E270"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.blogs.es/4d807c/cruella-cartel/1366_2000.jpeg\" group-title=\"Película\",Cruella (2021)"
     }
   ],
   "eliminados": [
@@ -5150,12 +5129,6 @@
       "grupo": "Coraje el Perro Cobarde",
       "url": "http://archive.org/download/26_20190827_20190827/43.mp4",
       "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "Cruella (2021)",
-      "grupo": "Película",
-      "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Cruella%20%282021%29.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Dumbo",
@@ -5310,25 +5283,19 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia802605.us.archive.org/7/items/CC_1916_10_02_ThePawnshop/CC_1916_10_02_ThePawnshop_512kb.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Película sin nombre",
-      "grupo": "Películas",
       "url": "https://ia802205.us.archive.org/29/items/CC_1916_07_10_TheVagabond/CC_1916_07_10_TheVagabond.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800206.us.archive.org/13/items/CC_1916_05_15_TheFloorwalker/CC_1916_05_15_TheFloorwalker_512kb.mp4",
+      "url": "https://ia802605.us.archive.org/7/items/CC_1916_10_02_ThePawnshop/CC_1916_10_02_ThePawnshop_512kb.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://archive.org/download/CC_1914_02_07_KidsAutoRaceAtVenice/CC_1914_02_07_KidsAutoRaceAtVenice_512kb.mp4",
+      "url": "https://ia800206.us.archive.org/13/items/CC_1916_05_15_TheFloorwalker/CC_1916_05_15_TheFloorwalker_512kb.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
@@ -5377,18 +5344,6 @@
       "nombre": "ser una miss",
       "grupo": "Películas",
       "url": "https://ia801704.us.archive.org/10/items/ser-una-miss/Ser%20una%20Miss.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Shrek (2001)",
-      "grupo": "Película",
-      "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Shrek%20%282001%29.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Shrek Tercero (2007)",
-      "grupo": "Película",
-      "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Shrek%20the%20Third%20%282007%29.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {

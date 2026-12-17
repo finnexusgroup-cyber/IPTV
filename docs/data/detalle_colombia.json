@@ -57,13 +57,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"FoodNetworkLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png\" group-title=\"Cooking\",Food Network Latin America (1080p)"
     },
     {
-      "nombre": "Origen Channel (1080p) [Geo-blocked]",
-      "grupo": "Culture",
-      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
-    },
-    {
       "nombre": "Raizal TV (1080p)",
       "grupo": "Culture",
       "url": "http://190.60.41.52:25000/play/a03f/index.m3u8",
@@ -190,6 +183,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"RCNNovelas.co@SD\" tvg-logo=\"https://i.imgur.com/9wxdWNQ.png\" group-title=\"Entertainment\",RCN Novelas (1080p)"
     },
     {
+      "nombre": "TeveColombia (720p) [Not 24/7]",
+      "grupo": "Entertainment",
+      "url": "https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"TeveColombia.co@SD\" tvg-logo=\"https://i.imgur.com/vPwiJTw.png\" group-title=\"Entertainment\",TeveColombia (720p) [Not 24/7]"
+    },
+    {
       "nombre": "TV Golfo Uraba",
       "grupo": "Entertainment",
       "url": "https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8",
@@ -223,6 +223,13 @@
       "url": "https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"BluRadio.co@SD\" tvg-logo=\"https://i.imgur.com/w2t8CGT.png\" group-title=\"General\",Blu Radio (720p)"
+    },
+    {
+      "nombre": "BUM Television (720p) [Not 24/7]",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/visiondorada.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"BUMTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/I0eGYI0.png\" group-title=\"General\",BUM Television (720p) [Not 24/7]"
     },
     {
       "nombre": "Cali TV | CO",
@@ -302,13 +309,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CanalCapital.co@SD\" tvg-logo=\"https://i.imgur.com/zAYtbYi.png\" group-title=\"General\",Canal Capital (1080p)"
     },
     {
-      "nombre": "Canal CHD",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CanalCHD.co@SD\" tvg-logo=\"https://i.imgur.com/cNv1MPs.jpeg\" group-title=\"General\",Canal CHD"
-    },
-    {
       "nombre": "Canal Dos (720p)",
       "grupo": "General",
       "url": "http://131.221.41.94/hls/canal2.m3u8",
@@ -342,6 +342,13 @@
       "url": "https://streaming.telenetdigital.net.co:8086/canal3tv/stream.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CanalTV3.co@SD\" tvg-logo=\"https://i.imgur.com/pyeBDpg.jpeg\" group-title=\"General\",Canal TV3 (720p) [Not 24/7]"
+    },
+    {
+      "nombre": "Canal Visión Dorada | CO",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/visiondorada.m3u8?PlaylistM3UCL",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"122\" tvg-name=\"Canal Visión Dorada\" tvg-logo=\"https://cdn.m3u.cl/logo/122_Canal_Vision_Dorada.png\", Canal Visión Dorada | CO"
     },
     {
       "nombre": "Caracol HD2 (1080p)",
@@ -526,13 +533,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"128\" tvg-name=\"Señal Colombia\" tvg-logo=\"https://cdn.m3u.cl/logo/128_Senal_Colombia.png\", Señal Colombia | CO"
     },
     {
-      "nombre": "Suram TV (720p)",
-      "grupo": "General",
-      "url": "https://us.streaminghd.cl/suramtv/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"SuramTV.co@SD\" tvg-logo=\"https://i.imgur.com/2N9LCES.png\" group-title=\"General\",Suram TV (720p)"
-    },
-    {
       "nombre": "TDI Colombia (1080p)",
       "grupo": "General",
       "url": "https://live.amelbatv.co:81/tdicolombiatv/index.m3u8",
@@ -582,6 +582,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Teleantioquia.co@SD\" tvg-logo=\"https://i.imgur.com/6WMV2Az.png\" group-title=\"General\",Teleantioquia (1080p)"
     },
     {
+      "nombre": "Telebolivar (720p)",
+      "grupo": "General",
+      "url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Telebolivar.co@SD\" tvg-logo=\"https://i.imgur.com/dYhnVoV.png\" group-title=\"General\",Telebolivar (720p)"
+    },
+    {
       "nombre": "Telecafe (Colombia) (1080p)",
       "grupo": "General",
       "url": "http://138.121.15.230:9002/TELECAFE/index.m3u8",
@@ -629,20 +636,6 @@
       "url": "https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"TVNGlobal.co@SD\" tvg-logo=\"https://i.imgur.com/1TcZUzH.png\" group-title=\"General\",TVN Global"
-    },
-    {
-      "nombre": "Veo Television",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"VeoTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/9tZae88.png\" group-title=\"General\",Veo Television"
-    },
-    {
-      "nombre": "Veo TV | CO",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"1157\" tvg-name=\"Veo TV\" tvg-logo=\"https://cdn.m3u.cl/logo/1157_Veo_TV.png\", Veo TV | CO"
     },
     {
       "nombre": "Discovery Kids Latin America Colombia (1080p)",
@@ -953,6 +946,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"TVIpiales.co@SD\" tvg-logo=\"https://i.imgur.com/ONkLzdn.jpg\" group-title=\"Religious\",TV Ipiales (720p)"
     },
     {
+      "nombre": "TVGracia",
+      "grupo": "Religious",
+      "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"TVGracia.co@SD\" tvg-logo=\"https://i.imgur.com/tMl4ISO.png\" group-title=\"Religious\",TVGracia"
+    },
+    {
       "nombre": "Memorias TV Series (1080p)",
       "grupo": "Series",
       "url": "http://190.60.41.52:25000/play/a053/index.m3u8",
@@ -1040,39 +1040,39 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Canal 55 Telemorisco TV (1080p)",
+      "nombre": "BUM Television (720p) [Not 24/7]",
       "grupo": "General",
-      "url": "https://canal.mediaserver.com.co/live/telemorisco.m3u8",
+      "url": "https://movil.ejeserver.com/live/visiondorada.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Canal55TelemoriscoTV.co@SD\" tvg-logo=\"https://i.imgur.com/9BwZyhM.jpg\" group-title=\"General\",Canal 55 Telemorisco TV (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"BUMTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/I0eGYI0.png\" group-title=\"General\",BUM Television (720p) [Not 24/7]"
     },
     {
-      "nombre": "Canal 8 Sincelejo (720p)",
+      "nombre": "Telebolivar (720p)",
       "grupo": "General",
-      "url": "http://181.78.21.38:8000/play/a0df/index.m3u8",
+      "url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Canal8Sincelejo.co@SD\" tvg-logo=\"https://i.imgur.com/6lAA8lL.png\" group-title=\"General\",Canal 8 Sincelejo (720p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"Telebolivar.co@SD\" tvg-logo=\"https://i.imgur.com/dYhnVoV.png\" group-title=\"General\",Telebolivar (720p)"
     },
     {
-      "nombre": "TV Ipiales (720p)",
+      "nombre": "TeveColombia (720p) [Not 24/7]",
+      "grupo": "Entertainment",
+      "url": "https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"TeveColombia.co@SD\" tvg-logo=\"https://i.imgur.com/vPwiJTw.png\" group-title=\"Entertainment\",TeveColombia (720p) [Not 24/7]"
+    },
+    {
+      "nombre": "TVGracia",
       "grupo": "Religious",
-      "url": "https://server.asilivehd.com/live/tvipiale.m3u8",
+      "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"TVIpiales.co@SD\" tvg-logo=\"https://i.imgur.com/ONkLzdn.jpg\" group-title=\"Religious\",TV Ipiales (720p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"TVGracia.co@SD\" tvg-logo=\"https://i.imgur.com/tMl4ISO.png\" group-title=\"Religious\",TVGracia"
     },
     {
-      "nombre": "Veo Television",
+      "nombre": "Canal Visión Dorada | CO",
       "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
+      "url": "https://movil.ejeserver.com/live/visiondorada.m3u8?PlaylistM3UCL",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"VeoTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/9tZae88.png\" group-title=\"General\",Veo Television"
-    },
-    {
-      "nombre": "Veo TV | CO",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"1157\" tvg-name=\"Veo TV\" tvg-logo=\"https://cdn.m3u.cl/logo/1157_Veo_TV.png\", Veo TV | CO"
+      "extinf": "#EXTINF:-1 tvg-id=\"122\" tvg-name=\"Canal Visión Dorada\" tvg-logo=\"https://cdn.m3u.cl/logo/122_Canal_Vision_Dorada.png\", Canal Visión Dorada | CO"
     }
   ],
   "eliminados": [
@@ -1095,12 +1095,6 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "BUM Television (720p) [Not 24/7]",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/visiondorada.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "Canal 12 Valledupar | CO",
       "grupo": "General",
       "url": "https://edge.teveo.com.co/live/AeAAAgAJAAFFA1IAyADIQCAAAAAAAAAAAmaBpKu1K3lYAAAA/playlist.m3u8?PlaylistM3UCL",
@@ -1116,6 +1110,12 @@
       "nombre": "Canal Capital | CO",
       "grupo": "General",
       "url": "https://play.cdn.enetres.net/C99D9A0676F3401589C768D47D31605C021/021/playlist.m3u8?PlaylistM3UCL",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Canal CHD",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
@@ -1179,12 +1179,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Canal Visión Dorada | CO",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/visiondorada.m3u8?PlaylistM3UCL",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "Caracol | CO",
       "grupo": "General",
       "url": "https://mdstrm.com/live-stream-playlist/574463697b9817cf0886fc17.m3u8?PlaylistM3UCL",
@@ -1218,7 +1212,7 @@
       "nombre": "Cosmovisión | CO",
       "grupo": "General",
       "url": "https://videohls2.cosmovision.tv/hls/sd.m3u8?PlaylistM3UCL",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Error de conexión genérico"
     },
     {
       "nombre": "Cristovision | CO",
@@ -1323,6 +1317,12 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "Origen Channel (1080p) [Geo-blocked]",
+      "grupo": "Culture",
+      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
       "nombre": "Panche Television",
       "grupo": "General",
       "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
@@ -1345,6 +1345,12 @@
       "grupo": "Movies;Series",
       "url": "http://190.61.47.54:8000/play/a035/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Suram TV (720p)",
+      "grupo": "General",
+      "url": "https://us.streaminghd.cl/suramtv/index.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Suram | CO",
@@ -1387,12 +1393,6 @@
       "grupo": "General",
       "url": "http://200.122.223.13:55000/play/teleantioquia-go-tdt/index.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Telebolivar (720p)",
-      "grupo": "General",
-      "url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Telecafe | CO",
@@ -1443,12 +1443,6 @@
       "motivo": "Error SSL / Certificado"
     },
     {
-      "nombre": "TeveColombia (720p) [Not 24/7]",
-      "grupo": "Entertainment",
-      "url": "https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "TLC Latin America (1080p)",
       "grupo": "Lifestyle",
       "url": "http://38.134.250.110:8000/play/a00n/index.m3u8",
@@ -1491,16 +1485,22 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "TVGracia",
-      "grupo": "Religious",
-      "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "Vallenato Internacional (720p) [Not 24/7]",
       "grupo": "Music",
       "url": "https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8",
       "motivo": "Conexión rechazada (Servidor apagado)"
+    },
+    {
+      "nombre": "Veo Television",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
+      "nombre": "Veo TV | CO",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Vive TV (1080p)",
