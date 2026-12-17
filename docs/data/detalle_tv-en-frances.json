@@ -862,6 +862,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Europe1TV.fr@HD\" tvg-logo=\"https://i.ibb.co/rGqB5FcH/Europe1-TV.png\" group-title=\"News\",Europe 1 TV (1080p)"
     },
     {
+      "nombre": "France 24 (1080p)",
+      "grupo": "News",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-logo=\"https://i.imgur.com/u8N6uoj.png\" group-title=\"News\",France 24 (1080p)"
+    },
+    {
       "nombre": "Franceinfo (720p)",
       "grupo": "News",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8",
@@ -1058,6 +1065,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"beINSports1.qa@France\" tvg-logo=\"https://i.imgur.com/Vtk2cGI.png\" group-title=\"Sports\",beIN Sports 1 France (1080p)"
     },
     {
+      "nombre": "beIN Sports 2 France",
+      "grupo": "Sports",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"beINSports2.qa@France\" tvg-logo=\"https://i.imgur.com/vUJZSvs.png\" group-title=\"Sports\",beIN Sports 2 France"
+    },
+    {
       "nombre": "Equidia (1080p)",
       "grupo": "Sports",
       "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
@@ -1222,11 +1236,18 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "viaTelePaese (720p)",
-      "grupo": "General",
-      "url": "https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8",
+      "nombre": "beIN Sports 2 France",
+      "grupo": "Sports",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"viaTelePaese.fr@SD\" tvg-logo=\"https://i.imgur.com/TLZsAKK.png\" group-title=\"General\",viaTelePaese (720p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"beINSports2.qa@France\" tvg-logo=\"https://i.imgur.com/vUJZSvs.png\" group-title=\"Sports\",beIN Sports 2 France"
+    },
+    {
+      "nombre": "France 24 (1080p)",
+      "grupo": "News",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-logo=\"https://i.imgur.com/u8N6uoj.png\" group-title=\"News\",France 24 (1080p)"
     }
   ],
   "eliminados": [
@@ -1253,12 +1274,6 @@
       "grupo": "France",
       "url": "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "beIN Sports 2 France",
-      "grupo": "Sports",
-      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "BFM Alsace (1080p)",
@@ -1396,12 +1411,6 @@
       "nombre": "Euronews Français Ⓨ",
       "grupo": "France",
       "url": "https://www.youtube.com/euronewsfr/live",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "France 24 (1080p)",
-      "grupo": "News",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
@@ -1570,7 +1579,7 @@
       "nombre": "TF1",
       "grupo": "France",
       "url": "http://151.80.18.177:86/TF1_HD/index.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "TFX",
