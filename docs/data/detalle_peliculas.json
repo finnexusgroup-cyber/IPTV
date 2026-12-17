@@ -631,13 +631,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvNLmHF7KI3WPUq3NCk2Njpd7cC7vrcVU5-w&s\" group-title=\"Película\",Como si fuera la primera vez (2004)"
     },
     {
-      "nombre": "Cruella (2021)",
-      "grupo": "Película",
-      "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Cruella%20%282021%29.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.blogs.es/4d807c/cruella-cartel/1366_2000.jpeg\" group-title=\"Película\",Cruella (2021)"
-    },
-    {
       "nombre": "Django desencadenado (2012)",
       "grupo": "Película",
       "url": "https://archive.org/download/02_20260502_20260502/upload/02.mp4",
@@ -750,6 +743,13 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/c/c9/ElReyLeon2019.jpg/revision/latest?cb=20200727234136&path-prefix=es\" group-title=\"Película\",El Rey León (2019)"
     },
     {
+      "nombre": "El Rito (2011)",
+      "grupo": "Película",
+      "url": "https://archive.org/download/06_20251117_20251117/vim/06.mkv",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/7b1b867312c8c161f5c68ddf1dd99e976dd7bf985873c4cd878c919b41a0f4a2.jpg\" group-title=\"Película\",El Rito (2011)"
+    },
+    {
       "nombre": "Elio (2025)",
       "grupo": "Película",
       "url": "https://archive.org/download/04_20250819/text-editors/02.mp4",
@@ -769,6 +769,13 @@
       "url": "https://1a-1791.com/video/fwe1/7d/s8/2/q/v/x/J/qvxJx.aaa.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://image.tmdb.org/t/p/original/p08mUnCktZ2opGihZTAn7OqzOoi.jpg\" group-title=\"Película\",Gladiador (2000)"
+    },
+    {
+      "nombre": "Guerra de Papás (2015)",
+      "grupo": "Película",
+      "url": "https://archive.org/download/la-pas-1i-0on-d-3-cr-1i-5to-2004-1080p-4-33-gb/CkOP4pas%201%20%282015%29%201080p%203%2C54%20GB.mkv",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/M/MV5BMTc3NDMwODY4Nl5BMl5BanBnXkFtZTgwNTAyNTMwNzE@._V1_.jpg\" group-title=\"Película\",Guerra de Papás (2015)"
     },
     {
       "nombre": "Guerra de Papás 2 (2017)",
@@ -1149,13 +1156,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/bb052ba84c88a55ee40fe7c19d86a6d46a30093d10685b7772ed0a1c98cbd247.jpg\" group-title=\"Película\",Scary Movie: Terroríficamente incorrecta (2026)"
     },
     {
-      "nombre": "Shrek (2001)",
-      "grupo": "Película",
-      "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Shrek%20%282001%29.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/6/69/Shrekban.png/revision/latest?cb=20200731225428&path-prefix=es\" group-title=\"Película\",Shrek (2001)"
-    },
-    {
       "nombre": "Shrek 2 (2004)",
       "grupo": "Película",
       "url": "https://dl.dropboxusercontent.com/s/ityoodit9ly3mgg/SalynPM-S.2.mp4?dl=0",
@@ -1168,13 +1168,6 @@
       "url": "https://ia601400.us.archive.org/5/items/shrek-tercero-2007/Shrek%2C%20felices%20para%20siempre%20%282010%29.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDO6miNoFMIvEHE74mUH_5reRjYRJBXHkBFNzxUafGkng71opE4x8bnVE&s=10\" group-title=\"Película\",Shrek felices para siempre (2010)"
-    },
-    {
-      "nombre": "Shrek Tercero (2007)",
-      "grupo": "Película",
-      "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Shrek%20the%20Third%20%282007%29.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://es.web.img3.acsta.net/medias/nmedia/18/68/23/20/20054548.jpg\" group-title=\"Película\",Shrek Tercero (2007)"
     },
     {
       "nombre": "Son como niños (2011)",
@@ -1245,6 +1238,20 @@
       "url": "https://github.com/ValentinoProM123/MDMP4/releases/download/mp32/TSY2.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRipUtMUSSvuomVOP8fvZEDHrO1R7gdMHTp6A&s\" group-title=\"Película\",Toy Story 2 (1999)"
+    },
+    {
+      "nombre": "Toy Story 3 (2010)",
+      "grupo": "Película",
+      "url": "https://github.com/ValentinoProM123/MDMP4/releases/download/mp32/TSY3.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/7/74/Toy_Story_3_portada.jpg/revision/latest?cb=20230618165417&path-prefix=es\" group-title=\"Película\",Toy Story 3 (2010)"
+    },
+    {
+      "nombre": "Toy Story 4 (2019)",
+      "grupo": "Película",
+      "url": "https://github.com/ValentinoProM123/MDMP4/releases/download/mp32/TSY4.mkv",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://moviepostermexico.com/cdn/shop/products/1553788375115586850_1500x.png?v=1596552490\" group-title=\"Película\",Toy Story 4 (2019)"
     },
     {
       "nombre": "Troya (2004)",
@@ -1471,6 +1478,13 @@
       "extinf": "#EXTINF:-1 group-title=\"Películas\",golpe de estadio"
     },
     {
+      "nombre": "Intensamente 2 (2024)",
+      "grupo": "Películas",
+      "url": "https://github.com/ValentinoProM123/MDMP4/releases/download/mp32/INMT2.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://i0.wp.com/www.sol915.com.ar/wp-content/uploads/2024/06/intensamente-2-cine-america-flyer-santa-fe-agenda-cultural-disney-pixar2.jpg?resize=696%2C940&ssl=1\" group-title=\"Películas\",Intensamente 2 (2024)"
+    },
+    {
       "nombre": "la marca de la mariposa",
       "grupo": "Películas",
       "url": "https://ia801002.us.archive.org/8/items/lamarcadelamariposa1982/La%20marca%20de%20la%20mariposa%20Dual.mp4",
@@ -1501,21 +1515,7 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://archive.org/download/CC_1914_02_07_KidsAutoRaceAtVenice/CC_1914_02_07_KidsAutoRaceAtVenice_512kb.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
-    },
-    {
-      "nombre": "Película sin nombre",
-      "grupo": "Películas",
       "url": "https://archive.org/download/CC_1914_02_02_MakingALiving/CC_1914_02_02_MakingALiving_512kb.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
-    },
-    {
-      "nombre": "Película sin nombre",
-      "grupo": "Películas",
-      "url": "https://ia800705.us.archive.org/13/items/Jolly_Fish_1932/Tom_and_Jerry_Jolly_Fish_1932_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
@@ -1530,6 +1530,13 @@
       "nombre": "Película sin nombre",
       "grupo": "Películas",
       "url": "https://ia800705.us.archive.org/28/items/TheSpiritOf43_56/The_Spirit_of__43_512kb.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
+    },
+    {
+      "nombre": "Película sin nombre",
+      "grupo": "Películas",
+      "url": "https://ia800705.us.archive.org/13/items/Jolly_Fish_1932/Tom_and_Jerry_Jolly_Fish_1932_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
@@ -2367,6 +2374,13 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E195"
     },
     {
+      "nombre": "Yo soy Betty, la fea - Episodio S01E196",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E196.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E196"
+    },
+    {
       "nombre": "Yo soy Betty, la fea - Episodio S01E197",
       "grupo": "Películas",
       "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E197.mp4",
@@ -2934,6 +2948,13 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E27"
     },
     {
+      "nombre": "Yo soy Betty, la fea - Episodio S01E270",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E270.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E270"
+    },
+    {
       "nombre": "Yo soy Betty, la fea - Episodio S01E271",
       "grupo": "Películas",
       "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E271.mp4",
@@ -3452,6 +3473,13 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E36"
     },
     {
+      "nombre": "Yo soy Betty, la fea - Episodio S01E37",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E37.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E37"
+    },
+    {
       "nombre": "Yo soy Betty, la fea - Episodio S01E38",
       "grupo": "Películas",
       "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E38.mp4",
@@ -3576,6 +3604,13 @@
       "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E55.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E55"
+    },
+    {
+      "nombre": "Yo soy Betty, la fea - Episodio S01E56",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E56.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E56"
     },
     {
       "nombre": "Yo soy Betty, la fea - Episodio S01E57",
@@ -4033,6 +4068,13 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 2\",Malcolm in the Middle E02"
     },
     {
+      "nombre": "Malcolm in the Middle E03",
+      "grupo": "Temporada 2",
+      "url": "https://ia800603.us.archive.org/3/items/malcolm-el-de-en-medio-s-02/Malcolm%20El%20De%20En%20Medio%20S02E03.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 2\",Malcolm in the Middle E03"
+    },
+    {
       "nombre": "Malcolm in the Middle E04",
       "grupo": "Temporada 2",
       "url": "https://ia800603.us.archive.org/3/items/malcolm-el-de-en-medio-s-02/Malcolm%20El%20De%20En%20Medio%20S02E04.mp4",
@@ -4297,6 +4339,13 @@
       "url": "https://ia800606.us.archive.org/35/items/malcolm-el-de-en-medio-s-03_202412/Malcolm%20El%20De%20En%20Medio%20S03E16.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 3\",Malcolm in the Middle E16"
+    },
+    {
+      "nombre": "Malcolm in the Middle E17",
+      "grupo": "Temporada 3",
+      "url": "https://ia800606.us.archive.org/35/items/malcolm-el-de-en-medio-s-03_202412/Malcolm%20El%20De%20En%20Medio%20S03E17.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 3\",Malcolm in the Middle E17"
     },
     {
       "nombre": "Malcolm in the Middle E18",
@@ -4946,207 +4995,81 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Chucky El MuÃ±eco Diabolico (TERROR)",
+      "nombre": "Intensamente 2 (2024)",
       "grupo": "Películas",
-      "url": "https://archive.org/download/080520712070508aCh/08052071.mkv?Pelixmax1.mp4",
+      "url": "https://github.com/ValentinoProM123/MDMP4/releases/download/mp32/INMT2.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 group-title=\"Películas\",Chucky El MuÃ±eco Diabolico (TERROR)"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://i0.wp.com/www.sol915.com.ar/wp-content/uploads/2024/06/intensamente-2-cine-america-flyer-santa-fe-agenda-cultural-disney-pixar2.jpg?resize=696%2C940&ssl=1\" group-title=\"Películas\",Intensamente 2 (2024)"
     },
     {
-      "nombre": "Una Pareja Explosiva (1998)",
+      "nombre": "Toy Story 3 (2010)",
       "grupo": "Película",
-      "url": "https://archive.org/download/3xpl-0c-1v-4-2-2001-hd-2-96-gb/3xpl0c1v4%201%20%281998%29%20720p%20DUAL%20977%2C48%20MB.mkv",
+      "url": "https://github.com/ValentinoProM123/MDMP4/releases/download/mp32/TSY3.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/9/9c/Uns_pareja_ex_1.png/revision/latest?cb=20200212075146&path-prefix=es\" group-title=\"Película\",Una Pareja Explosiva (1998)"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/7/74/Toy_Story_3_portada.jpg/revision/latest?cb=20230618165417&path-prefix=es\" group-title=\"Película\",Toy Story 3 (2010)"
     },
     {
-      "nombre": "Una Pareja Explosiva 3 (2007)",
+      "nombre": "Toy Story 4 (2019)",
       "grupo": "Película",
-      "url": "https://archive.org/download/3xpl-0c-1v-4-2-2001-hd-2-96-gb/3xpl0c1v4%203%20%282007%29%20HD%202%2C82%20GB.mkv",
+      "url": "https://github.com/ValentinoProM123/MDMP4/releases/download/mp32/TSY4.mkv",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/f/fd/UnaParejaExplosiva3.png/revision/latest?cb=20141009062012&path-prefix=es\" group-title=\"Película\",Una Pareja Explosiva 3 (2007)"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://moviepostermexico.com/cdn/shop/products/1553788375115586850_1500x.png?v=1596552490\" group-title=\"Película\",Toy Story 4 (2019)"
     },
     {
-      "nombre": "Una Pareja Explosiva 2 (2001)",
+      "nombre": "El Rito (2011)",
       "grupo": "Película",
-      "url": "https://archive.org/download/3xpl-0c-1v-4-2-2001-hd-2-96-gb/3xpl0c1v4%202%20%282001%29%20HD%202%2C96%20GB.mkv",
+      "url": "https://archive.org/download/06_20251117_20251117/vim/06.mkv",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.pinimg.com/736x/da/b6/04/dab604051e7189c133478ec4f5fc80a3.jpg\" group-title=\"Película\",Una Pareja Explosiva 2 (2001)"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/7b1b867312c8c161f5c68ddf1dd99e976dd7bf985873c4cd878c919b41a0f4a2.jpg\" group-title=\"Película\",El Rito (2011)"
     },
     {
-      "nombre": "Los Increíbles 2 (2018)",
+      "nombre": "Guerra de Papás (2015)",
       "grupo": "Película",
-      "url": "https://archive.org/download/videoplayback21_20200319/sub1d0_p4r4_5tr34ming_P5F11X/videoplayback21.mp4",
+      "url": "https://archive.org/download/la-pas-1i-0on-d-3-cr-1i-5to-2004-1080p-4-33-gb/CkOP4pas%201%20%282015%29%201080p%203%2C54%20GB.mkv",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://media.diariouno.com.ar/p/56cf88da4d2c227a1848dbc908a634f8/adjuntos/298/imagenes/001/390/0001390421/0019171555jpg.jpg\" group-title=\"Película\",Los Increíbles 2 (2018)"
-    },
-    {
-      "nombre": "Un Espía y Medio (2016)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/3xpl-0c-1v-4-2-2001-hd-2-96-gb/3%24pi4%20%C2%BD%20%282016%29%20720p%201%2C61%20GB.mkv",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/f/fb/Un_esp%C3%ADa_y_medio.jpg/revision/latest?cb=20160609151255&path-prefix=es\" group-title=\"Película\",Un Espía y Medio (2016)"
-    },
-    {
-      "nombre": "El Padrino 2 (1975)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/032_20200504/032.mkv",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlYKalN3xCPa_rGJHzKW-ogaUJwn28DZe63W6zCZ4-mg&s=10\" group-title=\"Película\",El Padrino 2 (1975)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E07",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E07.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E07"
-    },
-    {
-      "nombre": "Malcolm in the Middle E04",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E04.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E04"
-    },
-    {
-      "nombre": "Malcolm in the Middle E12",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E12.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E12"
-    },
-    {
-      "nombre": "Malcolm in the Middle E09",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E09.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E09"
-    },
-    {
-      "nombre": "Malcolm in the Middle E05",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E05.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E05"
-    },
-    {
-      "nombre": "Malcolm in the Middle E20",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E20.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E20"
-    },
-    {
-      "nombre": "Malcolm in the Middle E11",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E11.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E11"
-    },
-    {
-      "nombre": "Malcolm in the Middle E13",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E13.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E13"
-    },
-    {
-      "nombre": "Malcolm in the Middle E14",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E14.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E14"
-    },
-    {
-      "nombre": "Malcolm in the Middle E10",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E10.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E10"
-    },
-    {
-      "nombre": "Malcolm in the Middle E01",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E01.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E01"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/M/MV5BMTc3NDMwODY4Nl5BMl5BanBnXkFtZTgwNTAyNTMwNzE@._V1_.jpg\" group-title=\"Película\",Guerra de Papás (2015)"
     },
     {
       "nombre": "Malcolm in the Middle E03",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E03.mp4",
+      "grupo": "Temporada 2",
+      "url": "https://ia800603.us.archive.org/3/items/malcolm-el-de-en-medio-s-02/Malcolm%20El%20De%20En%20Medio%20S02E03.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E03"
-    },
-    {
-      "nombre": "Malcolm in the Middle E02",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E02.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E02"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 2\",Malcolm in the Middle E03"
     },
     {
       "nombre": "Malcolm in the Middle E17",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E17.mp4",
+      "grupo": "Temporada 3",
+      "url": "https://ia800606.us.archive.org/35/items/malcolm-el-de-en-medio-s-03_202412/Malcolm%20El%20De%20En%20Medio%20S03E17.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E17"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 3\",Malcolm in the Middle E17"
     },
     {
-      "nombre": "Malcolm in the Middle E18",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E18.mp4",
+      "nombre": "Yo soy Betty, la fea - Episodio S01E37",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E37.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E18"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E37"
     },
     {
-      "nombre": "Malcolm in the Middle E15",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E15.mp4",
+      "nombre": "Yo soy Betty, la fea - Episodio S01E56",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E56.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E15"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E56"
     },
     {
-      "nombre": "Malcolm in the Middle E08",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E08.mp4",
+      "nombre": "Yo soy Betty, la fea - Episodio S01E196",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E196.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E08"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E196"
     },
     {
-      "nombre": "Malcolm in the Middle E22",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E22.mp4",
+      "nombre": "Yo soy Betty, la fea - Episodio S01E270",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E270.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E22"
-    },
-    {
-      "nombre": "Malcolm in the Middle E16",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E16.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E16"
-    },
-    {
-      "nombre": "Malcolm in the Middle E06",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E06.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E06"
-    },
-    {
-      "nombre": "Malcolm in the Middle E19",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E19.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E19"
-    },
-    {
-      "nombre": "Malcolm in the Middle E21",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E21.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E21"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E270"
     }
   ],
   "eliminados": [
@@ -5160,7 +5083,7 @@
       "nombre": "1985 (2022)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/Argentina.1985.2022.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "50 sombras de Grey",
@@ -5178,19 +5101,19 @@
       "nombre": "Amores materialistas (2025)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_1/Amores.materialistas.2025.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "Bad Boys Hasta la muerte (2024)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_1/Bad.Boys.Hasta.la.muerte.2024.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "Barbie (2023)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/Barbie.2023.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "Chernobyl T1 Capitulo 4",
@@ -5229,6 +5152,12 @@
       "motivo": "No encontrado (404)"
     },
     {
+      "nombre": "Cruella (2021)",
+      "grupo": "Película",
+      "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Cruella%20%282021%29.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
       "nombre": "Dumbo",
       "grupo": "Películas",
       "url": "https://ia801002.us.archive.org/16/items/dumbo1941bluray/dumbo%281941%29%28BluRay%29.mp4",
@@ -5250,7 +5179,7 @@
       "nombre": "El diablo viste a la moda 2 (2026)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/El.diablo.viste.a.la.moda.2.2026.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "el lenguaje de las mariposas",
@@ -5271,16 +5200,10 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "El Rito (2011)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/06_20251117_20251117/vim/06.mkv",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
       "nombre": "El Robo del Siglo (2020)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/El.robo.del.siglo.2020.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "el verdugo",
@@ -5292,43 +5215,31 @@
       "nombre": "F1 la película (2025)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/F1.2025.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "Frankenstein (2025)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/Frankenstein.2025.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "Gladiador 2 (2024)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_1/Gladiador.2.2024.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
-    },
-    {
-      "nombre": "Guerra de Papás (2015)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/la-pas-1i-0on-d-3-cr-1i-5to-2004-1080p-4-33-gb/CkOP4pas%201%20%282015%29%201080p%203%2C54%20GB.mkv",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "Homo Argentum (2025)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_1/Homo.Argentum.2025.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
-    },
-    {
-      "nombre": "Intensamente 2 (2024)",
-      "grupo": "Películas",
-      "url": "https://github.com/ValentinoProM123/MDMP4/releases/download/mp32/INMT2.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "Joker (2019)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/Joker.2019.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "La Navidad de las madres rebeldes (2017)",
@@ -5358,24 +5269,12 @@
       "nombre": "Lilo y Stitch (2025)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/Lilo.y.Stitch.2025.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "losiete locos",
       "grupo": "Películas",
       "url": "https://ia802909.us.archive.org/0/items/los-siete-locos-1973/Los%20Siete%20Locos%20%281973%29.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E03",
-      "grupo": "Temporada 2",
-      "url": "https://ia800603.us.archive.org/3/items/malcolm-el-de-en-medio-s-02/Malcolm%20El%20De%20En%20Medio%20S02E03.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E17",
-      "grupo": "Temporada 3",
-      "url": "https://ia800606.us.archive.org/35/items/malcolm-el-de-en-medio-s-03_202412/Malcolm%20El%20De%20En%20Medio%20S03E17.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
@@ -5388,7 +5287,7 @@
       "nombre": "Michael (2026)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/Michael.2026.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "mientras dure la guerra",
@@ -5400,13 +5299,13 @@
       "nombre": "Napoleón (2023)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/Napoleon.2023.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "Otro viernes de locos (2025)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/Otro.viernes.de.locos.2025.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "Película sin nombre",
@@ -5424,6 +5323,12 @@
       "nombre": "Película sin nombre",
       "grupo": "Películas",
       "url": "https://ia800206.us.archive.org/13/items/CC_1916_05_15_TheFloorwalker/CC_1916_05_15_TheFloorwalker_512kb.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Película sin nombre",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/CC_1914_02_07_KidsAutoRaceAtVenice/CC_1914_02_07_KidsAutoRaceAtVenice_512kb.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
@@ -5475,34 +5380,34 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
+      "nombre": "Shrek (2001)",
+      "grupo": "Película",
+      "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Shrek%20%282001%29.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Shrek Tercero (2007)",
+      "grupo": "Película",
+      "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Shrek%20the%20Third%20%282007%29.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
       "nombre": "Sonido de Libertad (2023)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_1/Sonido.de.libertad.2023.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
-    },
-    {
-      "nombre": "Toy Story 3 (2010)",
-      "grupo": "Película",
-      "url": "https://github.com/ValentinoProM123/MDMP4/releases/download/mp32/TSY3.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Toy Story 4 (2019)",
-      "grupo": "Película",
-      "url": "https://github.com/ValentinoProM123/MDMP4/releases/download/mp32/TSY4.mkv",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "Toy Story 5 (2026)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_1/Toy.Story.5.2026.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "Una película de Minecraft (2025)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_1/Una.pelicula.de.Minecraft.2025.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "Up (2009)",
@@ -5550,31 +5455,7 @@
       "nombre": "Wicked (2024)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/Wicked.2024.720.lat.mp4",
-      "motivo": "Conexión interrumpida por el servidor"
-    },
-    {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E196",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E196.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E270",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E270.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E37",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E37.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E56",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E56.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Conexión rechazada (Servidor apagado)"
     }
   ]
 }
