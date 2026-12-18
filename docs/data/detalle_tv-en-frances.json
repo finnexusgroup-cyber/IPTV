@@ -869,6 +869,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Europe1TV.fr@HD\" tvg-logo=\"https://i.ibb.co/rGqB5FcH/Europe1-TV.png\" group-title=\"News\",Europe 1 TV (1080p)"
     },
     {
+      "nombre": "France 24 (1080p)",
+      "grupo": "News",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-logo=\"https://i.imgur.com/u8N6uoj.png\" group-title=\"News\",France 24 (1080p)"
+    },
+    {
       "nombre": "Franceinfo (720p)",
       "grupo": "News",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8",
@@ -1233,16 +1240,16 @@
       "extinf": "#EXTINF:-1 tvg-id=\"VosgesTV.fr@SD\" tvg-logo=\"https://i.imgur.com/7y7ancc.png\" group-title=\"Undefined\",Vosges TV (576p) [Not 24/7]"
     }
   ],
-  "agregados": [
+  "agregados": [],
+  "recuperados": [
     {
-      "nombre": "TCM Cinema (720p)",
-      "grupo": "Movies",
-      "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"TCMCinema.fr@SD\" tvg-logo=\"https://i.imgur.com/fT4XxM6.png\" group-title=\"Movies\",TCM Cinema (720p)"
+      "nombre": "France 24 (1080p)",
+      "grupo": "News",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-logo=\"https://i.imgur.com/u8N6uoj.png\" group-title=\"News\",France 24 (1080p)"
     }
   ],
-  "recuperados": [],
   "eliminados": [
     {
       "nombre": "6ter",
@@ -1405,12 +1412,6 @@
       "grupo": "France",
       "url": "https://www.youtube.com/euronewsfr/live",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "France 24 (1080p)",
-      "grupo": "News",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
-      "motivo": "Error de conexión genérico"
     },
     {
       "nombre": "France 24 Ⓨ",
@@ -1728,13 +1729,13 @@
       "nombre": "TV78 (720p)",
       "grupo": "Undefined",
       "url": "https://streamtv.cdn.dvmr.fr/TV78/ngrp:tv78.stream_all/master.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "TVR (France) (720p)",
       "grupo": "Undefined",
       "url": "https://streamtv.cdn.dvmr.fr/TVR/ngrp:tvr.stream_all/master.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "TZiK [Not 24/7]",
