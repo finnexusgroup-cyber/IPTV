@@ -666,13 +666,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/M/MV5BMzM2OTE4ZWUtMzNiNy00MzhmLWE0YmMtZGE3ZTg2ZmUwODUzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg\" group-title=\"Película\",El conjuro 2 (2016)"
     },
     {
-      "nombre": "El conjuro: El diablo me obligó a hacerlo (2021)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/07_20260501/upload/10.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://play-lh.googleusercontent.com/eeEUyvUY7rXhKx7OBVFd621b0XhBlj5PFXEoRtaj3bykFC6n0hwhL5TvrulPX__CD0Li7IQqXK4wbC4CKqrX=w240-h480-rw\" group-title=\"Película\",El conjuro: El diablo me obligó a hacerlo (2021)"
-    },
-    {
       "nombre": "El conjuro: últimos ritos (2025)",
       "grupo": "Película",
       "url": "https://archive.org/download/05_20260502/upload/11.mp4",
@@ -923,6 +916,13 @@
       "url": "https://ia801405.us.archive.org/35/items/1267658901/1.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://mx.web.img3.acsta.net/r_1280_720/pictures/14/07/25/23/48/503185.jpg\" group-title=\"Película\",La Familia de mi Novia (2000)"
+    },
+    {
+      "nombre": "La Monja (2018)",
+      "grupo": "Película",
+      "url": "https://dl.dropboxusercontent.com/s/hywnw4dpw1wq2xy/SalynPM-L.M.mp4?dl=0",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT89x20L-FuOY0IaJzRe-IsLApnFVRMX-OBng&s\" group-title=\"Película\",La Monja (2018)"
     },
     {
       "nombre": "La monja II (2023)",
@@ -4859,11 +4859,53 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 6\",Malcolm in the Middle E22"
     },
     {
+      "nombre": "Malcolm in the Middle E01",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E01.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E01"
+    },
+    {
+      "nombre": "Malcolm in the Middle E02",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E02.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E02"
+    },
+    {
+      "nombre": "Malcolm in the Middle E03",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E03.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E03"
+    },
+    {
+      "nombre": "Malcolm in the Middle E04",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E04.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E04"
+    },
+    {
+      "nombre": "Malcolm in the Middle E05",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E05.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E05"
+    },
+    {
       "nombre": "Malcolm in the Middle E06",
       "grupo": "Temporada 7",
       "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E06.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E06"
+    },
+    {
+      "nombre": "Malcolm in the Middle E07",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E07.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E07"
     },
     {
       "nombre": "Malcolm in the Middle E08",
@@ -4873,11 +4915,46 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E08"
     },
     {
+      "nombre": "Malcolm in the Middle E09",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E09.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E09"
+    },
+    {
+      "nombre": "Malcolm in the Middle E10",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E10.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E10"
+    },
+    {
+      "nombre": "Malcolm in the Middle E11",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E11.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E11"
+    },
+    {
+      "nombre": "Malcolm in the Middle E12",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E12.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E12"
+    },
+    {
       "nombre": "Malcolm in the Middle E13",
       "grupo": "Temporada 7",
       "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E13.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E13"
+    },
+    {
+      "nombre": "Malcolm in the Middle E14",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E14.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E14"
     },
     {
       "nombre": "Malcolm in the Middle E15",
@@ -4939,109 +5016,88 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "La Máscara (1994)",
+      "nombre": "La Monja (2018)",
       "grupo": "Película",
-      "url": "https://archive.org/download/la-m-4sc-4r-4-hd-1-68-gb/La%20m4sc4r4%20HD%201%2C68%20GB.mkv",
+      "url": "https://dl.dropboxusercontent.com/s/hywnw4dpw1wq2xy/SalynPM-L.M.mp4?dl=0",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/8/8c/LaMascara.jpg/revision/latest?cb=20200731143600&path-prefix=es\" group-title=\"Película\",La Máscara (1994)"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT89x20L-FuOY0IaJzRe-IsLApnFVRMX-OBng&s\" group-title=\"Película\",La Monja (2018)"
     },
     {
-      "nombre": "Una Pareja Explosiva (1998)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/3xpl-0c-1v-4-2-2001-hd-2-96-gb/3xpl0c1v4%201%20%281998%29%20720p%20DUAL%20977%2C48%20MB.mkv",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/9/9c/Uns_pareja_ex_1.png/revision/latest?cb=20200212075146&path-prefix=es\" group-title=\"Película\",Una Pareja Explosiva (1998)"
-    },
-    {
-      "nombre": "Una Pareja Explosiva 3 (2007)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/3xpl-0c-1v-4-2-2001-hd-2-96-gb/3xpl0c1v4%203%20%282007%29%20HD%202%2C82%20GB.mkv",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/f/fd/UnaParejaExplosiva3.png/revision/latest?cb=20141009062012&path-prefix=es\" group-title=\"Película\",Una Pareja Explosiva 3 (2007)"
-    },
-    {
-      "nombre": "Una Pareja Explosiva 2 (2001)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/3xpl-0c-1v-4-2-2001-hd-2-96-gb/3xpl0c1v4%202%20%282001%29%20HD%202%2C96%20GB.mkv",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.pinimg.com/736x/da/b6/04/dab604051e7189c133478ec4f5fc80a3.jpg\" group-title=\"Película\",Una Pareja Explosiva 2 (2001)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E06",
+      "nombre": "Malcolm in the Middle E02",
       "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E06.mp4",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E02.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E06"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E02"
     },
     {
-      "nombre": "Malcolm in the Middle E16",
+      "nombre": "Malcolm in the Middle E07",
       "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E16.mp4",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E07.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E16"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E07"
     },
     {
-      "nombre": "Malcolm in the Middle E17",
+      "nombre": "Malcolm in the Middle E09",
       "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E17.mp4",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E09.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E17"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E09"
     },
     {
-      "nombre": "Malcolm in the Middle E20",
+      "nombre": "Malcolm in the Middle E05",
       "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E20.mp4",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E05.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E20"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E05"
     },
     {
-      "nombre": "Malcolm in the Middle E21",
+      "nombre": "Malcolm in the Middle E10",
       "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E21.mp4",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E10.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E21"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E10"
     },
     {
-      "nombre": "Malcolm in the Middle E22",
+      "nombre": "Malcolm in the Middle E12",
       "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E22.mp4",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E12.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E22"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E12"
     },
     {
-      "nombre": "Malcolm in the Middle E08",
+      "nombre": "Malcolm in the Middle E03",
       "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E08.mp4",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E03.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E08"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E03"
     },
     {
-      "nombre": "Malcolm in the Middle E13",
+      "nombre": "Malcolm in the Middle E01",
       "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E13.mp4",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E01.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E13"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E01"
     },
     {
-      "nombre": "Malcolm in the Middle E18",
+      "nombre": "Malcolm in the Middle E14",
       "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E18.mp4",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E14.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E18"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E14"
     },
     {
-      "nombre": "Malcolm in the Middle E19",
+      "nombre": "Malcolm in the Middle E04",
       "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E19.mp4",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E04.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E19"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E04"
     },
     {
-      "nombre": "Malcolm in the Middle E15",
+      "nombre": "Malcolm in the Middle E11",
       "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E15.mp4",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E11.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E15"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E11"
     }
   ],
   "eliminados": [
@@ -5049,7 +5105,7 @@
       "nombre": "*** pelicula clasicas ***",
       "grupo": "Películas",
       "url": "https://ia801309.us.archive.org/32/items/CuentaAtrs_20151209/Cuenta%20atr%C3%A1s.mp4",
-      "motivo": "No encontrado (404)"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "1985 (2022)",
@@ -5142,6 +5198,12 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
+      "nombre": "El conjuro: El diablo me obligó a hacerlo (2021)",
+      "grupo": "Película",
+      "url": "https://archive.org/download/07_20260501/upload/10.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
       "nombre": "El diablo viste a la moda 2 (2026)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/El.diablo.viste.a.la.moda.2.2026.720.lat.mp4",
@@ -5208,12 +5270,6 @@
       "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
-      "nombre": "La Monja (2018)",
-      "grupo": "Película",
-      "url": "https://dl.dropboxusercontent.com/s/hywnw4dpw1wq2xy/SalynPM-L.M.mp4?dl=0",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "La Navidad de las madres rebeldes (2017)",
       "grupo": "Película",
       "url": "https://ia601200.us.archive.org/29/items/h-4rr-1y-p-0tt-3r-p-4rt-3-1-1080p-dual-4.69-gb/M4%27adr3s%20r3Eeb3ld3s%202%20HD%201%2C68%20GB.mp4",
@@ -5247,72 +5303,6 @@
       "nombre": "losiete locos",
       "grupo": "Películas",
       "url": "https://ia802909.us.archive.org/0/items/los-siete-locos-1973/Los%20Siete%20Locos%20%281973%29.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E01",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E01.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E02",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E02.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E03",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E03.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E04",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E04.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E05",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E05.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E07",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E07.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E09",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E09.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E10",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E10.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E11",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E11.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E12",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E12.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E14",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E14.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
@@ -5360,13 +5350,13 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800303.us.archive.org/16/items/CC_1916_09_04_TheCount/CC_1916_09_04_TheCount_512kb.mp4",
+      "url": "https://ia800206.us.archive.org/13/items/CC_1916_05_15_TheFloorwalker/CC_1916_05_15_TheFloorwalker_512kb.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800206.us.archive.org/13/items/CC_1916_05_15_TheFloorwalker/CC_1916_05_15_TheFloorwalker_512kb.mp4",
+      "url": "https://ia800303.us.archive.org/16/items/CC_1916_09_04_TheCount/CC_1916_09_04_TheCount_512kb.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
@@ -5391,7 +5381,7 @@
       "nombre": "Película sin nombre",
       "grupo": "Películas",
       "url": "https://ia802702.us.archive.org/27/items/Herman_CheeseBurglar/Herman_CheeseBurglar_512kb.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "quo vadis",
@@ -5433,7 +5423,7 @@
       "nombre": "Up (2009)",
       "grupo": "Película",
       "url": "https://dn720004.ca.archive.org/0/items/Up.2009.720p.BluRay.x264.YIFY/Up.2009.720p.BluRay.x264.YIFY.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "video musical Guns_N_Roses_Welcome_To_The_Jungle",

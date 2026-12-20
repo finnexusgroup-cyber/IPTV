@@ -1,6 +1,13 @@
 {
   "activos": [
     {
+      "nombre": "Disney Channel Latin America (1080p)",
+      "grupo": "Animation;Kids",
+      "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannelLatinAmerica.ar@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg\" group-title=\"Animation;Kids\",Disney Channel Latin America (1080p)"
+    },
+    {
       "nombre": "Disney Channel Latin America Center (1080p)",
       "grupo": "Animation;Kids",
       "url": "http://181.78.8.199:8000/play/a0dn/index.m3u8",
@@ -470,13 +477,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"NuestraTeleInternacional.co@SD\" tvg-logo=\"https://i.imgur.com/JoGQqmP.png\" group-title=\"General\",Nuestra Tele Internacional (1080p)"
     },
     {
-      "nombre": "Oasis TV | CO",
-      "grupo": "General",
-      "url": "https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8?PlaylistM3UCL",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"862\" tvg-name=\"Oasis TV\" tvg-logo=\"https://cdn.m3u.cl/logo/862_Oasis_TV.png\", Oasis TV | CO"
-    },
-    {
       "nombre": "RCN HD2 (1080p)",
       "grupo": "General",
       "url": "http://181.78.14.26:4000/play/a07m/index.m3u8",
@@ -603,6 +603,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Teleantioquia.co@SD\" tvg-logo=\"https://i.imgur.com/6WMV2Az.png\" group-title=\"General\",Teleantioquia (1080p)"
     },
     {
+      "nombre": "Telebolivar (720p)",
+      "grupo": "General",
+      "url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Telebolivar.co@SD\" tvg-logo=\"https://i.imgur.com/dYhnVoV.png\" group-title=\"General\",Telebolivar (720p)"
+    },
+    {
       "nombre": "Telecafe (Colombia) (1080p)",
       "grupo": "General",
       "url": "http://138.121.15.230:9002/TELECAFE/index.m3u8",
@@ -657,6 +664,20 @@
       "url": "https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"TVNGlobal.co@SD\" tvg-logo=\"https://i.imgur.com/1TcZUzH.png\" group-title=\"General\",TVN Global"
+    },
+    {
+      "nombre": "Veo Television",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"VeoTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/9tZae88.png\" group-title=\"General\",Veo Television"
+    },
+    {
+      "nombre": "Veo TV | CO",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"1157\" tvg-name=\"Veo TV\" tvg-logo=\"https://cdn.m3u.cl/logo/1157_Veo_TV.png\", Veo TV | CO"
     },
     {
       "nombre": "Discovery Kids Latin America Colombia (1080p)",
@@ -960,13 +981,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"FrecuenciaFTV.co@SD\" tvg-logo=\"https://i.imgur.com/Cw5k96N.png\" group-title=\"Religious\",Frecuencia F TV (1080p)"
     },
     {
-      "nombre": "Oasis TV (Colombia) (720p) [Not 24/7]",
-      "grupo": "Religious",
-      "url": "https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"OasisTV.co@SD\" tvg-logo=\"https://i.imgur.com/VKYzFpZ.png\" group-title=\"Religious\",Oasis TV (Colombia) (720p) [Not 24/7]"
-    },
-    {
       "nombre": "Santel TV",
       "grupo": "Religious",
       "url": "https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8",
@@ -986,13 +1000,6 @@
       "url": "https://server.asilivehd.com/live/tvipiale.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"TVIpiales.co@SD\" tvg-logo=\"https://i.imgur.com/ONkLzdn.jpg\" group-title=\"Religious\",TV Ipiales (720p)"
-    },
-    {
-      "nombre": "TVGracia",
-      "grupo": "Religious",
-      "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TVGracia.co@SD\" tvg-logo=\"https://i.imgur.com/tMl4ISO.png\" group-title=\"Religious\",TVGracia"
     },
     {
       "nombre": "Memorias TV Series (1080p)",
@@ -1072,36 +1079,35 @@
       "extinf": "#EXTINF:-1 tvg-id=\"USANetworkLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png\" group-title=\"Undefined\",USA Network Latin America (1080p)"
     }
   ],
-  "agregados": [
-    {
-      "nombre": "Hola! TV Latin America (720p)",
-      "grupo": "Entertainment",
-      "url": "https://streaming.onnethn.com/HOLA_TV/playlist.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"HolaTVLatinAmerica.us@Panregional\" tvg-logo=\"https://i.imgur.com/i0Qexxd.png\" group-title=\"Entertainment\",Hola! TV Latin America (720p)"
-    }
-  ],
+  "agregados": [],
   "recuperados": [
     {
-      "nombre": "MTV Latin America (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://15.204.246.24:8080/MTVHD/index.m3u8",
+      "nombre": "Disney Channel Latin America (1080p)",
+      "grupo": "Animation;Kids",
+      "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"MTVLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png\" group-title=\"Entertainment\",MTV Latin America (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannelLatinAmerica.ar@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg\" group-title=\"Animation;Kids\",Disney Channel Latin America (1080p)"
     },
     {
-      "nombre": "MCI Television (1080p)",
-      "grupo": "Family;General;Movies",
-      "url": "https://video.ejeserver.com/live/mcitelevision.m3u8",
+      "nombre": "Telebolivar (720p)",
+      "grupo": "General",
+      "url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"MCITelevision.co@SD\" tvg-logo=\"https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg\" group-title=\"Family;General;Movies\",MCI Television (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"Telebolivar.co@SD\" tvg-logo=\"https://i.imgur.com/dYhnVoV.png\" group-title=\"General\",Telebolivar (720p)"
     },
     {
-      "nombre": "Origen Channel (1080p) [Geo-blocked]",
-      "grupo": "Culture",
-      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
+      "nombre": "Veo Television",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
+      "extinf": "#EXTINF:-1 tvg-id=\"VeoTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/9tZae88.png\" group-title=\"General\",Veo Television"
+    },
+    {
+      "nombre": "Veo TV | CO",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"1157\" tvg-name=\"Veo TV\" tvg-logo=\"https://cdn.m3u.cl/logo/1157_Veo_TV.png\", Veo TV | CO"
     }
   ],
   "eliminados": [
@@ -1256,12 +1262,6 @@
       "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
-      "nombre": "Disney Channel Latin America (1080p)",
-      "grupo": "Animation;Kids",
-      "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
-      "motivo": "Conexión interrumpida por el servidor"
-    },
-    {
       "nombre": "Disney Channel Latin America PanregionalHD (1080p)",
       "grupo": "Animation;Kids",
       "url": "http://138.59.227.20:8000/play/a06w/index.m3u8",
@@ -1334,6 +1334,18 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "Oasis TV (Colombia) (720p) [Not 24/7]",
+      "grupo": "Religious",
+      "url": "https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
+      "nombre": "Oasis TV | CO",
+      "grupo": "General",
+      "url": "https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8?PlaylistM3UCL",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "Ondambiental TV (360p)",
       "grupo": "Culture;Music",
       "url": "https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8",
@@ -1385,12 +1397,6 @@
       "nombre": "TeleAndes (720p)",
       "grupo": "General",
       "url": "https://eu1.servers10.com:8081/teleandes/index.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "Telebolivar (720p)",
-      "grupo": "General",
-      "url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
@@ -1460,22 +1466,16 @@
       "motivo": "No encontrado (404)"
     },
     {
+      "nombre": "TVGracia",
+      "grupo": "Religious",
+      "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "Vallenato Internacional (720p) [Not 24/7]",
       "grupo": "Music",
       "url": "https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8",
       "motivo": "Conexión rechazada (Servidor apagado)"
-    },
-    {
-      "nombre": "Veo Television",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "Veo TV | CO",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Vive TV (1080p)",
