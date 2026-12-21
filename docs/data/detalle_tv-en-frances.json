@@ -183,13 +183,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"AB1.fr@SD\" tvg-logo=\"https://i.imgur.com/9C7UsOe.png\" group-title=\"Entertainment\",AB1 (720p)"
     },
     {
-      "nombre": "M6 HD (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://99.27.51.147:8080/M6/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"M6.fr@HD\" tvg-logo=\"https://i.imgur.com/7GVp3fW.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Entertainment\",M6 HD (1080p)"
-    },
-    {
       "nombre": "M6 SD (1080p)",
       "grupo": "Entertainment",
       "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
@@ -722,6 +715,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"TF1SeriesFilms.fr@SD\" tvg-logo=\"https://i.imgur.com/4CJIDKQ.png\" group-title=\"Movies\",TF1 Series Films (1080p)"
     },
     {
+      "nombre": "Warner TV (France)",
+      "grupo": "Movies",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"WarnerTV.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png\" group-title=\"Movies\",Warner TV (France)"
+    },
+    {
       "nombre": "Pluto TV 90's Classics",
       "grupo": "Movies;Series",
       "url": "https://jmp2.uk/plu-66b4990746762a00084c2f78.m3u8",
@@ -755,6 +755,13 @@
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"Melody.fr@SD\" tvg-logo=\"https://i.imgur.com/9GVyQ6x.png\" group-title=\"Music\",Melody (720p)"
+    },
+    {
+      "nombre": "Mezzo (1080p)",
+      "grupo": "Music",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Mezzo.fr@SD\" tvg-logo=\"https://i.imgur.com/auNdGeW.png\" group-title=\"Music\",Mezzo (1080p)"
     },
     {
       "nombre": "P2M TV (720p)",
@@ -1037,6 +1044,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"WalkerTexasRanger.us@France\" tvg-logo=\"https://i.imgur.com/0N7EhuD.png\" group-title=\"Series\",Walker Texas Ranger"
     },
     {
+      "nombre": "beIN Sports 2 France",
+      "grupo": "Sports",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"beINSports2.qa@France\" tvg-logo=\"https://i.imgur.com/vUJZSvs.png\" group-title=\"Sports\",beIN Sports 2 France"
+    },
+    {
       "nombre": "Equidia (1080p)",
       "grupo": "Sports",
       "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
@@ -1098,13 +1112,6 @@
       "url": "https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"GenerationsTV.fr@SD\" tvg-logo=\"https://i.imgur.com/NgBrDMe.png\" group-title=\"Undefined\",Generations TV (576p)"
-    },
-    {
-      "nombre": "ILTV (720p)",
-      "grupo": "Undefined",
-      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"ILTV.fr@SD\" tvg-logo=\"https://i.imgur.com/fVhrJHK.png\" group-title=\"Undefined\",ILTV (720p)"
     },
     {
       "nombre": "MDL (720p)",
@@ -1191,14 +1198,29 @@
       "extinf": "#EXTINF:-1 tvg-id=\"VosgesTV.fr@SD\" tvg-logo=\"https://i.imgur.com/7y7ancc.png\" group-title=\"Undefined\",Vosges TV (576p) [Not 24/7]"
     }
   ],
-  "agregados": [],
+  "agregados": [
+    {
+      "nombre": "Mezzo (1080p)",
+      "grupo": "Music",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8",
+      "motivo": "Nuevo canal",
+      "extinf": "#EXTINF:-1 tvg-id=\"Mezzo.fr@SD\" tvg-logo=\"https://i.imgur.com/auNdGeW.png\" group-title=\"Music\",Mezzo (1080p)"
+    },
+    {
+      "nombre": "Warner TV (France)",
+      "grupo": "Movies",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8",
+      "motivo": "Nuevo canal",
+      "extinf": "#EXTINF:-1 tvg-id=\"WarnerTV.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png\" group-title=\"Movies\",Warner TV (France)"
+    }
+  ],
   "recuperados": [
     {
-      "nombre": "Gong (1080p)",
-      "grupo": "Animation",
-      "url": "https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8",
+      "nombre": "beIN Sports 2 France",
+      "grupo": "Sports",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Gong.fr@SD\" tvg-logo=\"https://i.imgur.com/lA9UFMG.png\" group-title=\"Animation\",Gong (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"beINSports2.qa@France\" tvg-logo=\"https://i.imgur.com/vUJZSvs.png\" group-title=\"Sports\",beIN Sports 2 France"
     }
   ],
   "eliminados": [
@@ -1231,12 +1253,6 @@
       "grupo": "Sports",
       "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "beIN Sports 2 France",
-      "grupo": "Sports",
-      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Berbere TV (720p)",
@@ -1461,6 +1477,12 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
+      "nombre": "ILTV (720p)",
+      "grupo": "Undefined",
+      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
       "nombre": "Investigation Discovery (France)",
       "grupo": "Documentary",
       "url": "http://192.99.186.30/stream/81/index.m3u8",
@@ -1509,6 +1531,12 @@
       "motivo": "No encontrado (404)"
     },
     {
+      "nombre": "M6 HD (1080p)",
+      "grupo": "Entertainment",
+      "url": "http://99.27.51.147:8080/M6/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
       "nombre": "MCM Pop",
       "grupo": "Music",
       "url": "http://176.65.153.78:8201/play/a070/index.m3u8",
@@ -1521,18 +1549,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Mezzo",
-      "grupo": "Music",
-      "url": "http://92.180.26.103/stream/62/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Mezzo Live",
-      "grupo": "Music",
-      "url": "http://45.84.187.172:3001/udp/239.10.10.76:5000",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
       "nombre": "Monte Carlo Digital Television (1080p)",
       "grupo": "Lifestyle",
       "url": "https://fl718492-exthls-p1.flovp.com/fl718492/live/live.m3u8",
@@ -1542,7 +1558,7 @@
       "nombre": "Moselle TV (720p) [Not 24/7]",
       "grupo": "General",
       "url": "https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Museum TV French [Geo-blocked]",
@@ -1611,10 +1627,10 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Syfy",
+      "nombre": "Syfy (France)",
       "grupo": "Undefined",
       "url": "http://99.27.51.147:8080/SYFY/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "TCM Cinema (720p)",

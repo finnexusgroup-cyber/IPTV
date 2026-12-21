@@ -274,13 +274,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Canal1.co@SD\" tvg-logo=\"https://i.imgur.com/YFywPLC.png\" group-title=\"General\",Canal 1 (Colombia) (1080p)"
     },
     {
-      "nombre": "Canal 12 Valledupar (1080p)",
-      "grupo": "General",
-      "url": "http://181.78.8.199:8000/play/a0e4/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Canal12Valledupar.co@SD\" tvg-logo=\"https://i.imgur.com/2xqMZrE.png\" group-title=\"General\",Canal 12 Valledupar (1080p)"
-    },
-    {
       "nombre": "Canal 2 Alpavision Neiva (720p) [Not 24/7]",
       "grupo": "General",
       "url": "https://stmv1.voxtvhd.com.br/alpavision/alpavision/playlist.m3u8",
@@ -1002,6 +995,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"TVIpiales.co@SD\" tvg-logo=\"https://i.imgur.com/ONkLzdn.jpg\" group-title=\"Religious\",TV Ipiales (720p)"
     },
     {
+      "nombre": "TVGracia",
+      "grupo": "Religious",
+      "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"TVGracia.co@SD\" tvg-logo=\"https://i.imgur.com/tMl4ISO.png\" group-title=\"Religious\",TVGracia"
+    },
+    {
       "nombre": "Memorias TV Series (1080p)",
       "grupo": "Series",
       "url": "http://190.60.41.52:25000/play/a053/index.m3u8",
@@ -1082,32 +1082,11 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Disney Channel Latin America (1080p)",
-      "grupo": "Animation;Kids",
-      "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
+      "nombre": "TVGracia",
+      "grupo": "Religious",
+      "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannelLatinAmerica.ar@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg\" group-title=\"Animation;Kids\",Disney Channel Latin America (1080p)"
-    },
-    {
-      "nombre": "Telebolivar (720p)",
-      "grupo": "General",
-      "url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Telebolivar.co@SD\" tvg-logo=\"https://i.imgur.com/dYhnVoV.png\" group-title=\"General\",Telebolivar (720p)"
-    },
-    {
-      "nombre": "Veo Television",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"VeoTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/9tZae88.png\" group-title=\"General\",Veo Television"
-    },
-    {
-      "nombre": "Veo TV | CO",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"1157\" tvg-name=\"Veo TV\" tvg-logo=\"https://cdn.m3u.cl/logo/1157_Veo_TV.png\", Veo TV | CO"
+      "extinf": "#EXTINF:-1 tvg-id=\"TVGracia.co@SD\" tvg-logo=\"https://i.imgur.com/tMl4ISO.png\" group-title=\"Religious\",TVGracia"
     }
   ],
   "eliminados": [
@@ -1128,6 +1107,12 @@
       "grupo": "General",
       "url": "https://stream.mediaserver.com.co:8088/live/buenisimatv.m3u8?PlaylistM3UCL",
       "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Canal 12 Valledupar (1080p)",
+      "grupo": "General",
+      "url": "http://181.78.8.199:8000/play/a0e4/index.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Canal 12 Valledupar | CO",
@@ -1260,12 +1245,6 @@
       "grupo": "General",
       "url": "https://59a564764e2b6.streamlock.net/ctvbarranquilla/ctv/playlist.m3u8?PlaylistM3UCL",
       "motivo": "Conexión rechazada (Servidor apagado)"
-    },
-    {
-      "nombre": "Disney Channel Latin America PanregionalHD (1080p)",
-      "grupo": "Animation;Kids",
-      "url": "http://138.59.227.20:8000/play/a06w/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "DSports (1080p)",
@@ -1463,12 +1442,6 @@
       "nombre": "TV Rivera [Not 24/7]",
       "grupo": "General",
       "url": "https://movil.ejeserver.com/live/tvrivera.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "TVGracia",
-      "grupo": "Religious",
-      "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
