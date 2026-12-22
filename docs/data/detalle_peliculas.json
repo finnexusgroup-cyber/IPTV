@@ -554,20 +554,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/4dca2e61aaec6555d48b77a1796032f609ba821466758530262cd53ba13752bb._SX1080_FMjpg_.jpg\" group-title=\"Película\",Animales fantásticos y dónde encontrarlos (2016)"
     },
     {
-      "nombre": "Annabelle (2014)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/041_20200519_202005/041.mkv",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/moviepedia/images/9/9b/Annabelle-poster.jpg/revision/latest?cb=20140822183411&path-prefix=de\" group-title=\"Película\",Annabelle (2014)"
-    },
-    {
-      "nombre": "Annabelle 2: La creación (2017)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/041_20200519_202005/042.mkv",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/a301e58d5c6157bf829dc81ba8ddbfe4ebfbb99d01315522dc97d69cd07462f1.jpg\" group-title=\"Película\",Annabelle 2: La creación (2017)"
-    },
-    {
       "nombre": "Annabelle: Regresa a casa (2019)",
       "grupo": "Película",
       "url": "https://archive.org/download/muneca/mu%C3%B1eca.mp4",
@@ -981,13 +967,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://i.redd.it/kdjg06vte59b1.jpg\" group-title=\"Película\",Los Increíbles (2004)"
     },
     {
-      "nombre": "Los Increíbles 2 (2018)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/videoplayback21_20200319/sub1d0_p4r4_5tr34ming_P5F11X/videoplayback21.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://media.diariouno.com.ar/p/56cf88da4d2c227a1848dbc908a634f8/adjuntos/298/imagenes/001/390/0001390421/0019171555jpg.jpg\" group-title=\"Película\",Los Increíbles 2 (2018)"
-    },
-    {
       "nombre": "Los pequeños Focker (2010)",
       "grupo": "Película",
       "url": "https://ia801405.us.archive.org/35/items/1267658901/3.mp4",
@@ -1338,13 +1317,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://i.pinimg.com/736x/da/b6/04/dab604051e7189c133478ec4f5fc80a3.jpg\" group-title=\"Película\",Una Pareja Explosiva 2 (2001)"
     },
     {
-      "nombre": "Una Pareja Explosiva 3 (2007)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/3xpl-0c-1v-4-2-2001-hd-2-96-gb/3xpl0c1v4%203%20%282007%29%20HD%202%2C82%20GB.mkv",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/f/fd/UnaParejaExplosiva3.png/revision/latest?cb=20141009062012&path-prefix=es\" group-title=\"Película\",Una Pareja Explosiva 3 (2007)"
-    },
-    {
       "nombre": "Virgen a los 40 (2005)",
       "grupo": "Película",
       "url": "https://archive.org/download/raton_202004/raton/raton.mp4",
@@ -1536,14 +1508,14 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://archive.org/download/CC_1914_02_02_MakingALiving/CC_1914_02_02_MakingALiving_512kb.mp4",
+      "url": "https://archive.org/download/CC_1914_02_07_KidsAutoRaceAtVenice/CC_1914_02_07_KidsAutoRaceAtVenice_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://archive.org/download/CC_1914_02_07_KidsAutoRaceAtVenice/CC_1914_02_07_KidsAutoRaceAtVenice_512kb.mp4",
+      "url": "https://archive.org/download/CC_1914_02_02_MakingALiving/CC_1914_02_02_MakingALiving_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
@@ -4908,6 +4880,20 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E06"
     },
     {
+      "nombre": "Malcolm in the Middle E07",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E07.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E07"
+    },
+    {
+      "nombre": "Malcolm in the Middle E08",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E08.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E08"
+    },
+    {
       "nombre": "Malcolm in the Middle E09",
       "grupo": "Temporada 7",
       "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E09.mp4",
@@ -5009,11 +4995,18 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "El conjuro: El diablo me obligó a hacerlo (2021)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/07_20260501/upload/10.mp4",
+      "nombre": "Malcolm in the Middle E07",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E07.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://play-lh.googleusercontent.com/eeEUyvUY7rXhKx7OBVFd621b0XhBlj5PFXEoRtaj3bykFC6n0hwhL5TvrulPX__CD0Li7IQqXK4wbC4CKqrX=w240-h480-rw\" group-title=\"Película\",El conjuro: El diablo me obligó a hacerlo (2021)"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E07"
+    },
+    {
+      "nombre": "Malcolm in the Middle E08",
+      "grupo": "Temporada 7",
+      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E08.mp4",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626\" group-title=\"Temporada 7\",Malcolm in the Middle E08"
     }
   ],
   "eliminados": [
@@ -5046,6 +5039,18 @@
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_1/Amores.materialistas.2025.720.lat.mp4",
       "motivo": "Conexión rechazada (Servidor apagado)"
+    },
+    {
+      "nombre": "Annabelle (2014)",
+      "grupo": "Película",
+      "url": "https://archive.org/download/041_20200519_202005/041.mkv",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Annabelle 2: La creación (2017)",
+      "grupo": "Película",
+      "url": "https://archive.org/download/041_20200519_202005/042.mkv",
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Bad Boys Hasta la muerte (2024)",
@@ -5210,21 +5215,15 @@
       "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
+      "nombre": "Los Increíbles 2 (2018)",
+      "grupo": "Película",
+      "url": "https://archive.org/download/videoplayback21_20200319/sub1d0_p4r4_5tr34ming_P5F11X/videoplayback21.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
       "nombre": "losiete locos",
       "grupo": "Películas",
       "url": "https://ia802909.us.archive.org/0/items/los-siete-locos-1973/Los%20Siete%20Locos%20%281973%29.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E07",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E07.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Malcolm in the Middle E08",
-      "grupo": "Temporada 7",
-      "url": "https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E08.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
@@ -5260,12 +5259,6 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800301.us.archive.org/13/items/CC_1914_02_28_BetweenShowers/CC_1914_02_28_BetweenShowers_512kb.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Película sin nombre",
-      "grupo": "Películas",
       "url": "https://ia802605.us.archive.org/7/items/CC_1916_10_02_ThePawnshop/CC_1916_10_02_ThePawnshop_512kb.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
@@ -5278,19 +5271,25 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800303.us.archive.org/16/items/CC_1916_09_04_TheCount/CC_1916_09_04_TheCount_512kb.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Película sin nombre",
-      "grupo": "Películas",
       "url": "https://ia800206.us.archive.org/13/items/CC_1916_05_15_TheFloorwalker/CC_1916_05_15_TheFloorwalker_512kb.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
+      "url": "https://ia800303.us.archive.org/16/items/CC_1916_09_04_TheCount/CC_1916_09_04_TheCount_512kb.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Película sin nombre",
+      "grupo": "Películas",
       "url": "https://ia800309.us.archive.org/2/items/Popeye_Nearlyweds/Popeye_Nearlyweds_512kb.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Película sin nombre",
+      "grupo": "Películas",
+      "url": "https://ia800301.us.archive.org/13/items/CC_1914_02_28_BetweenShowers/CC_1914_02_28_BetweenShowers_512kb.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
@@ -5334,6 +5333,12 @@
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_1/Toy.Story.5.2026.720.lat.mp4",
       "motivo": "Conexión rechazada (Servidor apagado)"
+    },
+    {
+      "nombre": "Una Pareja Explosiva 3 (2007)",
+      "grupo": "Película",
+      "url": "https://archive.org/download/3xpl-0c-1v-4-2-2001-hd-2-96-gb/3xpl0c1v4%203%20%282007%29%20HD%202%2C82%20GB.mkv",
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Una película de Minecraft (2025)",
