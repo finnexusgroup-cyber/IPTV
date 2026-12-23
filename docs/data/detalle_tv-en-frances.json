@@ -1163,6 +1163,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"beINSports1.qa@France\" tvg-logo=\"https://i.imgur.com/Vtk2cGI.png\" group-title=\"Sports\",beIN Sports 1 France (1080p)"
     },
     {
+      "nombre": "beIN Sports 2 France",
+      "grupo": "Sports",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"beINSports2.qa@France\" tvg-logo=\"https://i.imgur.com/vUJZSvs.png\" group-title=\"Sports\",beIN Sports 2 France"
+    },
+    {
       "nombre": "Canal+ Foot (1080p)",
       "grupo": "Sports",
       "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8",
@@ -1359,22 +1366,14 @@
       "extinf": "#EXTINF:-1 tvg-id=\"VosgesTV.fr@SD\" tvg-logo=\"https://i.imgur.com/7y7ancc.png\" group-title=\"Undefined\",Vosges TV (576p) [Not 24/7]"
     }
   ],
-  "agregados": [
-    {
-      "nombre": "beIN Sports 1 France (1080p)",
-      "grupo": "Sports",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"beINSports1.qa@France\" tvg-logo=\"https://i.imgur.com/Vtk2cGI.png\" group-title=\"Sports\",beIN Sports 1 France (1080p)"
-    }
-  ],
+  "agregados": [],
   "recuperados": [
     {
-      "nombre": "Air Connect TV (576p)",
-      "grupo": "Music",
-      "url": "https://tv.airconnectradio.com/live.m3u8",
+      "nombre": "beIN Sports 2 France",
+      "grupo": "Sports",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"AirConnectTV.fr@SD\" tvg-logo=\"https://airconnectradio.com/img/ac-grand-rouge.png\" group-title=\"Music\",Air Connect TV (576p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"beINSports2.qa@France\" tvg-logo=\"https://i.imgur.com/vUJZSvs.png\" group-title=\"Sports\",beIN Sports 2 France"
     }
   ],
   "eliminados": [
@@ -1401,12 +1400,6 @@
       "grupo": "France",
       "url": "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "beIN Sports 2 France",
-      "grupo": "Sports",
-      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "BFM Alsace (1080p)",

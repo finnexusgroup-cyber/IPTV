@@ -57,13 +57,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"FoodNetworkLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png\" group-title=\"Cooking\",Food Network Latin America (1080p)"
     },
     {
-      "nombre": "Origen Channel (1080p) [Geo-blocked]",
-      "grupo": "Culture",
-      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
-    },
-    {
       "nombre": "Raizal TV (1080p)",
       "grupo": "Culture",
       "url": "http://190.60.41.52:25000/play/a03f/index.m3u8",
@@ -421,13 +414,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CNCSantanderdeQuilichao.co@SD\" tvg-logo=\"https://i.imgur.com/LNl2o9q.jpg\" group-title=\"General\",CNC Santander de Quilichao (480p)"
     },
     {
-      "nombre": "CNC Tulua (1080p)",
-      "grupo": "General",
-      "url": "https://live.amelbatv.co:81/cnctulualive/index.fmp4.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CNCTulua.co@SD\" tvg-logo=\"https://i.imgur.com/NCzpcqm.png\" group-title=\"General\",CNC Tulua (1080p)"
-    },
-    {
       "nombre": "Huila TV (1080p)",
       "grupo": "General",
       "url": "https://server.asilivehd.com:3333/live/huilatvlive.m3u8",
@@ -447,13 +433,6 @@
       "url": "https://tv.arkeo.cl:1936/mundodelamusica/mundodelamusica/playlist.m3u8?PlaylistM3UCL",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"771\" tvg-name=\"Mundo de la Musica TV\" tvg-logo=\"https://cdn.m3u.cl/logo/771_Mundo_de_la_Musica_TV.png\", Mundo de la Musica TV | CL"
-    },
-    {
-      "nombre": "NSTV (1080p)",
-      "grupo": "General",
-      "url": "https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"NSTV.co@SD\" tvg-logo=\"https://i.imgur.com/ES6xFAv.png\" group-title=\"General\",NSTV (1080p)"
     },
     {
       "nombre": "Nuestra Tele Internacional (1080p)",
@@ -517,13 +496,6 @@
       "url": "https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8?PlaylistM3UCL",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"1557\" tvg-name=\"Salsagorda Television\" tvg-logo=\"https://cdn.m3u.cl/logo/1557_Salsagorda_Television.png\", Salsagorda Television | US"
-    },
-    {
-      "nombre": "Satel Canal 4",
-      "grupo": "General",
-      "url": "https://server.asilivehd.com/live/canal4tv.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"SatelCanal4.co@SD\" tvg-logo=\"https://i.imgur.com/DCBjzd6.png\" group-title=\"General\",Satel Canal 4"
     },
     {
       "nombre": "Senal Colombia (1080p)",
@@ -1086,38 +1058,8 @@
       "extinf": "#EXTINF:-1 tvg-id=\"USANetworkLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png\" group-title=\"Undefined\",USA Network Latin America (1080p)"
     }
   ],
-  "agregados": [
-    {
-      "nombre": "ESPN 4 Latin America (1080p)",
-      "grupo": "Sports",
-      "url": "http://38.250.174.39:8199/play/a03i/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"ESPN4LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png\" group-title=\"Sports\",ESPN 4 Latin America (1080p)"
-    },
-    {
-      "nombre": "ESPN 3 Latin America (1080p)",
-      "grupo": "Sports",
-      "url": "http://38.250.174.39:8199/play/a01l/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"ESPN3LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png\" group-title=\"Sports\",ESPN 3 Latin America (1080p)"
-    }
-  ],
-  "recuperados": [
-    {
-      "nombre": "Telebolivar (720p)",
-      "grupo": "General",
-      "url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Telebolivar.co@SD\" tvg-logo=\"https://i.imgur.com/dYhnVoV.png\" group-title=\"General\",Telebolivar (720p)"
-    },
-    {
-      "nombre": "Origen Channel (1080p) [Geo-blocked]",
-      "grupo": "Culture",
-      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
-    }
-  ],
+  "agregados": [],
+  "recuperados": [],
   "eliminados": [
     {
       "nombre": "Amordiscos TV | CO",
@@ -1240,6 +1182,12 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
+      "nombre": "CNC Tulua (1080p)",
+      "grupo": "General",
+      "url": "https://live.amelbatv.co:81/cnctulualive/index.fmp4.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "CNC Valledupar (720p)",
       "grupo": "General",
       "url": "https://live20.bozztv.com/akamaissh101/ssh101/cncvalledupar1/playlist.m3u8",
@@ -1336,9 +1284,21 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "NSTV (1080p)",
+      "grupo": "General",
+      "url": "https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "Ondambiental TV (360p)",
       "grupo": "Culture;Music",
       "url": "https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Origen Channel (1080p) [Geo-blocked]",
+      "grupo": "Culture",
+      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
@@ -1352,6 +1312,12 @@
       "grupo": "Music",
       "url": "http://181.78.12.119:16123/play/ch15/index.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Satel Canal 4",
+      "grupo": "General",
+      "url": "https://server.asilivehd.com/live/canal4tv.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Suram | CO",
