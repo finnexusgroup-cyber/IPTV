@@ -57,6 +57,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"FoodNetworkLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png\" group-title=\"Cooking\",Food Network Latin America (1080p)"
     },
     {
+      "nombre": "Origen Channel (1080p) [Geo-blocked]",
+      "grupo": "Culture",
+      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
+    },
+    {
       "nombre": "Raizal TV (1080p)",
       "grupo": "Culture",
       "url": "http://190.60.41.52:25000/play/a03f/index.m3u8",
@@ -99,11 +106,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Eduvision.co@SD\" tvg-logo=\"https://i.imgur.com/ppBdqel.png\" group-title=\"Education\",Eduvision (1080p)"
     },
     {
-      "nombre": "Zoom (1080p)",
+      "nombre": "Zoom (Colombia) (1080p)",
       "grupo": "Education",
       "url": "http://138.121.15.230:9002/ZOOM/index.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Zoom.co@SD\" tvg-logo=\"https://i.imgur.com/euy5zp6.png\" group-title=\"Education\",Zoom (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"Zoom.co@SD\" tvg-logo=\"https://i.imgur.com/euy5zp6.png\" group-title=\"Education\",Zoom (Colombia) (1080p)"
     },
     {
       "nombre": "A&E Latin America (1080p)",
@@ -160,13 +167,6 @@
       "url": "http://138.121.15.230:9002/LIFETIME/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"LifetimeLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png\" group-title=\"Entertainment\",Lifetime Latin America (1080p)"
-    },
-    {
-      "nombre": "MTV Latin America (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://15.204.246.24:8080/MTVHD/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"MTVLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png\" group-title=\"Entertainment\",MTV Latin America (1080p)"
     },
     {
       "nombre": "RCN Mas (1080p)",
@@ -260,11 +260,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CaliTV.co@SD\" tvg-logo=\"https://i.imgur.com/2312Luq.png\" group-title=\"General\",CaliTV (1080p)"
     },
     {
-      "nombre": "Canal 1 (1080p)",
+      "nombre": "Canal 1 (Colombia) (1080p)",
       "grupo": "General",
       "url": "http://190.109.2.92:8000/play/a010/index.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Canal1.co@SD\" tvg-logo=\"https://i.imgur.com/YFywPLC.png\" group-title=\"General\",Canal 1 (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"Canal1.co@SD\" tvg-logo=\"https://i.imgur.com/YFywPLC.png\" group-title=\"General\",Canal 1 (Colombia) (1080p)"
     },
     {
       "nombre": "Canal 12 Valledupar (1080p)",
@@ -442,13 +442,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"KaluTV.co@SD\" tvg-logo=\"https://i.imgur.com/MO4w3OT.jpeg\" group-title=\"General\",Kalu TV (1080p)"
     },
     {
-      "nombre": "Marsella TV",
-      "grupo": "General",
-      "url": "https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"MarsellaTV.co@SD\" tvg-logo=\"https://i.imgur.com/wwYOa00.png\" group-title=\"General\",Marsella TV"
-    },
-    {
       "nombre": "Mundo de la Musica TV | CL",
       "grupo": "General",
       "url": "https://tv.arkeo.cl:1936/mundodelamusica/mundodelamusica/playlist.m3u8?PlaylistM3UCL",
@@ -603,11 +596,18 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Teleantioquia.co@SD\" tvg-logo=\"https://i.imgur.com/6WMV2Az.png\" group-title=\"General\",Teleantioquia (1080p)"
     },
     {
-      "nombre": "Telecafe (1080p)",
+      "nombre": "Telebolivar (720p)",
+      "grupo": "General",
+      "url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Telebolivar.co@SD\" tvg-logo=\"https://i.imgur.com/dYhnVoV.png\" group-title=\"General\",Telebolivar (720p)"
+    },
+    {
+      "nombre": "Telecafe (Colombia) (1080p)",
       "grupo": "General",
       "url": "http://138.121.15.230:9002/TELECAFE/index.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Telecafe.co@SD\" tvg-logo=\"https://i.imgur.com/28XmS1J.png\" group-title=\"General\",Telecafe (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"Telecafe.co@SD\" tvg-logo=\"https://i.imgur.com/28XmS1J.png\" group-title=\"General\",Telecafe (Colombia) (1080p)"
     },
     {
       "nombre": "Telecaribe (1080p)",
@@ -638,11 +638,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"135\" tvg-name=\"Telepacífico\" tvg-logo=\"https://cdn.m3u.cl/logo/135_Telepacifico.png\", Telepacífico | CO"
     },
     {
-      "nombre": "Trece (1080p)",
+      "nombre": "Trece (Colombia) (1080p)",
       "grupo": "General",
       "url": "http://190.60.46.228:8888/play/a030/index.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Trece.co@SD\" tvg-logo=\"https://i.imgur.com/jsuXXIg.png\" group-title=\"General\",Trece (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"Trece.co@SD\" tvg-logo=\"https://i.imgur.com/jsuXXIg.png\" group-title=\"General\",Trece (Colombia) (1080p)"
     },
     {
       "nombre": "TV3 La Plata (480p)",
@@ -967,11 +967,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"FrecuenciaFTV.co@SD\" tvg-logo=\"https://i.imgur.com/Cw5k96N.png\" group-title=\"Religious\",Frecuencia F TV (1080p)"
     },
     {
-      "nombre": "Oasis TV (720p) [Not 24/7]",
+      "nombre": "Oasis TV (Colombia) (720p) [Not 24/7]",
       "grupo": "Religious",
       "url": "https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"OasisTV.co@SD\" tvg-logo=\"https://i.imgur.com/VKYzFpZ.png\" group-title=\"Religious\",Oasis TV (720p) [Not 24/7]"
+      "extinf": "#EXTINF:-1 tvg-id=\"OasisTV.co@SD\" tvg-logo=\"https://i.imgur.com/VKYzFpZ.png\" group-title=\"Religious\",Oasis TV (Colombia) (720p) [Not 24/7]"
     },
     {
       "nombre": "Santel TV",
@@ -1014,6 +1014,20 @@
       "url": "http://38.211.118.56:50002/play/a0fa/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"ESPN2LatinAmerica.us@Colombia\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png\" group-title=\"Sports\",ESPN 2 Latin America Colombia (1080p)"
+    },
+    {
+      "nombre": "ESPN 3 Latin America (1080p)",
+      "grupo": "Sports",
+      "url": "http://38.250.174.39:8199/play/a01l/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"ESPN3LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png\" group-title=\"Sports\",ESPN 3 Latin America (1080p)"
+    },
+    {
+      "nombre": "ESPN 4 Latin America (1080p)",
+      "grupo": "Sports",
+      "url": "http://38.250.174.39:8199/play/a03i/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"ESPN4LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png\" group-title=\"Sports\",ESPN 4 Latin America (1080p)"
     },
     {
       "nombre": "ESPN 6 Latin America (1080p)",
@@ -1072,42 +1086,36 @@
       "extinf": "#EXTINF:-1 tvg-id=\"USANetworkLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png\" group-title=\"Undefined\",USA Network Latin America (1080p)"
     }
   ],
-  "agregados": [],
+  "agregados": [
+    {
+      "nombre": "ESPN 4 Latin America (1080p)",
+      "grupo": "Sports",
+      "url": "http://38.250.174.39:8199/play/a03i/index.m3u8",
+      "motivo": "Nuevo canal",
+      "extinf": "#EXTINF:-1 tvg-id=\"ESPN4LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png\" group-title=\"Sports\",ESPN 4 Latin America (1080p)"
+    },
+    {
+      "nombre": "ESPN 3 Latin America (1080p)",
+      "grupo": "Sports",
+      "url": "http://38.250.174.39:8199/play/a01l/index.m3u8",
+      "motivo": "Nuevo canal",
+      "extinf": "#EXTINF:-1 tvg-id=\"ESPN3LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png\" group-title=\"Sports\",ESPN 3 Latin America (1080p)"
+    }
+  ],
   "recuperados": [
     {
-      "nombre": "Kalu TV (1080p)",
+      "nombre": "Telebolivar (720p)",
       "grupo": "General",
-      "url": "https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8",
+      "url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"KaluTV.co@SD\" tvg-logo=\"https://i.imgur.com/MO4w3OT.jpeg\" group-title=\"General\",Kalu TV (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"Telebolivar.co@SD\" tvg-logo=\"https://i.imgur.com/dYhnVoV.png\" group-title=\"General\",Telebolivar (720p)"
     },
     {
-      "nombre": "TVGracia",
-      "grupo": "Religious",
-      "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
+      "nombre": "Origen Channel (1080p) [Geo-blocked]",
+      "grupo": "Culture",
+      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"TVGracia.co@SD\" tvg-logo=\"https://i.imgur.com/tMl4ISO.png\" group-title=\"Religious\",TVGracia"
-    },
-    {
-      "nombre": "Canal 9 Cosespu",
-      "grupo": "General",
-      "url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Canal9Cosespu.co@SD\" tvg-logo=\"https://i.imgur.com/w5e1d8k.png\" group-title=\"General\",Canal 9 Cosespu"
-    },
-    {
-      "nombre": "Oasis TV (720p) [Not 24/7]",
-      "grupo": "Religious",
-      "url": "https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"OasisTV.co@SD\" tvg-logo=\"https://i.imgur.com/VKYzFpZ.png\" group-title=\"Religious\",Oasis TV (720p) [Not 24/7]"
-    },
-    {
-      "nombre": "Oasis TV | CO",
-      "grupo": "General",
-      "url": "https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8?PlaylistM3UCL",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"862\" tvg-name=\"Oasis TV\" tvg-logo=\"https://cdn.m3u.cl/logo/862_Oasis_TV.png\", Oasis TV | CO"
+      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
     }
   ],
   "eliminados": [
@@ -1223,7 +1231,7 @@
       "nombre": "Cartoon Network Latin America North Atlantic (1080p)",
       "grupo": "Animation;Kids",
       "url": "http://45.173.12.70:8000/play/a0fj",
-      "motivo": "No encontrado (404)"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "CNC Medellin (1080p)",
@@ -1274,28 +1282,10 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "ESPN 3 Latin America (1080p)",
-      "grupo": "Sports",
-      "url": "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "ESPN 4 Latin America (1080p)",
-      "grupo": "Sports",
-      "url": "https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
       "nombre": "ESPN 5 Latin America (1080p)",
       "grupo": "Sports",
       "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "ESPN 7 Latin America (1080p)",
-      "grupo": "Sports",
-      "url": "https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Estacion Retro ✪ | CO",
@@ -1316,6 +1306,12 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
+      "nombre": "Marsella TV",
+      "grupo": "General",
+      "url": "https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
       "nombre": "MaxTV [Not 24/7]",
       "grupo": "Entertainment",
       "url": "https://inliveserver.com:1936/8078/8078/playlist.m3u8",
@@ -1328,6 +1324,12 @@
       "motivo": "Error conexión (530)"
     },
     {
+      "nombre": "MTV Latin America (1080p)",
+      "grupo": "Entertainment",
+      "url": "http://15.204.246.24:8080/MTVHD/index.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "Noticiero 90 Minutos | CO",
       "grupo": "General",
       "url": "https://play.cdn.enetres.net/184784E1D210401F8041E3E1266822CC021/026/playlist.m3u8?PlaylistM3UCL",
@@ -1337,12 +1339,6 @@
       "nombre": "Ondambiental TV (360p)",
       "grupo": "Culture;Music",
       "url": "https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Origen Channel (1080p) [Geo-blocked]",
-      "grupo": "Culture",
-      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
@@ -1397,12 +1393,6 @@
       "nombre": "TeleAndes (720p)",
       "grupo": "General",
       "url": "https://eu1.servers10.com:8081/teleandes/index.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "Telebolivar (720p)",
-      "grupo": "General",
-      "url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
