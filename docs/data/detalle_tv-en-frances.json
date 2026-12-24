@@ -526,6 +526,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CanalJ.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png\" group-title=\"Kids\",Canal J (1080p)"
     },
     {
+      "nombre": "Disney Channel (France) (720p)",
+      "grupo": "Kids",
+      "url": "http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannel.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg\" group-title=\"Kids\",Disney Channel (France) (720p)"
+    },
+    {
       "nombre": "France 4 (1080p)",
       "grupo": "Kids",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8",
@@ -1163,6 +1170,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"beINSports1.qa@France\" tvg-logo=\"https://i.imgur.com/Vtk2cGI.png\" group-title=\"Sports\",beIN Sports 1 France (1080p)"
     },
     {
+      "nombre": "beIN Sports 2 France",
+      "grupo": "Sports",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"beINSports2.qa@France\" tvg-logo=\"https://i.imgur.com/vUJZSvs.png\" group-title=\"Sports\",beIN Sports 2 France"
+    },
+    {
       "nombre": "Canal+ Foot (1080p)",
       "grupo": "Sports",
       "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8",
@@ -1359,8 +1373,24 @@
       "extinf": "#EXTINF:-1 tvg-id=\"VosgesTV.fr@SD\" tvg-logo=\"https://i.imgur.com/7y7ancc.png\" group-title=\"Undefined\",Vosges TV (576p) [Not 24/7]"
     }
   ],
-  "agregados": [],
-  "recuperados": [],
+  "agregados": [
+    {
+      "nombre": "Disney Channel (France) (720p)",
+      "grupo": "Kids",
+      "url": "http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8",
+      "motivo": "Nuevo canal",
+      "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannel.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg\" group-title=\"Kids\",Disney Channel (France) (720p)"
+    }
+  ],
+  "recuperados": [
+    {
+      "nombre": "beIN Sports 2 France",
+      "grupo": "Sports",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"beINSports2.qa@France\" tvg-logo=\"https://i.imgur.com/vUJZSvs.png\" group-title=\"Sports\",beIN Sports 2 France"
+    }
+  ],
   "eliminados": [
     {
       "nombre": "6ter",
@@ -1385,12 +1415,6 @@
       "grupo": "France",
       "url": "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "beIN Sports 2 France",
-      "grupo": "Sports",
-      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "BFM Alsace (1080p)",
@@ -1822,7 +1846,7 @@
       "nombre": "ViaOccitanie (540p) [Not 24/7]",
       "grupo": "General",
       "url": "https://streamer01.myvideoplace.tv/streamer02/hls/MDS_VIA_PAD_301117.m3u8",
-      "motivo": "Error SSL / Certificado"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "W9",
