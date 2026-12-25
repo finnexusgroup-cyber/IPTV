@@ -1317,13 +1317,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/M/MV5BY2E0NTRjMDEtMWI3NS00YTRmLTg4NmEtNzIxZjQ3YWM2NDQxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg\" group-title=\"Película\",Una Noche en el Museo 2: La batalla del Smithsonian (2009)"
     },
     {
-      "nombre": "Una Noche en el Museo 3: El secreto de la tumba (2014)",
-      "grupo": "Película",
-      "url": "https://ia600503.us.archive.org/2/items/mu-30-3-720p-dual-1-46-gb/Mu%2430%203%20720p%20DUAL%201%2C46%20GB.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1pC3VLXgtaZTJsWDu_XpJ18qO0-ohmQgVyA&s\" group-title=\"Película\",Una Noche en el Museo 3: El secreto de la tumba (2014)"
-    },
-    {
       "nombre": "Una Pareja Explosiva (1998)",
       "grupo": "Película",
       "url": "https://archive.org/download/3xpl-0c-1v-4-2-2001-hd-2-96-gb/3xpl0c1v4%201%20%281998%29%20720p%20DUAL%20977%2C48%20MB.mkv",
@@ -1436,6 +1429,13 @@
       "extinf": "#EXTINF:-1 group-title=\"Películas\",amor y drogas"
     },
     {
+      "nombre": "Chucky El MuÃ±eco Diabolico (TERROR)",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/080520712070508aCh/08052071.mkv?Pelixmax1.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 group-title=\"Películas\",Chucky El MuÃ±eco Diabolico (TERROR)"
+    },
+    {
       "nombre": "Chucky El MuÃ±eco Diabolico II (TERROR)",
       "grupo": "Películas",
       "url": "https://archive.org/download/08052017Ch2320170508/08052017_ch23.mkv?Pelixmax1.mp4",
@@ -1529,14 +1529,14 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://archive.org/download/CC_1914_02_02_MakingALiving/CC_1914_02_02_MakingALiving_512kb.mp4",
+      "url": "https://ia800908.us.archive.org/11/items/taxi-turvy/taxi-turvy_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://archive.org/download/CC_1914_02_07_KidsAutoRaceAtVenice/CC_1914_02_07_KidsAutoRaceAtVenice_512kb.mp4",
+      "url": "https://ia800705.us.archive.org/28/items/TheSpiritOf43_56/The_Spirit_of__43_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
@@ -1550,14 +1550,14 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800908.us.archive.org/11/items/taxi-turvy/taxi-turvy_512kb.mp4",
+      "url": "https://archive.org/download/CC_1914_02_07_KidsAutoRaceAtVenice/CC_1914_02_07_KidsAutoRaceAtVenice_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800705.us.archive.org/28/items/TheSpiritOf43_56/The_Spirit_of__43_512kb.mp4",
+      "url": "https://archive.org/download/CC_1914_02_02_MakingALiving/CC_1914_02_02_MakingALiving_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
@@ -3151,13 +3151,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E293"
     },
     {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E294",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E294.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E294"
-    },
-    {
       "nombre": "Yo soy Betty, la fea - Episodio S01E295",
       "grupo": "Películas",
       "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E295.mp4",
@@ -3170,20 +3163,6 @@
       "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E296.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E296"
-    },
-    {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E297",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E297.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E297"
-    },
-    {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E298",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E298.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E298"
     },
     {
       "nombre": "Yo soy Betty, la fea - Episodio S01E299",
@@ -5014,7 +4993,15 @@
     }
   ],
   "agregados": [],
-  "recuperados": [],
+  "recuperados": [
+    {
+      "nombre": "Chucky El MuÃ±eco Diabolico (TERROR)",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/080520712070508aCh/08052071.mkv?Pelixmax1.mp4",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 group-title=\"Películas\",Chucky El MuÃ±eco Diabolico (TERROR)"
+    }
+  ],
   "eliminados": [
     {
       "nombre": "*** pelicula clasicas ***",
@@ -5069,12 +5056,6 @@
       "grupo": "Películas",
       "url": "https://onedrive.live.com/download.aspx?resid=C9C239E3E567BD23!854&authkey=!AMqj_KRCJnKhYTw&ithint=video%2cmp4",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Chucky El MuÃ±eco Diabolico (TERROR)",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/080520712070508aCh/08052071.mkv?Pelixmax1.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "cine clásico tvg-logo = ”\"",
@@ -5329,6 +5310,12 @@
       "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
+      "nombre": "Una Noche en el Museo 3: El secreto de la tumba (2014)",
+      "grupo": "Película",
+      "url": "https://ia600503.us.archive.org/2/items/mu-30-3-720p-dual-1-46-gb/Mu%2430%203%20720p%20DUAL%201%2C46%20GB.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
       "nombre": "Una película de Minecraft (2025)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_1/Una.pelicula.de.Minecraft.2025.720.lat.mp4",
@@ -5381,6 +5368,24 @@
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/Wicked.2024.720.lat.mp4",
       "motivo": "Conexión rechazada (Servidor apagado)"
+    },
+    {
+      "nombre": "Yo soy Betty, la fea - Episodio S01E294",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E294.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Yo soy Betty, la fea - Episodio S01E297",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E297.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Yo soy Betty, la fea - Episodio S01E298",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E298.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
     }
   ]
 }

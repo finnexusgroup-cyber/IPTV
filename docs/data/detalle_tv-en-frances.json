@@ -29,6 +29,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"OnePiece.us@FR\" tvg-logo=\"https://i.imgur.com/XsvbAWR.png\" group-title=\"Animation\",One Piece FR"
     },
     {
+      "nombre": "Cartoon Network CEE France (720p)",
+      "grupo": "Animation;Kids",
+      "url": "http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CartoonNetworkCEE.uk@France\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png\" group-title=\"Animation;Kids\",Cartoon Network CEE France (720p)"
+    },
+    {
       "nombre": "Detective Conan France (720p)",
       "grupo": "Animation;Kids",
       "url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8",
@@ -1170,13 +1177,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"beINSports1.qa@France\" tvg-logo=\"https://i.imgur.com/Vtk2cGI.png\" group-title=\"Sports\",beIN Sports 1 France (1080p)"
     },
     {
-      "nombre": "beIN Sports 2 France",
-      "grupo": "Sports",
-      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"beINSports2.qa@France\" tvg-logo=\"https://i.imgur.com/vUJZSvs.png\" group-title=\"Sports\",beIN Sports 2 France"
-    },
-    {
       "nombre": "Canal+ Foot (1080p)",
       "grupo": "Sports",
       "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8",
@@ -1375,22 +1375,14 @@
   ],
   "agregados": [
     {
-      "nombre": "Disney Channel (France) (720p)",
-      "grupo": "Kids",
-      "url": "http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8",
+      "nombre": "Cartoon Network CEE France (720p)",
+      "grupo": "Animation;Kids",
+      "url": "http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8",
       "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannel.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg\" group-title=\"Kids\",Disney Channel (France) (720p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"CartoonNetworkCEE.uk@France\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png\" group-title=\"Animation;Kids\",Cartoon Network CEE France (720p)"
     }
   ],
-  "recuperados": [
-    {
-      "nombre": "beIN Sports 2 France",
-      "grupo": "Sports",
-      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"beINSports2.qa@France\" tvg-logo=\"https://i.imgur.com/vUJZSvs.png\" group-title=\"Sports\",beIN Sports 2 France"
-    }
-  ],
+  "recuperados": [],
   "eliminados": [
     {
       "nombre": "6ter",
@@ -1415,6 +1407,12 @@
       "grupo": "France",
       "url": "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "beIN Sports 2 France",
+      "grupo": "Sports",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "BFM Alsace (1080p)",
@@ -1612,7 +1610,7 @@
       "nombre": "LCI HD (1080p)",
       "grupo": "News",
       "url": "http://151.80.18.177:86/LCI_HD/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "LCP",
