@@ -407,6 +407,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"DisneyJrLatinAmerica.ar@NorthHD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg\" group-title=\"Animation;Kids\",Disney Jr. Latin America North HD (1080p)"
     },
     {
+      "nombre": "Disney Jr. Latin America South (1080p)",
+      "grupo": "Animation;Kids",
+      "url": "http://45.185.163.75:8000/play/a016/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"DisneyJrLatinAmerica.ar@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg\" group-title=\"Animation;Kids\",Disney Jr. Latin America South (1080p)"
+    },
+    {
       "nombre": "Extrema Kids TV (1080p) [Not 24/7]",
       "grupo": "Animation;Kids",
       "url": "https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8",
@@ -559,6 +566,13 @@
       "url": "https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://www.iteltv.com.ar/public/img/iconos/itel%20Tv%20logo.png\" group-title=\"Argentina\",Itel TV Canal 2"
+    },
+    {
+      "nombre": "La Vitrola TV",
+      "grupo": "Argentina",
+      "url": "https://stmvideo6.livecastv.com/vitrola4/vitrola4/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://cdn.m3u.cl/logo/1790_La_Vitrola_Tv_HD_TV5.png\" group-title=\"Argentina\",La Vitrola TV"
     },
     {
       "nombre": "Litus TV",
@@ -1583,13 +1597,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-635195e9ccee3e1547a8831a\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/77115f01-d00a-4ef0-bb00-dcb3896e1c09/f5c7ee72e5a980b3ac2a31fd94e112e8.png\" group-title=\"Cine y Series\",Farscape"
     },
     {
-      "nombre": "Frecuencia Musical Tv",
-      "grupo": "Cine y Series",
-      "url": "https://s2.tvdatta.com:3307/live/fmtvmatrizlive.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://www.vivalivetv.com/public/files/shows/0/1/1125-294x165-FFFFFF.jpg\" group-title=\"Cine y Series\",Frecuencia Musical Tv"
-    },
-    {
       "nombre": "Free TV Clásico",
       "grupo": "Cine y Series",
       "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16215",
@@ -2092,13 +2099,6 @@
       "url": "https://movil.ejeserver.com/live/teledoradahd.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK3SlPHM3CKl-DCMtvvA2YCdInT-cbe3QvB29X9Jo9JA&s=10\" group-title=\"Colombia\",Mas tv"
-    },
-    {
-      "nombre": "Neta tv",
-      "grupo": "Colombia",
-      "url": "https://movil.ejeserver.com/live/nets.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxWBPGm-v6d8fjjXcIRIkrN58SfPSTCt8iA2uInnB_eA&s=10\" group-title=\"Colombia\",Neta tv"
     },
     {
       "nombre": "RCN",
@@ -3389,6 +3389,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"MasTalk.ve@SD\" tvg-logo=\"https://i.imgur.com/unE2LGz.jpg\" group-title=\"Entertainment\",Mas Talk (1080p)"
     },
     {
+      "nombre": "Maxima TV",
+      "grupo": "Entertainment",
+      "url": "https://maximatv.net/hls/stream.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"MaximaTV.ve@SD\" tvg-logo=\"https://i.imgur.com/HMZRVL5.jpeg\" group-title=\"Entertainment\",Maxima TV"
+    },
+    {
       "nombre": "Maxivision TV (720p)",
       "grupo": "Entertainment",
       "url": "https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8",
@@ -3772,13 +3779,6 @@
       "url": "https://cdn.mycloudstream.io/hls/live/broadcast/xn44vdc5/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"TVCARiBLatino.sx@SD\" tvg-logo=\"https://i.imgur.com/fvGlwKo.png\" group-title=\"Entertainment\",TVCARiB Latino (720p) [Not 24/7]"
-    },
-    {
-      "nombre": "TVMax (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://186.33.57.100:8000/play/a27a/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TVMax.pa@SD\" tvg-logo=\"https://i.imgur.com/XcrkfGh.png\" group-title=\"Entertainment\",TVMax (1080p)"
     },
     {
       "nombre": "TVS (Dominican Republic) (540p) [Not 24/7]",
@@ -4229,6 +4229,13 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/hP1TyBA.png\" group-title=\"Entretenimiento\",LOBO TV"
     },
     {
+      "nombre": "Lone Star",
+      "grupo": "Entretenimiento",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6196c9241d310bf925e02616/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-6196c9241d310bf925e02616\" tvg-logo=\"https://provider-static.plex.tv/1/epg/channels/logos/gracenote/1d8c9bf417f3e12668fecafc25fc8f72.png\" group-title=\"Entretenimiento\",Lone Star"
+    },
+    {
       "nombre": "LOS MOCHIS TV",
       "grupo": "Entretenimiento",
       "url": "https://5ca3e84a76d30.streamlock.net/gpacifico2/mochis.smil/.m3u8",
@@ -4635,6 +4642,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-67d9a3d663c5439aeaf61305\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/761a81a4-bd1e-4250-a143-d5f7359414fd/The_Bold_And_The_Beautiful_TT_WHT_RDX.png\" group-title=\"Entretenimiento\",The Bold and the Beautiful"
     },
     {
+      "nombre": "The Carol Burnett Show",
+      "grupo": "Entretenimiento",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-60d4edd6b2fdec002c141125/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-60d4edd6b2fdec002c141125\" tvg-logo=\"https://provider-static.plex.tv/epg/images/ott_channels/logos/carolburnett_logo_dark.png\" group-title=\"Entretenimiento\",The Carol Burnett Show"
+    },
+    {
       "nombre": "The Design Network",
       "grupo": "Entretenimiento",
       "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5f0641d3e8ffda004033b16e/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
@@ -4684,11 +4698,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-62f11395586633e88e3a3274\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/59eb2e05-e614-4880-a463-5cb254800db9/SPA.png\" group-title=\"Entretenimiento\",The Spa"
     },
     {
-      "nombre": "The World Poker Tour",
+      "nombre": "The Wiggles",
       "grupo": "Entretenimiento",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-656fa24bdbcce28c3a417415/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68e0371d8bbd79d66c631ab2/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-656fa24bdbcce28c3a417415\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/dec2021c-78a9-47b9-ae15-5e92623ecbde/wpt_logo__1_.png\" group-title=\"Entretenimiento\",The World Poker Tour"
+      "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-68e0371d8bbd79d66c631ab2\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/38d8759c-fb94-4154-ba4d-8450e99662cd/FilmRiseLogo_WigglesClassic_Color_Logo.png\" group-title=\"Entretenimiento\",The Wiggles"
     },
     {
       "nombre": "The World Poker Tour",
@@ -4696,6 +4710,13 @@
       "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5f6b8e7900b0950040d0f2b2/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-5f6b8e7900b0950040d0f2b2\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/c40e4f88-6f5c-4f2a-8d54-e6812e25771c/wpt_logo.png\" group-title=\"Entretenimiento\",The World Poker Tour"
+    },
+    {
+      "nombre": "The World Poker Tour",
+      "grupo": "Entretenimiento",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-656fa24bdbcce28c3a417415/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-656fa24bdbcce28c3a417415\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/dec2021c-78a9-47b9-ae15-5e92623ecbde/wpt_logo__1_.png\" group-title=\"Entretenimiento\",The World Poker Tour"
     },
     {
       "nombre": "TNA Wrestling Channel",
@@ -4710,13 +4731,6 @@
       "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6329474265c8569187176338/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-6329474265c8569187176338\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/db23a2fc-104e-4ef8-8356-6a4d87ed1a46/trace_brazuca_dark_-_Nathan_BECKER__1_.png\" group-title=\"Entretenimiento\",TRACE Brazuca"
-    },
-    {
-      "nombre": "TRACE Latina",
-      "grupo": "Entretenimiento",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-63226c03e67cf9cd9011fcdf/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-63226c03e67cf9cd9011fcdf\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/04b0a12e-b393-4456-9927-a48b793b623a/trace_latina_light_-_Nathan_BECKER.png\" group-title=\"Entretenimiento\",TRACE Latina"
     },
     {
       "nombre": "TRACE Urban",
@@ -4936,6 +4950,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"A7TV.do@HD\" tvg-logo=\"https://a7tvjarabacoa.netlify.app/IMG_1968.PNG\" group-title=\"General\",A7 TV (720p) [Not 24/7]"
     },
     {
+      "nombre": "ABC Teleshow (720p)",
+      "grupo": "General",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/abctv/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"ABCTeleshow.pe@SD\" tvg-logo=\"https://i.imgur.com/cF7gJ2Q.jpeg\" group-title=\"General\",ABC Teleshow (720p)"
+    },
+    {
       "nombre": "ABTelevision (720p)",
       "grupo": "General",
       "url": "https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8",
@@ -5104,6 +5125,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"AtlantisRadioTV.pe@SD\" tvg-logo=\"https://i.imgur.com/1eB9roP.png\" group-title=\"General\",Atlantis Radio TV (720p)"
     },
     {
+      "nombre": "ATV (Peru) (1080p)",
+      "grupo": "General",
+      "url": "http://190.93.224.42/ATV/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"ATV.pe@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/ATV_Peru_2025.svg/1920px-ATV_Peru_2025.svg.png\" group-title=\"General\",ATV (Peru) (1080p)"
+    },
+    {
       "nombre": "ATV Colombia",
       "grupo": "General",
       "url": "https://movil.ejeserver.com/live/atvcol.m3u8",
@@ -5235,6 +5263,13 @@
       "url": "http://190.181.61.93:8000/play/a00k/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CadenaA.bo@LaPaz\" tvg-logo=\"https://i.imgur.com/BxQPPAA.png\" group-title=\"General\",Cadena A (576p)"
+    },
+    {
+      "nombre": "Caldera Vision (720p)",
+      "grupo": "General",
+      "url": "https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CalderaVision.cl@SD\" tvg-logo=\"https://i.imgur.com/A3Jiffe.png\" group-title=\"General\",Caldera Vision (720p)"
     },
     {
       "nombre": "CaliTV (1080p)",
@@ -5426,6 +5461,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Canal4RD.do@SD\" tvg-logo=\"https://i.imgur.com/3AqCAji.png\" group-title=\"General\",Canal 4 RD (1080p)"
     },
     {
+      "nombre": "Canal 4 Teleaire",
+      "grupo": "General",
+      "url": "https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Canal4Teleaire.ar@SD\" tvg-logo=\"https://i.imgur.com/XyiNvbY.png\" group-title=\"General\",Canal 4 Teleaire"
+    },
+    {
       "nombre": "Canal 4 Villa Dolores",
       "grupo": "General",
       "url": "https://stmvideo3.livecastv.com/canal4vd/canal4vd/playlist.m3u8",
@@ -5482,6 +5524,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Canal7TalangaVision.hn@SD\" tvg-logo=\"https://i.ibb.co/0cqcyz4/Logo-2020-azul-El-lider-de-la-zona.png\" group-title=\"General\",Canal 7 Talanga Vision (720p)"
     },
     {
+      "nombre": "Canal 7 TeleValencia (576p)",
+      "grupo": "General",
+      "url": "https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Canal7TeleValencia.es@SD\" tvg-logo=\"https://i.imgur.com/ILfXDRs.png\" group-title=\"General\",Canal 7 TeleValencia (576p)"
+    },
+    {
       "nombre": "Canal 8 Sincelejo (720p)",
       "grupo": "General",
       "url": "http://181.78.21.38:8000/play/a0df/index.m3u8",
@@ -5494,13 +5543,6 @@
       "url": "http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"Canal9Resistencia.ar@SD\" tvg-logo=\"https://i.imgur.com/xqgRFpC.png\" group-title=\"General\",Canal 9 Resistencia (720p)"
-    },
-    {
-      "nombre": "Canal C del Zulia (1080p)",
-      "grupo": "General",
-      "url": "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CanalCdelZulia.ve@HD\" tvg-logo=\"https://i.imgur.com/ew44KOZ.png\" http-referrer=\"https://canalc.vercel.app\" group-title=\"General\",Canal C del Zulia (1080p)"
     },
     {
       "nombre": "Canal Capital (1080p)",
@@ -5767,13 +5809,6 @@
       "url": "https://fox.hostlagarto.com:8081/cromtv/tracks-v1a1/mono.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CromTV.do@SD\" tvg-logo=\"https://i.imgur.com/jk1lkOV.png\" group-title=\"General\",CromTV (1080p) [Not 24/7]"
-    },
-    {
-      "nombre": "CTT Canal 49 (1080p) [Not 24/7]",
-      "grupo": "General",
-      "url": "https://cdnfox.hostlagarto.com/cct49/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CTTCanal49.do@SD\" tvg-logo=\"https://i.imgur.com/jsi4qVb.jpg\" group-title=\"General\",CTT Canal 49 (1080p) [Not 24/7]"
     },
     {
       "nombre": "CTV (Bolivia) (1080p)",
@@ -6140,13 +6175,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"GuatusoTV.cr@SD\" tvg-logo=\"https://www.grupodgrajal.com/images/logoguatusochannel.png\" group-title=\"General\",Guatuso TV (720p)"
     },
     {
-      "nombre": "Guayape TV",
-      "grupo": "General",
-      "url": "https://tv.bitstreaming.net:8443/live/guayapetv.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"GuayapeTV.hn@SD\" tvg-logo=\"https://i.imgur.com/cteBdAJ.jpg\" group-title=\"General\",Guayape TV"
-    },
-    {
       "nombre": "Haina Vision (720p)",
       "grupo": "General",
       "url": "https://cdn.streamingcpanel.com:3447/live/hainavisionlive.m3u8",
@@ -6257,13 +6285,6 @@
       "url": "http://200.59.191.177:8000/play/a00j/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"IVC.ve@Venezuela\" tvg-logo=\"https://i.imgur.com/HyXYR2o.png\" group-title=\"General\",IVC (480p)"
-    },
-    {
-      "nombre": "IVC Panregional (1080p)",
-      "grupo": "General",
-      "url": "http://186.33.57.100:8000/play/a25t/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"IVC.ve@Panregional\" tvg-logo=\"https://i.imgur.com/HyXYR2o.png\" group-title=\"General\",IVC Panregional (1080p)"
     },
     {
       "nombre": "Jimani TV (360p) [Geo-blocked]",
@@ -6404,6 +6425,13 @@
       "url": "http://190.93.224.42/LATINA/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"Latina.pe@SD\" tvg-logo=\"https://i.imgur.com/MOsWriY.png\" group-title=\"General\",Latina (1080p)"
+    },
+    {
+      "nombre": "Latina TV (1080p)",
+      "grupo": "General",
+      "url": "https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"LatinaTV.ve@SD\" tvg-logo=\"https://i0.wp.com/latinamedios.com/wp-content/uploads/2023/03/LOGO-LATINA-TV-H-500.png?w=500&ssl=1\" group-title=\"General\",Latina TV (1080p)"
     },
     {
       "nombre": "Latina TV Internacional (720p)",
@@ -6579,13 +6607,6 @@
       "url": "https://mdstrm.com/live-stream-playlist/67ed74e8af482ba71d47fd7b.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"MegaTV.us@WSBSTV\" tvg-logo=\"https://i.imgur.com/MiPdjSX.png\" group-title=\"General\",Mega TV (United States) WSBS-TV (1080p)"
-    },
-    {
-      "nombre": "Mega TV Jaen (720p)",
-      "grupo": "General",
-      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/megatv/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"MegaTVJaen.pe@SD\" tvg-logo=\"https://i.imgur.com/zK1YcpJ.png\" group-title=\"General\",Mega TV Jaen (720p)"
     },
     {
       "nombre": "Megavision Canal 19 (720p)",
@@ -7022,6 +7043,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"PiuraTV.pe@SD\" tvg-logo=\"https://i.imgur.com/KnJAqbd.png\" group-title=\"General\",PiuraTV (720p)"
     },
     {
+      "nombre": "Planeta Channel [Not 24/7]",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"PlanetaChannel.ec@SD\" tvg-logo=\"https://i.imgur.com/XyBKaXI.png\" group-title=\"General\",Planeta Channel [Not 24/7]"
+    },
+    {
       "nombre": "Polar TV (Chile) (1080p)",
       "grupo": "General",
       "url": "https://polartv.webredirect.org/memfs/319ac83c-e602-4e91-8104-2b5501380b5e.m3u8",
@@ -7048,6 +7076,13 @@
       "url": "https://edge.essastream.com/portaldigital/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"PortalDigitalTV.do@HD\" tvg-logo=\"https://www.vivalivetv.com/public/files/shows/0/1/3664-294x165-FFFFFF.jpg\" group-title=\"General\",Portal Digital TV (720p) [Not 24/7]"
+    },
+    {
+      "nombre": "Portuguesa Television (480p) [Not 24/7]",
+      "grupo": "General",
+      "url": "https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"PortuguesaTelevision.ve@SD\" tvg-logo=\"https://i.imgur.com/jHUSfGz.png\" group-title=\"General\",Portuguesa Television (480p) [Not 24/7]"
     },
     {
       "nombre": "Primavera 15",
@@ -7491,13 +7526,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"SiTV.do@SD\" tvg-logo=\"https://i.imgur.com/f8bDccF.png\" group-title=\"General\",SiTV (1080p) [Not 24/7]"
     },
     {
-      "nombre": "Sol TV (Guatemala) (720p)",
-      "grupo": "General",
-      "url": "https://cdn.streamhispanatv.net:3409/live/soltvlive.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"SolTV.gt@SD\" tvg-logo=\"https://i.ibb.co/YXYv8sf/logo-soltv2.png\" group-title=\"General\",Sol TV (Guatemala) (720p)"
-    },
-    {
       "nombre": "Solo TV",
       "grupo": "General",
       "url": "https://sproxy.solotv.cl/hls/live/fhd.m3u8",
@@ -7510,20 +7538,6 @@
       "url": "https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"SolTV.sv@SD\" tvg-logo=\"https://i.imgur.com/jaBxxpt.png\" group-title=\"General\",SolTV (El Salvador) (720p)"
-    },
-    {
-      "nombre": "Sonovision (614p)",
-      "grupo": "General",
-      "url": "https://tv.miasonovision.ec/sonovision/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Sonovision.ec@SD\" tvg-logo=\"https://i.imgur.com/W5eOKif.png\" group-title=\"General\",Sonovision (614p)"
-    },
-    {
-      "nombre": "Soona TV",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"SoonaTV.co@SD\" tvg-logo=\"https://i.imgur.com/Pk8zzTL.jpeg\" group-title=\"General\",Soona TV"
     },
     {
       "nombre": "SPC Canal 15 (1080p)",
@@ -7638,11 +7652,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"TCTelevision.ec@SD\" tvg-logo=\"https://i.imgur.com/okK02EN.png\" group-title=\"General\",TC Television (1080p)"
     },
     {
-      "nombre": "TDI Colombia (1080p)",
+      "nombre": "TDT Multimedia (720p)",
       "grupo": "General",
-      "url": "https://live.amelbatv.co:81/tdicolombiatv/index.m3u8",
+      "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TDIColombia.co@SD\" tvg-logo=\"https://i.imgur.com/svNeBNv.png\" group-title=\"General\",TDI Colombia (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"TDTMultimedia.bo@SD\" tvg-logo=\"https://i.imgur.com/JkCywl5.png\" group-title=\"General\",TDT Multimedia (720p)"
     },
     {
       "nombre": "TDtv (720p)",
@@ -7699,13 +7713,6 @@
       "url": "https://teleola.ddns.net/hls/stream.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"TeleOla44.do@SD\" tvg-logo=\"https://dominicanchannels.com/wp-content/uploads/tele-ola.jpeg\" group-title=\"General\",Tele Ola 44 (576i) [Not 24/7]"
-    },
-    {
-      "nombre": "Tele Poder TV (720p) [Not 24/7]",
-      "grupo": "General",
-      "url": "https://cdn.telepoder.online:3229/dash/stream.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TelePoderTV.do@HD\" tvg-logo=\"https://www.telepoder.online/wp-content/uploads/2024/02/cropped-cropped-Logo-PoderTV2.png\" group-title=\"General\",Tele Poder TV (720p) [Not 24/7]"
     },
     {
       "nombre": "Tele Proyecto TV (720p) [Not 24/7]",
@@ -7890,6 +7897,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Telemas.hn@SD\" tvg-logo=\"https://i.imgur.com/eORs1yt.jpg\" group-title=\"General\",Telemas (1080p)"
     },
     {
+      "nombre": "Telemedios Canal 8 (720p) [Not 24/7]",
+      "grupo": "General",
+      "url": "https://canalesdominicanos.live/s.php?c=008&f=stream.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"TelemediosCanal8.do@SD\" tvg-logo=\"https://i.imgur.com/xhEAw7z.png\" group-title=\"General\",Telemedios Canal 8 (720p) [Not 24/7]"
+    },
+    {
       "nombre": "Telemetro (720p)",
       "grupo": "General",
       "url": "http://181.78.121.15:8000/play/a001/index.m3u8",
@@ -8007,13 +8021,6 @@
       "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"Telesistema11.do@SD\" tvg-logo=\"https://i.imgur.com/ZzeZKCu.png\" group-title=\"General\",Telesistema 11 (1080p) [Not 24/7]"
-    },
-    {
-      "nombre": "Telesystem TV (720p)",
-      "grupo": "General",
-      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TelesystemTV.pe@SD\" tvg-logo=\"https://i.imgur.com/CI4CNgL.jpeg\" group-title=\"General\",Telesystem TV (720p)"
     },
     {
       "nombre": "Teleunion (1080p)",
@@ -8140,13 +8147,6 @@
       "url": "https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"TNT.us@West\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png\" group-title=\"General\",TNT (United States) West (720p) [Geo-blocked]"
-    },
-    {
-      "nombre": "Top TV (240p) [Not 24/7]",
-      "grupo": "General",
-      "url": "https://tvdatta.com:3084/live/toptvaguaytialive.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TopTV.pe@SD\" tvg-logo=\"https://i.imgur.com/tiNvihZ.png\" group-title=\"General\",Top TV (240p) [Not 24/7]"
     },
     {
       "nombre": "Tora Canal 69 (1080p)",
@@ -8280,6 +8280,13 @@
       "url": "https://livetv.305streamhd.com:3504/live/tvhispaniclive.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"TVHispanic.us@SD\" tvg-logo=\"https://i.imgur.com/eThe0io.png\" group-title=\"General\",TV Hispanic [Not 24/7]"
+    },
+    {
+      "nombre": "TV MAR (720p)",
+      "grupo": "General",
+      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/tvmarSRT/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"TVMAR.pe@SD\" tvg-logo=\"https://i.imgur.com/VXvbNjT.png\" group-title=\"General\",TV MAR (720p)"
     },
     {
       "nombre": "TV Mar Los Cabos (1080p)",
@@ -8464,6 +8471,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"UniMas.us@KUVNDT\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png\" group-title=\"General\",UniMas KUVN-DT (1080p)"
     },
     {
+      "nombre": "UniMas Mountain (1080p)",
+      "grupo": "General",
+      "url": "http://168.228.44.241:9997/play/a09e/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"UniMas.us@Mountain\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png\" group-title=\"General\",UniMas Mountain (1080p)"
+    },
+    {
       "nombre": "UniMas WFUT-DT (720p) [Geo-blocked]",
       "grupo": "General",
       "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u8",
@@ -8476,13 +8490,6 @@
       "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"UniMas.us@WXTVDT\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png\" group-title=\"General\",UniMas WXTV-DT (1080p)"
-    },
-    {
-      "nombre": "Union TV (1080p)",
-      "grupo": "General",
-      "url": "https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"UnionTV.py@SD\" tvg-logo=\"https://i.imgur.com/No9YzNC.png\" group-title=\"General\",Union TV (1080p)"
     },
     {
       "nombre": "Uniregion TV (1080p)",
@@ -8560,6 +8567,13 @@
       "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/uniwest.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"Univision.us@West\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png\" group-title=\"General\",Univision West (1080p) [Geo-blocked]"
+    },
+    {
+      "nombre": "Univision WLTV-DT (720p)",
+      "grupo": "General",
+      "url": "http://168.228.44.241:9997/play/a09d/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Univision.us@WLTVDT\" tvg-logo=\"https://i.imgur.com/Sr3EoK5.png\" group-title=\"General\",Univision WLTV-DT (720p)"
     },
     {
       "nombre": "UVA TV (720p) [Not 24/7]",
@@ -10753,13 +10767,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"ElSolNetworkTV.ec@SD\" tvg-logo=\"https://i.imgur.com/TIH3zlP.png\" group-title=\"Music\",El Sol Network TV"
     },
     {
-      "nombre": "EnerGeek Radio (720p) [Geo-blocked]",
-      "grupo": "Music",
-      "url": "https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=IPTVgh26",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"EnerGeekRadio.cl@SD\" tvg-logo=\"https://cdn.energeek.cl/logos/EG-Radio-2025_pfp.png\" group-title=\"Music\",EnerGeek Radio (720p) [Geo-blocked]"
-    },
-    {
       "nombre": "Fabulosa Estereo 100.5 FM (720p)",
       "grupo": "Music",
       "url": "https://www.streaming507.net:19360/videofabulosa/videofabulosa.m3u8",
@@ -11227,6 +11234,13 @@
       "url": "https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"RadioRealpolitik.ar@SD\" tvg-logo=\"https://i.imgur.com/L9KCdTX.png\" group-title=\"Music\",Radio Realpolitik (720p)"
+    },
+    {
+      "nombre": "Radio Rocafuerte TV (1080p)",
+      "grupo": "Music",
+      "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"RadioRocafuerteTV.ec@SD\" tvg-logo=\"https://i.imgur.com/GPoIN7H.png\" group-title=\"Music\",Radio Rocafuerte TV (1080p)"
     },
     {
       "nombre": "Radio Rumba TV (720p)",
@@ -12041,13 +12055,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/VCUZKiw.png\" group-title=\"Música\",Activa TV"
     },
     {
-      "nombre": "AFN TV",
-      "grupo": "Música",
-      "url": "https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/LctanF8.png\" group-title=\"Música\",AFN TV"
-    },
-    {
       "nombre": "Afrobeat TV Entertainment",
       "grupo": "Música",
       "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
@@ -12067,13 +12074,6 @@
       "url": "https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/ymcWecA.png\" group-title=\"Música\",Alcance FM PLAY TV"
-    },
-    {
-      "nombre": "Alternative",
-      "grupo": "Música",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-62efbb8652f7d73061eec498/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-62efbb8652f7d73061eec498\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/bf09a995-48fe-45f6-abb3-56b442494c12/Rock_alternatives_Rdx.png\" group-title=\"Música\",Alternative"
     },
     {
       "nombre": "AMERICA TV",
@@ -12790,18 +12790,18 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/8/87/Vevo_logo.svg/revision/latest?cb=20160413003457\" group-title=\"Música\",VEVO LATINO"
     },
     {
-      "nombre": "VINTAGE MUSIC",
-      "grupo": "Música",
-      "url": "https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8?PlaylistM3UCL",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i2.paste.pics/508ad957b4f4585f59b0d4c265bbac61.png\" group-title=\"Música\",VINTAGE MUSIC"
-    },
-    {
       "nombre": "Vintage Music",
       "grupo": "Música",
       "url": "https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://cdn.m3u.cl/logo/1063_Vintage_Music.png\" group-title=\"Música\",Vintage Music"
+    },
+    {
+      "nombre": "VINTAGE MUSIC",
+      "grupo": "Música",
+      "url": "https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8?PlaylistM3UCL",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://i2.paste.pics/508ad957b4f4585f59b0d4c265bbac61.png\" group-title=\"Música\",VINTAGE MUSIC"
     },
     {
       "nombre": "Vision Musica TV",
@@ -12909,6 +12909,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"AtlanticoTelevision.es@HD\" tvg-logo=\"https://i.imgur.com/JB5QkAw.png\" group-title=\"News\",Atlantico Television (1080p)"
     },
     {
+      "nombre": "ATV+ (1080p)",
+      "grupo": "News",
+      "url": "http://190.93.224.42/ATV-PLUS/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"ATVPlus.pe@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/5/56/ATV%2B_logo_2020.png\" group-title=\"News\",ATV+ (1080p)"
+    },
+    {
       "nombre": "C5N (1080p)",
       "grupo": "News",
       "url": "http://200.50.155.180:8010/play/a0h22/index.m3u8",
@@ -12937,11 +12944,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CGTNSpanish.cn@SD\" tvg-logo=\"https://i.imgur.com/Poz3xfi.png\" group-title=\"News\",CGTN Spanish (1080p)"
     },
     {
-      "nombre": "Citrico TV (480p) [Not 24/7]",
+      "nombre": "CNN International Latin America (1080p)",
       "grupo": "News",
-      "url": "https://edge.essastream.com/citricotv/playlist.m3u8",
+      "url": "http://168.228.44.241:9997/play/a073/index.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CitricoTV.do@SD\" tvg-logo=\"https://enhd.ar/wp-content/uploads/2022/01/0e4a83fc-ba5b-4f26-a333-31f8bd544bcb-300x260.jpeg\" group-title=\"News\",Citrico TV (480p) [Not 24/7]"
+      "extinf": "#EXTINF:-1 tvg-id=\"CNNInternational.us@LatinAmerica\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png\" group-title=\"News\",CNN International Latin America (1080p)"
     },
     {
       "nombre": "DW Espanol (1080p)",
@@ -12963,6 +12970,13 @@
       "url": "https://iptv.bitred.cl/euronews/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"EuronewsSpanish.fr@SD\" tvg-logo=\"https://i.imgur.com/8t9mdg9.png\" group-title=\"News\",Euronews Spanish (1080p)"
+    },
+    {
+      "nombre": "Exitosa TV (1080p)",
+      "grupo": "News",
+      "url": "http://190.93.224.42/EXITOSA/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"ExitosaTV.pe@SD\" tvg-logo=\"https://i.imgur.com/pu0BSB7.png\" group-title=\"News\",Exitosa TV (1080p)"
     },
     {
       "nombre": "France 24 Spanish (1080p)",
@@ -13273,6 +13287,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Turno.cl@SD\" tvg-logo=\"https://i.imgur.com/XuSeHBt.png\" group-title=\"News\",Turno (720p)"
     },
     {
+      "nombre": "TV Peru Noticias (1080p)",
+      "grupo": "News",
+      "url": "http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"TVPeruNoticias.pe@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png\" group-title=\"News\",TV Peru Noticias (1080p)"
+    },
+    {
       "nombre": "TVN24 (Dominican Republic) (720p) [Not 24/7]",
       "grupo": "News",
       "url": "https://edge.essastream.com/vozzmedia/index.m3u8",
@@ -13495,13 +13516,6 @@
       "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-672948f0297d4ea7584a2e13/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-672948f0297d4ea7584a2e13\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/a0aadc76-1caf-419f-83c7-ff8e066355a7/MSChannel_Logo_Light_-_Kimberly_DumerRDX.png\" group-title=\"Noticias\",The Martha Stewart Channel"
-    },
-    {
-      "nombre": "VEEPS Concert Pass",
-      "grupo": "Noticias",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6aaa1f33083227098739435d/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-6aaa1f33083227098739435d\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/6fba9fc8-1826-423c-9924-655ebbfd3066/VEEPS_Concert_Pass_1920x1080_ColorWHT_REDRDX.png\" group-title=\"Noticias\",VEEPS Concert Pass"
     },
     {
       "nombre": "Onegai My Melody - T1 E01",
@@ -13882,13 +13896,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E02"
     },
     {
-      "nombre": "Onegai My Melody - T2 E03",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%203%20temporada.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E03"
-    },
-    {
       "nombre": "Onegai My Melody - T2 E04",
       "grupo": "Onegai My Melody",
       "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/onegai%20my%20melody%20cap%C3%ADtulo%204%20temporada.mp4",
@@ -13908,13 +13915,6 @@
       "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%206%20temporada.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E06"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E07",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%207%20temporada.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E07"
     },
     {
       "nombre": "Onegai My Melody - T2 E08",
@@ -13943,13 +13943,6 @@
       "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2011%20temporada.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E11"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E12",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/onegai%20my%20melody%20cap%C3%ADtulo%2012%20temporada.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E12"
     },
     {
       "nombre": "Onegai My Melody - T2 E13",
@@ -13994,13 +13987,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E18"
     },
     {
-      "nombre": "Onegai My Melody - T2 E19",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2019%20temporada.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E19"
-    },
-    {
       "nombre": "Onegai My Melody - T2 E20",
       "grupo": "Onegai My Melody",
       "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2020%20temporada.mp4",
@@ -14013,13 +13999,6 @@
       "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/onegai%20my%20melody%20cap%C3%ADtulo%2021%20temporada.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E21"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E22",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2022%20temporada.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E22"
     },
     {
       "nombre": "Onegai My Melody - T2 E23",
@@ -14064,13 +14043,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E28"
     },
     {
-      "nombre": "Onegai My Melody - T2 E29",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2029%20temporada.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E29"
-    },
-    {
       "nombre": "Onegai My Melody - T2 E30",
       "grupo": "Onegai My Melody",
       "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2030%20temporada.mp4",
@@ -14111,13 +14083,6 @@
       "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2035%20temporada.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E35"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E36",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2036%20temporada.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E36"
     },
     {
       "nombre": "Onegai My Melody - T2 E37",
@@ -14288,6 +14253,13 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://image.shutterstock.com/image-photo/image-260nw-2497488781.jpg\" group-title=\"Otros\",ALEGRE TV  H3"
     },
     {
+      "nombre": "AMAZONICA TV  H3",
+      "grupo": "Otros",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://images.seeklogo.com/logo-png/7/2/konoha-leaf-logo-png_seeklogo-79740.png\" group-title=\"Otros\",AMAZONICA TV  H3"
+    },
+    {
       "nombre": "AMERICA STEREO  H3",
       "grupo": "Otros",
       "url": "https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8",
@@ -14414,6 +14386,13 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://media.istockphoto.com/id/1041176806/es/vector/plantilla-de-vector-de-dise%C3%B1o-de-logo-de-noticias-tv.jpg?s=612x612&w=0&k=20&c=0vC8FOubbJbhAduFKh3mhkXbflHszunSnxf3CGAac68=\" group-title=\"Otros\",C MALAGA  H3"
     },
     {
+      "nombre": "C.10 EL SALVADOR  H3",
+      "grupo": "Otros",
+      "url": "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://t3.ftcdn.net/jpg/11/95/24/94/240_F_1195249420_deOtCgARu1VzJPTzANRuLTthTdrikh4A.jpg\" group-title=\"Otros\",C.10 EL SALVADOR  H3"
+    },
+    {
       "nombre": "C45  H3",
       "grupo": "Otros",
       "url": "https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8",
@@ -14491,6 +14470,13 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/.JPG\" group-title=\"Otros\",CANAL 21 EL SALVADOR  H3"
     },
     {
+      "nombre": "CANAL 3 FORMOSA  H3",
+      "grupo": "Otros",
+      "url": "https://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8?PlaylistM3UCL",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/5/51/Screenshot_20261002-130441.png\" group-title=\"Otros\",CANAL 3 FORMOSA  H3"
+    },
+    {
       "nombre": "CANAL 3 IMPRESIONANTE  H3",
       "grupo": "Otros",
       "url": "https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8",
@@ -14538,6 +14524,13 @@
       "url": "https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://t4.ftcdn.net/jpg/05/85/57/43/240_F_585574361_9OLJGuAdl1fO3VlWAznKm7cu8mKhc985.jpg\" group-title=\"Otros\",CANAL 33 MADRID  H3"
+    },
+    {
+      "nombre": "CANAL 34 SAN JUAN  H3",
+      "grupo": "Otros",
+      "url": "https://streamyes.alsolnet.com/canal34hd/live/playlist.m3u8?PlaylistM3UCL",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/bZMEiYe.png\" group-title=\"Otros\",CANAL 34 SAN JUAN  H3"
     },
     {
       "nombre": "CANAL 5 ARG H3",
@@ -14939,6 +14932,13 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://image.shutterstock.com/image-photo/image-260nw-2490288111.jpg\" group-title=\"Otros\",CHILE CHANNEL  H3"
     },
     {
+      "nombre": "CHILOE RED  H3",
+      "grupo": "Otros",
+      "url": "https://v2.tustreaming.cl/chiloered/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://image.shutterstock.com/image-photo/image-260nw-2490288111.jpg\" group-title=\"Otros\",CHILOE RED  H3"
+    },
+    {
       "nombre": "CHINA CHANNEL",
       "grupo": "Otros",
       "url": "https://v2.tustreaming.cl/chinachannel/index.m3u8",
@@ -15238,6 +15238,13 @@
       "url": "https://live-evg8.tv360.bitel.com.pe/bitel/dactvSRT/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://images.seeklogo.com/logo-png/45/2/tod-tv-logo-png_seeklogo-457286.png\" group-title=\"Otros\",DAC MAS  H3"
+    },
+    {
+      "nombre": "DECIMA TV  H3",
+      "grupo": "Otros",
+      "url": "https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://images.seeklogo.com/logo-png/68/2/decima-logo-png_seeklogo-680607.png\" group-title=\"Otros\",DECIMA TV  H3"
     },
     {
       "nombre": "DEL PUEBLO TV  H3",
@@ -15989,6 +15996,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"151BPB.cl@SD\" tvg-logo=\"https://i.imgur.com/hyxkJYV.png\" group-title=\"Religious\",15.1 BPB (720p)"
     },
     {
+      "nombre": "3ABN Latino (1080p)",
+      "grupo": "Religious",
+      "url": "http://138.59.177.78:9999/play/a0a3/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"3ABNLatino.us@SD\" tvg-logo=\"https://i.imgur.com/Ugb4AFo.png\" group-title=\"Religious\",3ABN Latino (1080p)"
+    },
+    {
       "nombre": "A&R Canal (720p)",
       "grupo": "Religious",
       "url": "http://51.222.9.192:3589/stream/play.m3u8",
@@ -16043,6 +16057,13 @@
       "url": "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"AvivamientoTV.co@SD\" tvg-logo=\"https://i.imgur.com/ydoBp3b.png\" group-title=\"Religious\",Avivamiento TV (1080p) [Not 24/7]"
+    },
+    {
+      "nombre": "BAMOS TV (1080p) [Not 24/7]",
+      "grupo": "Religious",
+      "url": "https://video2.getstreamhosting.com:19360/8092/8092.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"BAMOSTV.mx@SD\" tvg-logo=\"https://i.imgur.com/ntK4D64.png\" group-title=\"Religious\",BAMOS TV (1080p) [Not 24/7]"
     },
     {
       "nombre": "Bethel Colombia (720p)",
@@ -16232,6 +16253,13 @@
       "url": "https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"JBNTV.hn@SD\" tvg-logo=\"https://i.imgur.com/4EbHIvf.png\" group-title=\"Religious\",JBN TV (1080p)"
+    },
+    {
+      "nombre": "JEMR TV (1080p) [Geo-blocked]",
+      "grupo": "Religious",
+      "url": "https://tv.webmedialive.com/jmrtv/live/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"JEMRTV.hn@HD\" tvg-logo=\"https://i.imgur.com/CnR2m66.png\" group-title=\"Religious\",JEMR TV (1080p) [Geo-blocked]"
     },
     {
       "nombre": "JFV TV (720p)",
@@ -17200,13 +17228,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"DAZNF1.uk@Spain\" tvg-logo=\"https://i.imgur.com/yFCr5XX.png\" group-title=\"Sports\",DAZN F1 (1080p)"
     },
     {
-      "nombre": "DSports Uruguay Premium (1080p)",
-      "grupo": "Sports",
-      "url": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"DSportsUruguayPremium.uy@SD\" tvg-logo=\"https://i.imgur.com/d2ZVpVo.png\" group-title=\"Sports\",DSports Uruguay Premium (1080p)"
-    },
-    {
       "nombre": "DT Play (720p)",
       "grupo": "Sports",
       "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8",
@@ -17438,13 +17459,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"VinxTV.es@SD\" tvg-logo=\"https://i.imgur.com/6EGV2eo.png\" group-title=\"Sports\",Vinx TV (1080p)"
     },
     {
-      "nombre": "VTV Plus (1080p)",
-      "grupo": "Sports",
-      "url": "http://186.33.57.100:8000/play/a1st/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"VTVPlus.uy@SD\" tvg-logo=\"https://i.imgur.com/nlHDv90.png\" group-title=\"Sports\",VTV Plus (1080p)"
-    },
-    {
       "nombre": "Win Sports (1080p)",
       "grupo": "Sports",
       "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8",
@@ -17592,25 +17606,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Canal10Durango.mx@SD\" tvg-logo=\"https://i.imgur.com/H34quHQ.png\" group-title=\"Undefined\",Canal 10 Durango (1080p)"
     },
     {
-      "nombre": "Canal 100 Chinique (1080p)",
-      "grupo": "Undefined",
-      "url": "https://183.giatvcdn.com/giatv/giatv-chinique100tvenvivo/chinique100tvenvivo/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Canal100Chinique.gt@SD\" tvg-logo=\"https://i.imgur.com/ygNKJXx.png\" group-title=\"Undefined\",Canal 100 Chinique (1080p)"
-    },
-    {
       "nombre": "Canal 11 Machagai (1080i)",
       "grupo": "Undefined",
       "url": "https://srv2.zcast.com.br/machagay/machagay/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"Canal11Machagai.ar@SD\" tvg-logo=\"https://i.imgur.com/1pXrcdO.jpg\" group-title=\"Undefined\",Canal 11 Machagai (1080i)"
-    },
-    {
-      "nombre": "Canal 13 La Rioja (480p)",
-      "grupo": "Undefined",
-      "url": "http://arcast.net:1935/mp/mp/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Canal13LaRioja.ar@SD\" tvg-logo=\"https://i.imgur.com/OI97Sgq.png\" group-title=\"Undefined\",Canal 13 La Rioja (480p)"
     },
     {
       "nombre": "Canal 2 Quellon (1080p) [Not 24/7]",
@@ -17639,6 +17639,13 @@
       "url": "https://5fe2654d6127d.streamlock.net/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"Canal26.mx@SD\" tvg-logo=\"https://i.imgur.com/PAvnVN9.png\" group-title=\"Undefined\",Canal 26 (Mexico) (1080p)"
+    },
+    {
+      "nombre": "Canal 3 Formosa",
+      "grupo": "Undefined",
+      "url": "https://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Canal3Formosa.ar@SD\" tvg-logo=\"https://i.imgur.com/rVDrNIy.png\" group-title=\"Undefined\",Canal 3 Formosa"
     },
     {
       "nombre": "Canal 3 Las Heras (720p)",
@@ -18180,6 +18187,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"TelemicroInternacional.do@SD\" tvg-logo=\"https://i.imgur.com/507tvMY.png\" group-title=\"Undefined\",Telemicro Internacional (720p)"
     },
     {
+      "nombre": "Telemotril (1080p)",
+      "grupo": "Undefined",
+      "url": "https://video.telemotril.com/telemotril-channel-1/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Telemotril.es@SD\" tvg-logo=\"https://i.imgur.com/4nspLHb.png\" group-title=\"Undefined\",Telemotril (1080p)"
+    },
+    {
       "nombre": "TeleOnce (1080p)",
       "grupo": "Undefined",
       "url": "https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8",
@@ -18199,6 +18213,13 @@
       "url": "https://s1.tvdatta.com:3582/live/telesurlive.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"TeleSURCostaRica.cr@SD\" tvg-logo=\"https://i.imgur.com/KUpgeOf.png\" group-title=\"Undefined\",TeleSUR Costa Rica (720p) [Not 24/7]"
+    },
+    {
+      "nombre": "Telpin TV Canal 2 HD (1080p)",
+      "grupo": "Undefined",
+      "url": "https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"TelpinTVCanal2HD.ar@SD\" tvg-logo=\"https://i.imgur.com/qcVSZvo.png\" group-title=\"Undefined\",Telpin TV Canal 2 HD (1080p)"
     },
     {
       "nombre": "Tendencias Prime (720p)",
@@ -18327,6 +18348,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"ULosLagosTV.cl@SD\" tvg-logo=\"https://i.imgur.com/HxUZseV.png\" group-title=\"Undefined\",U Los Lagos TV (1080p) [Not 24/7]"
     },
     {
+      "nombre": "UATV (1080p) [Not 24/7]",
+      "grupo": "Undefined",
+      "url": "https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"UATV.cl@SD\" tvg-logo=\"https://i.imgur.com/BdZGS66.png\" group-title=\"Undefined\",UATV (1080p) [Not 24/7]"
+    },
+    {
       "nombre": "Ucayalina de Television (720p)",
       "grupo": "Undefined",
       "url": "https://live-evg11.tv360.bitel.com.pe/bitel/utv/playlist.m3u8",
@@ -18402,6 +18430,13 @@
       "url": "https://v2.tustreaming.cl/utv/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"UTV.cl@SD\" tvg-logo=\"https://i.imgur.com/ZJNSpfZ.png\" group-title=\"Undefined\",UTV (Chile) (720p)"
+    },
+    {
+      "nombre": "Vea Canal (720p)",
+      "grupo": "Undefined",
+      "url": "http://181.78.106.127:5000/play/ca090/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"VeaCanal.gt@SD\" tvg-logo=\"https://i.imgur.com/oPJlbNf.png\" group-title=\"Undefined\",Vea Canal (720p)"
     },
     {
       "nombre": "Via X (576p)",
@@ -18565,118 +18600,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/g9j0ze8.png\" group-title=\"Viajes\",Turistik TV"
     },
     {
-      "nombre": "AXN (Brazil) (720p)",
-      "grupo": "🎬 Cine",
-      "url": "http://170.83.16.50/AXN/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png\" group-title=\"🎬 Cine\",AXN (Brazil) (720p)"
-    },
-    {
-      "nombre": "Cine Adrenalina (720p)",
-      "grupo": "🎬 Cine",
-      "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d8d164d92e97a5e107638d2/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5d8d164d92e97a5e107638d2&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=904&terminate=false&userId=",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/njCKaMv.png\" group-title=\"🎬 Cine\",Cine Adrenalina (720p)"
-    },
-    {
-      "nombre": "Cine Clásico",
-      "grupo": "🎬 Cine",
-      "url": "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/64b9671cdac71b0008f371df/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c27b8f8-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=28fb2aae-fcc1-4b39-a190-1ac70222ae41",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/hCA5BRr.png\" group-title=\"🎬 Cine\",Cine Clásico"
-    },
-    {
-      "nombre": "Cine Premiere (720p)",
-      "grupo": "🎬 Cine",
-      "url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5cf968040ab7d8f181e6a68b/master.m3u8?advertisingId=channel&appName=rokuchannel&appVersion=1.0&bmodel=bm1&channel_id=channel&content=channel&content_rating=ROKU_ADS_CONTENT_RATING&content_type=livefeed&coppa=false&deviceDNT=1&deviceId=channel&deviceMake=rokuChannel&deviceModel=web&deviceType=rokuChannel&deviceVersion=1.0&embedPartner=rokuChannel&genre=ROKU_ADS_CONTENT_GENRE&is_lat=1&platform=web&rdid=channel&studio_id=viacom&tags=ROKU_CONTENT_TAGS",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/PdhWTO6.png\" group-title=\"🎬 Cine\",Cine Premiere (720p)"
-    },
-    {
-      "nombre": "Cine Terror",
-      "grupo": "🎬 Cine",
-      "url": "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d8d180092e97a5e107638d3/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c27e001-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=c0a34186-d9cb-4907-882c-bf61e4d59e0f",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/I5XxyLI.png\" group-title=\"🎬 Cine\",Cine Terror"
-    },
-    {
-      "nombre": "Cine Terror LATAM [Geo-blocked]",
-      "grupo": "🎬 Cine",
-      "url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5dcddf1ed95e740009fef7ab/master.m3u8?advertisingId=channel&appName=rokuchannel&appVersion=1.0&bmodel=bm1&channel_id=channel&content=channel&content_rating=ROKU_ADS_CONTENT_RATING&content_type=livefeed&coppa=false&deviceDNT=1&deviceId=channel&deviceMake=rokuChannel&deviceModel=web&deviceType=rokuChannel&deviceVersion=1.0&embedPartner=rokuChannel&genre=ROKU_ADS_CONTENT_GENRE&is_lat=1&platform=web&rdid=channel&studio_id=viacom&tags=ROKU_CONTENT_TAGS",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/I5XxyLI.png\" group-title=\"🎬 Cine\",Cine Terror LATAM [Geo-blocked]"
-    },
-    {
-      "nombre": "Cine XOXO",
-      "grupo": "🎬 Cine",
-      "url": "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f5136317aedfb0007016f93/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c27e002-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=308fd9dd-2f8a-441f-b59d-e02f4b0aacd7",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/eAS86qH.png\" group-title=\"🎬 Cine\",Cine XOXO"
-    },
-    {
-      "nombre": "Claro Cinema (1080p)",
-      "grupo": "🎬 Cine",
-      "url": "http://158.172.217.18:8000/play/a00d/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"ClaroCinema.mx@SD\" tvg-logo=\"https://i.imgur.com/SOLGQxQ.jpg\" group-title=\"🎬 Cine\",Claro Cinema (1080p)"
-    },
-    {
-      "nombre": "Comedy Central Brasil (480p)",
-      "grupo": "🎬 Cine",
-      "url": "https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png\" group-title=\"🎬 Cine\",Comedy Central Brasil (480p)"
-    },
-    {
-      "nombre": "Comedy Central Latin America (1080p)",
-      "grupo": "🎬 Cine",
-      "url": "http://15.204.246.24:8080/ComedyCentralHD/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png\" group-title=\"🎬 Cine\",Comedy Central Latin America (1080p)"
-    },
-    {
-      "nombre": "CSI en Español",
-      "grupo": "🎬 Cine",
-      "url": "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/604928d54a4f730007ff76bc/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c285532-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=ec065848-4bdc-45cb-ad2c-0ef96c23d424",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/ifarQil.png\" group-title=\"🎬 Cine\",CSI en Español"
-    },
-    {
-      "nombre": "Golden TV (240p) [Not 24/7]",
-      "grupo": "🎬 Cine",
-      "url": "https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/NNd1lYl.png\" group-title=\"🎬 Cine\",Golden TV (240p) [Not 24/7]"
-    },
-    {
-      "nombre": "Investiga",
-      "grupo": "🎬 Cine",
-      "url": "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5cf96b8f4f1ca3f0629f4bf1/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c293f99-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=28f850bd-0f1c-4ede-b97c-ebd1d9a28126",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/Sb5adD7.png\" group-title=\"🎬 Cine\",Investiga"
-    },
-    {
-      "nombre": "Investigation Discovery Latin America South (1080p)",
-      "grupo": "🎬 Cine",
-      "url": "http://38.65.175.84:8000/play/a0ch/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png\" group-title=\"🎬 Cine\",Investigation Discovery Latin America South (1080p)"
-    },
-    {
-      "nombre": "Lifetime Latin America Brazil (720p)",
-      "grupo": "🎬 Cine",
-      "url": "http://170.83.16.50/LIFETIME/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png\" group-title=\"🎬 Cine\",Lifetime Latin America Brazil (720p)"
-    },
-    {
-      "nombre": "Sony Channel (Brazil) (720p)",
-      "grupo": "🎬 Cine",
-      "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png\" group-title=\"🎬 Cine\",Sony Channel (Brazil) (720p)"
-    },
-    {
       "nombre": "Space Science Now (1080p) [Geo-blocked]",
       "grupo": "🎬 Cine",
       "url": "https://amg00376-magellan-amg00376c13-vizio-us-1392.playouts.now.amagi.tv/playlist/amg00376-magellantv-spacesciencenowmainus-vizious/playlist.m3u8",
@@ -18698,638 +18621,280 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/6NUpxhr.png\" group-title=\"🎬 Cine\",Star Channel International (720p)"
     },
     {
-      "nombre": "Studio Universal Latin America (1080p)",
-      "grupo": "🎬 Cine",
-      "url": "http://15.204.246.24:8080/StudioUniversalHD/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png\" group-title=\"🎬 Cine\",Studio Universal Latin America (1080p)"
-    },
-    {
-      "nombre": "Studio Universal Latin America Brazil (720p)",
-      "grupo": "🎬 Cine",
-      "url": "http://187.102.210.46/universo/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png\" group-title=\"🎬 Cine\",Studio Universal Latin America Brazil (720p)"
-    },
-    {
-      "nombre": "TCM 10 HD (1080p)",
-      "grupo": "🎬 Cine",
-      "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/aMuMVvB.png\" group-title=\"🎬 Cine\",TCM 10 HD (1080p)"
-    },
-    {
       "nombre": "TNT Latin America Brazil (720p) [Geo-blocked]",
       "grupo": "🎬 Cine",
       "url": "http://15.204.246.24:8080/TNTHD/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png\" group-title=\"🎬 Cine\",TNT Latin America Brazil (720p) [Geo-blocked]"
-    },
-    {
-      "nombre": "Universal TV Latin America (1080p)",
-      "grupo": "🎬 Cine",
-      "url": "http://15.204.246.24:8080/UniversalHD/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png\" group-title=\"🎬 Cine\",Universal TV Latin America (1080p)"
     }
   ],
-  "agregados": [
-    {
-      "nombre": "Canal 8 (Honduras) (720p)",
-      "grupo": "Legislative",
-      "url": "https://streaming.onnethn.com/TNH/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"Canal8.hn@SD\" tvg-logo=\"https://i.imgur.com/5wGLpef.png\" group-title=\"Legislative\",Canal 8 (Honduras) (720p)"
-    },
-    {
-      "nombre": "DTV (Honduras) (720p)",
-      "grupo": "General",
-      "url": "https://streaming.onnethn.com/DTV/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"DTV.hn@SD\" tvg-logo=\"https://i.imgur.com/UpsLEAV.png\" group-title=\"General\",DTV (Honduras) (720p)"
-    },
-    {
-      "nombre": "Historia HD (576p)",
-      "grupo": "Entertainment",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"Historia.es@HD\" tvg-logo=\"https://i.imgur.com/VUy8xIG.png\" group-title=\"Entertainment\",Historia HD (576p)"
-    },
-    {
-      "nombre": "TSi (720p)",
-      "grupo": "News",
-      "url": "https://streaming.onnethn.com/TSI/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"TSi.hn@SD\" tvg-logo=\"https://i.imgur.com/GEyxDnf.png\" group-title=\"News\",TSi (720p)"
-    },
-    {
-      "nombre": "TV Chile (1080p)",
-      "grupo": "General",
-      "url": "https://streaming.onnethn.com/TV_CHILE/index.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"TVChile.cl@SD\" tvg-logo=\"https://i.imgur.com/oYFto0V.png\" group-title=\"General\",TV Chile (1080p)"
-    }
-  ],
+  "agregados": [],
   "recuperados": [
     {
-      "nombre": "MIAMI TV GOLD",
-      "grupo": "Internacional",
-      "url": "https://8f4cbe9fa8d44aa3bfd4283527a9effd.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast_gold/playlist.m3u8",
+      "nombre": "La Vitrola TV",
+      "grupo": "Argentina",
+      "url": "https://stmvideo6.livecastv.com/vitrola4/vitrola4/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://miamitv.sfo3.cdn.digitaloceanspaces.com/utils/logo-miamitv.png\" group-title=\"Internacional\",MIAMI TV GOLD"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://cdn.m3u.cl/logo/1790_La_Vitrola_Tv_HD_TV5.png\" group-title=\"Argentina\",La Vitrola TV"
     },
     {
-      "nombre": "Miami tv latino",
-      "grupo": "Internacional",
-      "url": "https://77f7ee394fe8493493685681bfe14df3.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/VivaLive-Latino/playlist.m3u8?ads.content_page_url=https%253A%252F%252Fwww.vivalivetv.com%252Fwatch%252Flive",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/73g17x0.jpg\" group-title=\"Internacional\",Miami tv latino"
-    },
-    {
-      "nombre": "Music PUQ",
-      "grupo": "Música",
-      "url": "https://vdochile.com:3131/live/redupxprlive.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://cdn.m3u.cl/logo/1473_Music_PUQ.png\" group-title=\"Música\",Music PUQ"
-    },
-    {
-      "nombre": "CANAL VM LATINO",
-      "grupo": "Música",
-      "url": "https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8?PlaylistM3UCL",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i2.paste.pics/fbefcbca47462eb80eedbeaf95126474.png\" group-title=\"Música\",CANAL VM LATINO"
-    },
-    {
-      "nombre": "VINTAGE MUSIC",
-      "grupo": "Música",
-      "url": "https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8?PlaylistM3UCL",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i2.paste.pics/508ad957b4f4585f59b0d4c265bbac61.png\" group-title=\"Música\",VINTAGE MUSIC"
-    },
-    {
-      "nombre": "VM Latino",
-      "grupo": "Música",
-      "url": "https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://cdn.m3u.cl/logo/1062_Canal_VM_Latino.png\" group-title=\"Música\",VM Latino"
-    },
-    {
-      "nombre": "Vintage Music",
-      "grupo": "Música",
-      "url": "https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://cdn.m3u.cl/logo/1063_Vintage_Music.png\" group-title=\"Música\",Vintage Music"
-    },
-    {
-      "nombre": "CANAL PULPO  H3",
+      "nombre": "CANAL 34 SAN JUAN  H3",
       "grupo": "Otros",
-      "url": "https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8",
+      "url": "https://streamyes.alsolnet.com/canal34hd/live/playlist.m3u8?PlaylistM3UCL",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://image.shutterstock.com/image-photo/image-260nw-2703320573.jpg\" group-title=\"Otros\",CANAL PULPO  H3"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/bZMEiYe.png\" group-title=\"Otros\",CANAL 34 SAN JUAN  H3"
     },
     {
-      "nombre": "VEEPS Concert Pass",
-      "grupo": "Noticias",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6aaa1f33083227098739435d/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
+      "nombre": "C.10 EL SALVADOR  H3",
+      "grupo": "Otros",
+      "url": "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-6aaa1f33083227098739435d\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/6fba9fc8-1826-423c-9924-655ebbfd3066/VEEPS_Concert_Pass_1920x1080_ColorWHT_REDRDX.png\" group-title=\"Noticias\",VEEPS Concert Pass"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://t3.ftcdn.net/jpg/11/95/24/94/240_F_1195249420_deOtCgARu1VzJPTzANRuLTthTdrikh4A.jpg\" group-title=\"Otros\",C.10 EL SALVADOR  H3"
     },
     {
-      "nombre": "AbejalesTV (720p)",
-      "grupo": "Entertainment",
-      "url": "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8",
+      "nombre": "CANAL 3 FORMOSA  H3",
+      "grupo": "Otros",
+      "url": "https://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8?PlaylistM3UCL",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"AbejalesTV.ve@HD\" tvg-logo=\"https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800\" group-title=\"Entertainment\",AbejalesTV (720p)"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/5/51/Screenshot_20261002-130441.png\" group-title=\"Otros\",CANAL 3 FORMOSA  H3"
     },
     {
-      "nombre": "True History",
-      "grupo": "Documentales",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-614398a08f30fa61e0da7c97/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
+      "nombre": "CHILOE RED  H3",
+      "grupo": "Otros",
+      "url": "https://v2.tustreaming.cl/chiloered/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-614398a08f30fa61e0da7c97\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/f37684ab-5eb6-48dd-8999-fbb6345689d4/1500x1000-DarkBG.png\" group-title=\"Documentales\",True History"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://image.shutterstock.com/image-photo/image-260nw-2490288111.jpg\" group-title=\"Otros\",CHILOE RED  H3"
     },
     {
-      "nombre": "AMC Series Latin America (1080p)",
-      "grupo": "Series",
-      "url": "http://45.171.64.30:6060/play/a005/index.m3u8",
+      "nombre": "AMAZONICA TV  H3",
+      "grupo": "Otros",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"AMCSeriesLatinAmerica.us@Panregional\" tvg-logo=\"https://amc-series.s3.amazonaws.com/menu/hbfen1Gom0_k1cyqi7rw4-amc-series-train-w.png\" group-title=\"Series\",AMC Series Latin America (1080p)"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://images.seeklogo.com/logo-png/7/2/konoha-leaf-logo-png_seeklogo-79740.png\" group-title=\"Otros\",AMAZONICA TV  H3"
     },
     {
-      "nombre": "Canal 4 (Uruguay) (1080p)",
-      "grupo": "General",
-      "url": "http://186.33.57.100:8000/play/a2s8/index.m3u8",
+      "nombre": "DECIMA TV  H3",
+      "grupo": "Otros",
+      "url": "https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Canal4.uy@SD\" tvg-logo=\"https://i.imgur.com/E4gotbu.png\" group-title=\"General\",Canal 4 (Uruguay) (1080p)"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://images.seeklogo.com/logo-png/68/2/decima-logo-png_seeklogo-680607.png\" group-title=\"Otros\",DECIMA TV  H3"
     },
     {
-      "nombre": "Canal 13 (Chile) (1080p)",
-      "grupo": "General",
-      "url": "http://15.204.246.24:8080/Canal13HD/index.m3u8",
+      "nombre": "Lone Star",
+      "grupo": "Entretenimiento",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6196c9241d310bf925e02616/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Canal13.cl@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png\" group-title=\"General\",Canal 13 (Chile) (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-6196c9241d310bf925e02616\" tvg-logo=\"https://provider-static.plex.tv/1/epg/channels/logos/gracenote/1d8c9bf417f3e12668fecafc25fc8f72.png\" group-title=\"Entretenimiento\",Lone Star"
     },
     {
-      "nombre": "Canal C del Zulia (1080p)",
-      "grupo": "General",
-      "url": "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8",
+      "nombre": "The Carol Burnett Show",
+      "grupo": "Entretenimiento",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-60d4edd6b2fdec002c141125/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CanalCdelZulia.ve@HD\" tvg-logo=\"https://i.imgur.com/ew44KOZ.png\" http-referrer=\"https://canalc.vercel.app\" group-title=\"General\",Canal C del Zulia (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-60d4edd6b2fdec002c141125\" tvg-logo=\"https://provider-static.plex.tv/epg/images/ott_channels/logos/carolburnett_logo_dark.png\" group-title=\"Entretenimiento\",The Carol Burnett Show"
     },
     {
-      "nombre": "Canal N (1080p)",
-      "grupo": "News",
-      "url": "http://38.250.174.39:8199/play/a03o/index.m3u8",
+      "nombre": "The Wiggles",
+      "grupo": "Entretenimiento",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68e0371d8bbd79d66c631ab2/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CanalN.pe@SD\" tvg-logo=\"https://i.imgur.com/Xytvw3J.png\" group-title=\"News\",Canal N (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"608049aefa2b8ae93c2c3a63-68e0371d8bbd79d66c631ab2\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/38d8759c-fb94-4154-ba4d-8450e99662cd/FilmRiseLogo_WigglesClassic_Color_Logo.png\" group-title=\"Entretenimiento\",The Wiggles"
     },
     {
-      "nombre": "Cibaena TV (720p)",
-      "grupo": "Entertainment",
-      "url": "https://streamunoapp.com:3958/live/cibaenatvlive.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CibaenaTV.do@SD\" tvg-logo=\"https://i.imgur.com/iHjdckl.png\" group-title=\"Entertainment\",Cibaena TV (720p)"
-    },
-    {
-      "nombre": "Claro Cinema (1080p)",
-      "grupo": "Movies",
-      "url": "http://45.171.64.30:6060/play/a039/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ClaroCinema.mx@SD\" tvg-logo=\"https://i.imgur.com/SOLGQxQ.jpg\" group-title=\"Movies\",Claro Cinema (1080p)"
-    },
-    {
-      "nombre": "Claro Sports (1080p)",
-      "grupo": "Sports",
-      "url": "http://45.171.64.30:6060/play/a00w/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ClaroSports.mx@SD\" tvg-logo=\"https://i.imgur.com/n0kd17r.png\" group-title=\"Sports\",Claro Sports (1080p)"
-    },
-    {
-      "nombre": "Claro Musica TV (1080p)",
-      "grupo": "Music",
-      "url": "http://45.171.64.30:6060/play/a010",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ClaroMusicaTV.co@SD\" tvg-logo=\"https://i.imgur.com/vrSFUwv.png\" group-title=\"Music\",Claro Musica TV (1080p)"
-    },
-    {
-      "nombre": "Cosmos TV (720p)",
-      "grupo": "Science",
-      "url": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CosmosTV.py@SD\" tvg-logo=\"https://i.imgur.com/dAMyExY.jpg\" group-title=\"Science\",Cosmos TV (720p)"
-    },
-    {
-      "nombre": "Discovery Channel Latin America (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://45.171.64.30:6060/play/a032/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryChannelLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png\" group-title=\"Entertainment\",Discovery Channel Latin America (1080p)"
-    },
-    {
-      "nombre": "Discovery Science Latin America (720p)",
-      "grupo": "Science",
-      "url": "http://45.171.64.30:6060/play/a007/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryScienceLatinAmerica.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png\" group-title=\"Science\",Discovery Science Latin America (720p)"
-    },
-    {
-      "nombre": "DSports Uruguay Premium (1080p)",
-      "grupo": "Sports",
-      "url": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"DSportsUruguayPremium.uy@SD\" tvg-logo=\"https://i.imgur.com/d2ZVpVo.png\" group-title=\"Sports\",DSports Uruguay Premium (1080p)"
-    },
-    {
-      "nombre": "EnerGeek FAN (720p) [Geo-blocked]",
-      "grupo": "Animation",
-      "url": "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"EnerGeekFAN.cl@SD\" tvg-logo=\"https://cdn.energeek.cl/logos/EG-Fan-2025_pfp.png\" group-title=\"Animation\",EnerGeek FAN (720p) [Geo-blocked]"
-    },
-    {
-      "nombre": "ESPN Deportes (1080p)",
-      "grupo": "Sports",
-      "url": "http://168.228.194.242:48002/play/a0of/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ESPNDeportes.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/960px-ESPN_Deportes.svg.png\" group-title=\"Sports\",ESPN Deportes (1080p)"
-    },
-    {
-      "nombre": "ESPN 3 Latin America (1080p)",
-      "grupo": "Sports",
-      "url": "http://38.250.174.39:8199/play/a01l/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ESPN3LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png\" group-title=\"Sports\",ESPN 3 Latin America (1080p)"
-    },
-    {
-      "nombre": "ESPN 6 Latin America (1080p)",
-      "grupo": "Sports",
-      "url": "http://38.250.174.39:8199/play/a01a/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ESPN6LatinAmerica.us@SD\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png\" group-title=\"Sports\",ESPN 6 Latin America (1080p)"
-    },
-    {
-      "nombre": "FOX (1080p)",
-      "grupo": "Sports",
-      "url": "http://186.33.57.100:8000/play/a1t9/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"FOX.mx@HD\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail\" group-title=\"Sports\",FOX (1080p)"
-    },
-    {
-      "nombre": "ESPN 4 Latin America (1080p)",
-      "grupo": "Sports",
-      "url": "http://38.250.174.39:8199/play/a03i/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ESPN4LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png\" group-title=\"Sports\",ESPN 4 Latin America (1080p)"
-    },
-    {
-      "nombre": "EWTN (United States) Latin America (1080p)",
+      "nombre": "3ABN Latino (1080p)",
       "grupo": "Religious",
-      "url": "http://38.250.174.39:8199/play/a02y/index.m3u8",
+      "url": "http://138.59.177.78:9999/play/a0a3/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"EWTN.us@LatinAmerica\" tvg-logo=\"https://play-lh.googleusercontent.com/3716tvZCgzpIt-X1giV8jKwCdC8zwOI4eMUfO_ETWzNX6eGKIi2RiUK9a_fr6BCzjw\" group-title=\"Religious\",EWTN (United States) Latin America (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"3ABNLatino.us@SD\" tvg-logo=\"https://i.imgur.com/Ugb4AFo.png\" group-title=\"Religious\",3ABN Latino (1080p)"
     },
     {
-      "nombre": "HBO Pop Latin America (1080p) [Geo-blocked]",
-      "grupo": "Comedy",
-      "url": "http://15.204.246.24:8080/HBOPOPHD/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"HBOPopLatinAmerica.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png\" group-title=\"Comedy\",HBO Pop Latin America (1080p) [Geo-blocked]"
-    },
-    {
-      "nombre": "HBO 2 Latin America HD (1080p)",
-      "grupo": "Movies;Series",
-      "url": "http://45.171.64.30:6060/play/a00i/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"HBO2LatinAmerica.us@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png\" group-title=\"Movies;Series\",HBO 2 Latin America HD (1080p)"
-    },
-    {
-      "nombre": "HBO Family Latin America (1080p)",
-      "grupo": "Family",
-      "url": "http://45.171.64.30:6060/play/a00k/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"HBOFamilyLatinAmerica.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png\" group-title=\"Family\",HBO Family Latin America (1080p)"
-    },
-    {
-      "nombre": "Investigation Discovery Latin America (1080p)",
-      "grupo": "Documentary",
-      "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"InvestigationDiscoveryLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png\" group-title=\"Documentary\",Investigation Discovery Latin America (1080p)"
-    },
-    {
-      "nombre": "IVC Panregional (1080p)",
+      "nombre": "ABC Teleshow (720p)",
       "grupo": "General",
-      "url": "http://186.33.57.100:8000/play/a25t/index.m3u8",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/abctv/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"IVC.ve@Panregional\" tvg-logo=\"https://i.imgur.com/HyXYR2o.png\" group-title=\"General\",IVC Panregional (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"ABCTeleshow.pe@SD\" tvg-logo=\"https://i.imgur.com/cF7gJ2Q.jpeg\" group-title=\"General\",ABC Teleshow (720p)"
     },
     {
-      "nombre": "Las Estrellas Latin America (1080p)",
+      "nombre": "ATV (Peru) (1080p)",
       "grupo": "General",
-      "url": "http://15.204.246.24:8080/LasEstrellasHD/index.m3u8",
+      "url": "http://190.93.224.42/ATV/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"LasEstrellasLatinAmerica.mx@SD\" tvg-logo=\"https://i.imgur.com/g5ShxZ7.png\" group-title=\"General\",Las Estrellas Latin America (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"ATV.pe@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/ATV_Peru_2025.svg/1920px-ATV_Peru_2025.svg.png\" group-title=\"General\",ATV (Peru) (1080p)"
     },
     {
-      "nombre": "Lifetime Movies (1080p)",
-      "grupo": "Movies",
-      "url": "http://23.237.104.27:8080/USA_LMN/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"LifetimeMovies.us@East\" tvg-logo=\"https://i.imgur.com/BWmqYTO.png\" group-title=\"Movies\",Lifetime Movies (1080p)"
-    },
-    {
-      "nombre": "Maya TV",
+      "nombre": "ATV+ (1080p)",
       "grupo": "News",
-      "url": "https://media.streambrothers.com:19360/8036/8036.m3u8",
+      "url": "http://190.93.224.42/ATV-PLUS/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"MayaTV.hn@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Maya_TV_logo.png/960px-Maya_TV_logo.png\" group-title=\"News\",Maya TV"
+      "extinf": "#EXTINF:-1 tvg-id=\"ATVPlus.pe@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/5/56/ATV%2B_logo_2020.png\" group-title=\"News\",ATV+ (1080p)"
     },
     {
-      "nombre": "Occidental TV",
-      "grupo": "General",
-      "url": "https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"OccidentalTV.py@SD\" tvg-logo=\"https://i.imgur.com/8IRBA9h.png\" group-title=\"General\",Occidental TV"
-    },
-    {
-      "nombre": "Onza TV (1080p)",
-      "grupo": "General",
-      "url": "https://streaming.hostpannel.lat/hls/video_156/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"OnzaTV.ve@SD\" tvg-logo=\"https://i.imgur.com/usrP6T2.png\" group-title=\"General\",Onza TV (1080p)"
-    },
-    {
-      "nombre": "PAT (576p)",
-      "grupo": "General",
-      "url": "http://186.33.57.100:8000/play/a1vm/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"PAT.bo@SantaCruz\" tvg-logo=\"https://i.imgur.com/4A7R2Jt.png\" group-title=\"General\",PAT (576p)"
-    },
-    {
-      "nombre": "Origen Channel (1080p) [Geo-blocked]",
-      "grupo": "Culture",
-      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
-    },
-    {
-      "nombre": "Radio Fiesta de Milagros TV (1080p)",
+      "nombre": "BAMOS TV (1080p) [Not 24/7]",
       "grupo": "Religious",
-      "url": "https://tv.webmedialive.com/fiestatv/live/playlist.m3u8",
+      "url": "https://video2.getstreamhosting.com:19360/8092/8092.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"RadioFiestadeMilagrosTV.hn@SD\" tvg-logo=\"https://i.imgur.com/hqYPAYL.png\" group-title=\"Religious\",Radio Fiesta de Milagros TV (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"BAMOSTV.mx@SD\" tvg-logo=\"https://i.imgur.com/ntK4D64.png\" group-title=\"Religious\",BAMOS TV (1080p) [Not 24/7]"
     },
     {
-      "nombre": "Satel Canal 4",
+      "nombre": "Caldera Vision (720p)",
       "grupo": "General",
-      "url": "https://server.asilivehd.com/live/canal4tv.m3u8",
+      "url": "https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"SatelCanal4.co@SD\" tvg-logo=\"https://i.imgur.com/DCBjzd6.png\" group-title=\"General\",Satel Canal 4"
+      "extinf": "#EXTINF:-1 tvg-id=\"CalderaVision.cl@SD\" tvg-logo=\"https://i.imgur.com/A3Jiffe.png\" group-title=\"General\",Caldera Vision (720p)"
     },
     {
-      "nombre": "SelvaTV (1080p)",
-      "grupo": "Undefined",
-      "url": "https://videoserver.tmcreativos.com:2020/hls/selvatv/selvatv.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"SelvaTV.pe@SD\" tvg-logo=\"https://i.imgur.com/CVgix1C.png\" group-title=\"Undefined\",SelvaTV (1080p)"
-    },
-    {
-      "nombre": "Space (1080p)",
-      "grupo": "Undefined",
-      "url": "http://45.171.64.30:6060/play/a04n/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Space.ar@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png\" group-title=\"Undefined\",Space (1080p)"
-    },
-    {
-      "nombre": "Starz (720p)",
-      "grupo": "Movies",
-      "url": "http://23.237.104.27:8080/USA_STARZ/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Starz.us@East\" tvg-logo=\"https://i.imgur.com/N7oSm4d.png\" group-title=\"Movies\",Starz (720p)"
-    },
-    {
-      "nombre": "SOY Plancha TV (720p)",
-      "grupo": "Music",
-      "url": "https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"SOYPlanchaTV.cr@SD\" tvg-logo=\"https://i.ibb.co/P4kpMgk/1689344714578.jpg\" group-title=\"Music\",SOY Plancha TV (720p)"
-    },
-    {
-      "nombre": "TCM Latin America South (1080p)",
-      "grupo": "Undefined",
-      "url": "http://45.171.64.30:6060/play/a014/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"TCMLatinAmerica.us@South\" tvg-logo=\"https://i.imgur.com/QpDkrmT.png\" group-title=\"Undefined\",TCM Latin America South (1080p)"
-    },
-    {
-      "nombre": "Tele Ola 44 (576i) [Not 24/7]",
+      "nombre": "Canal 7 TeleValencia (576p)",
       "grupo": "General",
-      "url": "https://teleola.ddns.net/hls/stream.m3u8",
+      "url": "https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"TeleOla44.do@SD\" tvg-logo=\"https://dominicanchannels.com/wp-content/uploads/tele-ola.jpeg\" group-title=\"General\",Tele Ola 44 (576i) [Not 24/7]"
+      "extinf": "#EXTINF:-1 tvg-id=\"Canal7TeleValencia.es@SD\" tvg-logo=\"https://i.imgur.com/ILfXDRs.png\" group-title=\"General\",Canal 7 TeleValencia (576p)"
     },
     {
-      "nombre": "Televisora de Oriente (406p)",
+      "nombre": "Canal 3 Formosa",
+      "grupo": "Undefined",
+      "url": "https://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"Canal3Formosa.ar@SD\" tvg-logo=\"https://i.imgur.com/rVDrNIy.png\" group-title=\"Undefined\",Canal 3 Formosa"
+    },
+    {
+      "nombre": "Canal 4 Teleaire",
       "grupo": "General",
-      "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8",
+      "url": "https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"TelevisoradeOriente.ve@SD\" tvg-logo=\"https://i.imgur.com/wFC6Xxq.png\" group-title=\"General\",Televisora de Oriente (406p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"Canal4Teleaire.ar@SD\" tvg-logo=\"https://i.imgur.com/XyiNvbY.png\" group-title=\"General\",Canal 4 Teleaire"
     },
     {
-      "nombre": "Tigo Sports (Bolivia) (1080p)",
-      "grupo": "Sports",
-      "url": "http://186.33.57.100:8000/play/a27r/index.m3u8",
+      "nombre": "CNN International Latin America (1080p)",
+      "grupo": "News",
+      "url": "http://168.228.44.241:9997/play/a073/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"TigoSports.bo@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png\" group-title=\"Sports\",Tigo Sports (Bolivia) (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"CNNInternational.us@LatinAmerica\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png\" group-title=\"News\",CNN International Latin America (1080p)"
     },
     {
-      "nombre": "Tiguerito TV (720p) [Not 24/7]",
+      "nombre": "Disney Jr. Latin America South (1080p)",
       "grupo": "Animation;Kids",
-      "url": "https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8",
+      "url": "http://45.185.163.75:8000/play/a016/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"TigueritoTV.do@HD\" tvg-logo=\"https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg\" group-title=\"Animation;Kids\",Tiguerito TV (720p) [Not 24/7]"
+      "extinf": "#EXTINF:-1 tvg-id=\"DisneyJrLatinAmerica.ar@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg\" group-title=\"Animation;Kids\",Disney Jr. Latin America South (1080p)"
     },
     {
-      "nombre": "TNT Latin America (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://45.171.64.30:6060/play/a03i/index.m3u8",
+      "nombre": "Exitosa TV (1080p)",
+      "grupo": "News",
+      "url": "http://190.93.224.42/EXITOSA/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"TNTLatinAmerica.us@Center\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png\" group-title=\"Entertainment\",TNT Latin America (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"ExitosaTV.pe@SD\" tvg-logo=\"https://i.imgur.com/pu0BSB7.png\" group-title=\"News\",Exitosa TV (1080p)"
     },
     {
-      "nombre": "TNT Latin America Pacific (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://38.250.174.39:8199/play/a03b/index.m3u8",
+      "nombre": "JEMR TV (1080p) [Geo-blocked]",
+      "grupo": "Religious",
+      "url": "https://tv.webmedialive.com/jmrtv/live/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"TNTLatinAmerica.us@Pacific\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png\" group-title=\"Entertainment\",TNT Latin America Pacific (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"JEMRTV.hn@HD\" tvg-logo=\"https://i.imgur.com/CnR2m66.png\" group-title=\"Religious\",JEMR TV (1080p) [Geo-blocked]"
     },
     {
-      "nombre": "TV Centro 27.2 HD (720p)",
-      "grupo": "Entertainment",
-      "url": "https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"TVCentro272HD.hn@SD\" tvg-logo=\"https://i.imgur.com/Wo2scQf.jpg\" group-title=\"Entertainment\",TV Centro 27.2 HD (720p)"
-    },
-    {
-      "nombre": "TVMax (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://186.33.57.100:8000/play/a27a/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"TVMax.pa@SD\" tvg-logo=\"https://i.imgur.com/XcrkfGh.png\" group-title=\"Entertainment\",TVMax (1080p)"
-    },
-    {
-      "nombre": "Union TV (1080p)",
+      "nombre": "Latina TV (1080p)",
       "grupo": "General",
-      "url": "https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8",
+      "url": "https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"UnionTV.py@SD\" tvg-logo=\"https://i.imgur.com/No9YzNC.png\" group-title=\"General\",Union TV (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"LatinaTV.ve@SD\" tvg-logo=\"https://i0.wp.com/latinamedios.com/wp-content/uploads/2023/03/LOGO-LATINA-TV-H-500.png?w=500&ssl=1\" group-title=\"General\",Latina TV (1080p)"
     },
     {
-      "nombre": "Vepaco TV (480p)",
+      "nombre": "Maxima TV",
+      "grupo": "Entertainment",
+      "url": "https://maximatv.net/hls/stream.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"MaximaTV.ve@SD\" tvg-logo=\"https://i.imgur.com/HMZRVL5.jpeg\" group-title=\"Entertainment\",Maxima TV"
+    },
+    {
+      "nombre": "Planeta Channel [Not 24/7]",
       "grupo": "General",
-      "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8",
+      "url": "https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"VepacoTV.ve@SD\" tvg-logo=\"https://i.imgur.com/0bqJksL.png\" group-title=\"General\",Vepaco TV (480p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"PlanetaChannel.ec@SD\" tvg-logo=\"https://i.imgur.com/XyBKaXI.png\" group-title=\"General\",Planeta Channel [Not 24/7]"
     },
     {
-      "nombre": "Venus Media (1080p)",
+      "nombre": "Portuguesa Television (480p) [Not 24/7]",
+      "grupo": "General",
+      "url": "https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"PortuguesaTelevision.ve@SD\" tvg-logo=\"https://i.imgur.com/jHUSfGz.png\" group-title=\"General\",Portuguesa Television (480p) [Not 24/7]"
+    },
+    {
+      "nombre": "Radio Rocafuerte TV (1080p)",
       "grupo": "Music",
-      "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+      "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"VenusMedia.py@SD\" tvg-logo=\"https://i.imgur.com/XwmUbfp.png\" group-title=\"Music\",Venus Media (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"RadioRocafuerteTV.ec@SD\" tvg-logo=\"https://i.imgur.com/GPoIN7H.png\" group-title=\"Music\",Radio Rocafuerte TV (1080p)"
     },
     {
-      "nombre": "VTV Plus (1080p)",
-      "grupo": "Sports",
-      "url": "http://186.33.57.100:8000/play/a1st/index.m3u8",
+      "nombre": "TDT Multimedia (720p)",
+      "grupo": "General",
+      "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"VTVPlus.uy@SD\" tvg-logo=\"https://i.imgur.com/nlHDv90.png\" group-title=\"Sports\",VTV Plus (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"TDTMultimedia.bo@SD\" tvg-logo=\"https://i.imgur.com/JkCywl5.png\" group-title=\"General\",TDT Multimedia (720p)"
     },
     {
-      "nombre": "Onegai My Melody - T2 E33",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2033%20temporada.mp4",
+      "nombre": "Telemedios Canal 8 (720p) [Not 24/7]",
+      "grupo": "General",
+      "url": "https://canalesdominicanos.live/s.php?c=008&f=stream.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E33"
+      "extinf": "#EXTINF:-1 tvg-id=\"TelemediosCanal8.do@SD\" tvg-logo=\"https://i.imgur.com/xhEAw7z.png\" group-title=\"General\",Telemedios Canal 8 (720p) [Not 24/7]"
     },
     {
-      "nombre": "Onegai My Melody - T2 E06",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%206%20temporada.mp4",
+      "nombre": "Telemotril (1080p)",
+      "grupo": "Undefined",
+      "url": "https://video.telemotril.com/telemotril-channel-1/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E06"
+      "extinf": "#EXTINF:-1 tvg-id=\"Telemotril.es@SD\" tvg-logo=\"https://i.imgur.com/4nspLHb.png\" group-title=\"Undefined\",Telemotril (1080p)"
     },
     {
-      "nombre": "Onegai My Melody - T2 E15",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2015%20temporada.mp4",
+      "nombre": "Telpin TV Canal 2 HD (1080p)",
+      "grupo": "Undefined",
+      "url": "https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E15"
+      "extinf": "#EXTINF:-1 tvg-id=\"TelpinTVCanal2HD.ar@SD\" tvg-logo=\"https://i.imgur.com/qcVSZvo.png\" group-title=\"Undefined\",Telpin TV Canal 2 HD (1080p)"
     },
     {
-      "nombre": "Onegai My Melody - T2 E08",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%208%20temporada.mp4",
+      "nombre": "TV MAR (720p)",
+      "grupo": "General",
+      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/tvmarSRT/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E08"
+      "extinf": "#EXTINF:-1 tvg-id=\"TVMAR.pe@SD\" tvg-logo=\"https://i.imgur.com/VXvbNjT.png\" group-title=\"General\",TV MAR (720p)"
     },
     {
-      "nombre": "Onegai My Melody - T2 E26",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2026%20temporada.mp4",
+      "nombre": "TV Peru Noticias (1080p)",
+      "grupo": "News",
+      "url": "http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E26"
+      "extinf": "#EXTINF:-1 tvg-id=\"TVPeruNoticias.pe@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png\" group-title=\"News\",TV Peru Noticias (1080p)"
     },
     {
-      "nombre": "Onegai My Melody - T2 E25",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2025%20temporada.mp4",
+      "nombre": "UniMas Mountain (1080p)",
+      "grupo": "General",
+      "url": "http://168.228.44.241:9997/play/a09e/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E25"
+      "extinf": "#EXTINF:-1 tvg-id=\"UniMas.us@Mountain\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png\" group-title=\"General\",UniMas Mountain (1080p)"
     },
     {
-      "nombre": "Onegai My Melody - T2 E11",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2011%20temporada.mp4",
+      "nombre": "UATV (1080p) [Not 24/7]",
+      "grupo": "Undefined",
+      "url": "https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E11"
+      "extinf": "#EXTINF:-1 tvg-id=\"UATV.cl@SD\" tvg-logo=\"https://i.imgur.com/BdZGS66.png\" group-title=\"Undefined\",UATV (1080p) [Not 24/7]"
     },
     {
-      "nombre": "Onegai My Melody - T2 E07",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%207%20temporada.mp4",
+      "nombre": "Univision WLTV-DT (720p)",
+      "grupo": "General",
+      "url": "http://168.228.44.241:9997/play/a09d/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E07"
+      "extinf": "#EXTINF:-1 tvg-id=\"Univision.us@WLTVDT\" tvg-logo=\"https://i.imgur.com/Sr3EoK5.png\" group-title=\"General\",Univision WLTV-DT (720p)"
     },
     {
-      "nombre": "Onegai My Melody - T2 E35",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2035%20temporada.mp4",
+      "nombre": "Vea Canal (720p)",
+      "grupo": "Undefined",
+      "url": "http://181.78.106.127:5000/play/ca090/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E35"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E38",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/onegai%20my%20melody%20cap%C3%ADtulo%2038%20temporada.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E38"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E19",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2019%20temporada.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E19"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E41",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2041%20temporada.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E41"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E20",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2020%20temporada.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E20"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E40",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2040%20temporada.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E40"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E42",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2042%20temporada.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E42"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E43",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2043%20temporada.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E43"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E37",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2037%20temporada.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E37"
-    },
-    {
-      "nombre": "Onegai My Melody - T2 E45",
-      "grupo": "Onegai My Melody",
-      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2045%20temporada.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://telechancho.github.io/telechancho-iptv/movielogos/OnegaiMyMelody.png\" group-title=\"Onegai My Melody\",Onegai My Melody - T2 E45"
+      "extinf": "#EXTINF:-1 tvg-id=\"VeaCanal.gt@SD\" tvg-logo=\"https://i.imgur.com/oPJlbNf.png\" group-title=\"Undefined\",Vea Canal (720p)"
     }
   ],
   "eliminados": [
@@ -19394,12 +18959,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "3ABN Latino (1080p)",
-      "grupo": "Religious",
-      "url": "http://138.59.177.78:9999/play/a0a3/index.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "4Dmas Noticias TV (1080p) [Not 24/7]",
       "grupo": "News",
       "url": "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8",
@@ -19428,18 +18987,6 @@
       "grupo": "Música",
       "url": "https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8",
       "motivo": "Error conexión (502)"
-    },
-    {
-      "nombre": "A&E Latin America Brazil (720p)",
-      "grupo": "🎬 Cine",
-      "url": "http://170.83.16.50/AeE/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "ABC Teleshow (720p)",
-      "grupo": "General",
-      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/abctv/playlist.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Acapulco Shore Pluto TV",
@@ -19487,6 +19034,12 @@
       "nombre": "AE Radio TV",
       "grupo": "Música",
       "url": "https://tls-cl.cdnz.cl/aeradio/live/playlist.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
+      "nombre": "AFN TV",
+      "grupo": "Música",
+      "url": "https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
@@ -19538,6 +19091,12 @@
       "motivo": "Error SSL / Certificado"
     },
     {
+      "nombre": "Alternative",
+      "grupo": "Música",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-62efbb8652f7d73061eec498/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
+      "motivo": "Error conexión (503)"
+    },
+    {
       "nombre": "Altura TV (720p)",
       "grupo": "General",
       "url": "https://live-evg10.tv360.bitel.com.pe/bitel/urbanatv/playlist.m3u8",
@@ -19548,24 +19107,6 @@
       "grupo": "General",
       "url": "https://servilive.com:3199/live/amazoniatvlive.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "AMAZONICA TV  H3",
-      "grupo": "Otros",
-      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "AMC Latin America (1080p)",
-      "grupo": "🎬 Cine",
-      "url": "http://15.204.246.24:8080/AMCHD/index.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "AMC Latin America Brazil (720p)",
-      "grupo": "🎬 Cine",
-      "url": "http://170.83.49.66:8083/AMCHD/index.m3u8",
-      "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
       "nombre": "AMC OP",
@@ -19664,18 +19205,6 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "ATV (Peru) (1080p)",
-      "grupo": "General",
-      "url": "http://190.93.224.42/ATV/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "ATV+ (1080p)",
-      "grupo": "News",
-      "url": "http://190.93.224.42/ATV-PLUS/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
       "nombre": "Audaz TV (432p) [Not 24/7]",
       "grupo": "Religious",
       "url": "https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8",
@@ -19704,12 +19233,6 @@
       "grupo": "Sports",
       "url": "https://mgv-awapa.akamaized.net/hls/live/2104282/MGV_CHANNEL15/master.m3u8",
       "motivo": "Error conexión (400)"
-    },
-    {
-      "nombre": "AXN CEE Romania",
-      "grupo": "🎬 Cine",
-      "url": "https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "AyM Sports (1080p)",
@@ -19835,13 +19358,7 @@
       "nombre": "Bailen TV (720p) [Not 24/7]",
       "grupo": "General",
       "url": "http://cpd.bailen.tv:8080/Playlist_CANAL_24H/playlist.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "BAMOS TV (1080p) [Not 24/7]",
-      "grupo": "Religious",
-      "url": "https://video2.getstreamhosting.com:19360/8092/8092.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Barinas TV (720p) [Not 24/7]",
@@ -20000,12 +19517,6 @@
       "motivo": "Dominio caído / DNS"
     },
     {
-      "nombre": "C.10 EL SALVADOR  H3",
-      "grupo": "Otros",
-      "url": "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "C4 en Alerta",
       "grupo": "Noticias",
       "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/673f7446030a2c0008231bc3/master.m3u8?advertisingId=&appName=web&appVersion=8.1.0&app_name=web&clientDeviceType=0&clientID=16d14d60-f5db-11f1-8000-000d3af5cbea&clientModelNumber=1.0.0&country=MX&deviceDNT=false&deviceId=16d14d60-f5db-11f1-8000-000d3af5cbea&deviceLat=19.3100&deviceLon=-99.1900&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=133.0.0&marketingRegion=VE&serverSideAds=false&sessionID=da7a52da-f5eb-11f1-bb71-9645927a7efa&sid=da7a52da-f5eb-11f1-bb71-9645927a7efa&userId=&jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjFmMjNjODAxLTQzNGMtNDYyMS1hYzc2LTlmMjU1YjkxZWY5MiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJkYTdhNTJkYS1mNWViLTExZjEtYmI3MS05NjQ1OTI3YTdlZmEiLCJjbGllbnRJUCI6IjIwMC42OC4xMjguODMiLCJjaXR5IjoiTWV4aWNvIENpdHkiLCJwb3N0YWxDb2RlIjoiMDQ1MzAiLCJjb3VudHJ5IjoiTVgiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IlZFIiwiZGV2aWNlTGF0IjoxOS4zMDk5OTk0NjU5NDIzODMsImRldmljZUxvbiI6LTk5LjE5MDAwMjQ0MTQwNjI1LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMzMuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI4LjEuMCIsImNsaWVudElEIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTWV4aWNvX0NpdHkiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiZndWY0lEMkNvcHBhIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiIxNmQxNGQ2MC1mNWRiLTExZjEtODAwMC0wMDBkM2FmNWNiZWEiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIxMDQ1IiwiX2Z3XzNQX1VJRCI6IklETDpBbWkxZmJ4eVZHYVc3eDVZUTk4OXp3UUVybUtvbUhuRXkzTjlFWTRUZVZ4SVdjcGd3LWtUanVWSHZEMlg1cVNHY0RVN2d4cGEyVFlnMnk5LThrcVdseU1ZdzNnUzdYMVB4cjV2dkhlQTVmZF94dFBEa0pxRHUzTlBYbEVaTkdzN2E2MVFsR05tODVFaU1sOUczYUEzM2RqNXZtZWowb1ZnN2R1THRZRFp1ZkhvUmtDcmJ4UHNTQnE4ZzV6ZVI4Mkg1TVdLWnBmS3VqMUNjS1FHUU9Jd3JrYU5vY1ItYWJQZk5WR3lLdFZ3ckJQRlkxWWMzbEZFVlkyRkJvUHBLYmhRdThTUWhsQ3pPdllDQjJ1TEFBaVhkVUU0cVo2TlljUTJrZmh3U0ViYkE0Y0MyY2pIQkVpS1dRYTkwTE5DbFdPQWdtRTM1OWthUjNCek1ISzF5ZUdJWTJTSnh0c1FKMXNBMGFON2ZLMThHUSIsImZtc19ydWxlaWQiOiIxMDAyMCwxMDAyMSwxMDAyMywxMDAwMCwxMDAwOSwxMDAxMywxMDAxNSwxMDAyMiwxMDAxNCwxMDAxNiJ9fSwiZHJtIjp7Im5hbWUiOiJ3aWRldmluZSIsImxldmVsIjoiTDMifSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5NzA1Mjg3NTY3NiwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlZFOk1UWmtNVFJrTmpBdFpqVmtZaTB4TVdZeExUZ3dNREF0TURBd1pETmhaalZqWW1WaCIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTcxMzkyNzUsImlhdCI6MTc5NzA1Mjg3NSwianRpIjoiZWU4OWFiMTItNmRiNS00NmU4LTlhY2QtODUyOWJlNTZhZDU5In0.DjfTq_ViU8_AjmKiMAxjn09W1CF5PcsM_poeRyzyEW8&quality=720p&deviceMake=chrome&deviceType=web&deviceModel=web&deviceVersion=133.0.0&architecture=x86_64&buildVersion=1.0.0&includeExtendedEvents=true&masterJWTPassthrough=true",
@@ -20015,12 +19526,6 @@
       "nombre": "Cajamarca TV (720p)",
       "grupo": "General",
       "url": "https://live-evg8.tv360.bitel.com.pe/bitel/cajamarcatvSRT/playlist.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "Caldera Vision (720p)",
-      "grupo": "General",
-      "url": "https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
@@ -20045,7 +19550,7 @@
       "nombre": "Canal 10 Cancun (720p) [Not 24/7]",
       "grupo": "Undefined",
       "url": "http://stream2.dynalias.com:1935/live/tvlive1/playlist.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Canal 10 Cordoba",
@@ -20057,6 +19562,12 @@
       "nombre": "Canal 10 Empordà",
       "grupo": "General",
       "url": "https://ventdelnord.tv:8080/escala/directe.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
+      "nombre": "Canal 100 Chinique (1080p)",
+      "grupo": "Undefined",
+      "url": "https://183.giatvcdn.com/giatv/giatv-chinique100tvenvivo/chinique100tvenvivo/playlist.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
@@ -20100,6 +19611,12 @@
       "grupo": "Otros",
       "url": "https://genexservicios.com:19360/canal13jujuy/canal13jujuy.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Canal 13 La Rioja (480p)",
+      "grupo": "Undefined",
+      "url": "http://arcast.net:1935/mp/mp/playlist.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Canal 13 Michoacan (720p) [Not 24/7]",
@@ -20198,18 +19715,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Canal 3 Formosa",
-      "grupo": "Undefined",
-      "url": "https://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "CANAL 3 FORMOSA  H3",
-      "grupo": "Otros",
-      "url": "https://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8?PlaylistM3UCL",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
       "nombre": "Canal 3 KMK TV (720p)",
       "grupo": "Music",
       "url": "https://live20.bozztv.com/giatv/giatv-KMKTV/KMKTV/chunks.m3u8",
@@ -20226,18 +19731,6 @@
       "grupo": "General",
       "url": "https://s.emisoras.tv:8081/stocanal32hn/playlist.m3u8",
       "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "CANAL 34 SAN JUAN  H3",
-      "grupo": "Otros",
-      "url": "https://streamyes.alsolnet.com/canal34hd/live/playlist.m3u8?PlaylistM3UCL",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Canal 4 Teleaire",
-      "grupo": "General",
-      "url": "https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Canal 4 Tenerife",
@@ -20321,7 +19814,7 @@
       "nombre": "Canal 6 Viento Recio",
       "grupo": "Religious",
       "url": "https://stmvideo6.livecastv.com/vientorecio/vientorecio/playlist.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Canal 65 (1080p) [Not 24/7]",
@@ -20334,12 +19827,6 @@
       "grupo": "General",
       "url": "https://cdn.amixtv.com/c7boaco/index.m3u8",
       "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "Canal 7 TeleValencia (576p)",
-      "grupo": "General",
-      "url": "https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Canal 70 (1080p)",
@@ -20370,6 +19857,12 @@
       "grupo": "Undefined",
       "url": "https://tv.streamcasthd.com:3249/live/canal9riocuartolive.m3u8",
       "motivo": "Error conexión (500)"
+    },
+    {
+      "nombre": "Canal C del Zulia (1080p)",
+      "grupo": "General",
+      "url": "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8",
+      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "Canal Calima TV (720p)",
@@ -20570,12 +20063,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "CHILOE RED  H3",
-      "grupo": "Otros",
-      "url": "https://v2.tustreaming.cl/chiloered/index.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "Cholusat Sur 36 (214p) [Not 24/7]",
       "grupo": "News",
       "url": "http://audiotvserver.net:1935/livemedia/cholusat/playlist.m3u8",
@@ -20597,7 +20084,7 @@
       "nombre": "Cine Familiar (1080p)",
       "grupo": "Movies",
       "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Cine Friki Latino",
@@ -20609,13 +20096,19 @@
       "nombre": "Cine Hispano (1080p)",
       "grupo": "Movies",
       "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Cine Premium (1080p)",
       "grupo": "Movies",
       "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinepremium.stream/playlist.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "cine_canales.m3u",
+      "grupo": "General",
+      "url": "https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/cine_canales.m3u",
+      "motivo": "Error conexión (503)"
     },
     {
       "nombre": "Cinecanal",
@@ -20652,6 +20145,12 @@
       "grupo": "Películas",
       "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/699f405a0c8827936bd287bf/master.m3u8?advertisingId=&appName=web&appVersion=8.1.0&app_name=web&clientDeviceType=0&clientID=16d14d60-f5db-11f1-8000-000d3af5cbea&clientModelNumber=1.0.0&country=MX&deviceDNT=false&deviceId=16d14d60-f5db-11f1-8000-000d3af5cbea&deviceLat=19.3100&deviceLon=-99.1900&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=133.0.0&marketingRegion=VE&serverSideAds=false&sessionID=da7a52da-f5eb-11f1-bb71-9645927a7efa&sid=da7a52da-f5eb-11f1-bb71-9645927a7efa&userId=&jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjFmMjNjODAxLTQzNGMtNDYyMS1hYzc2LTlmMjU1YjkxZWY5MiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJkYTdhNTJkYS1mNWViLTExZjEtYmI3MS05NjQ1OTI3YTdlZmEiLCJjbGllbnRJUCI6IjIwMC42OC4xMjguODMiLCJjaXR5IjoiTWV4aWNvIENpdHkiLCJwb3N0YWxDb2RlIjoiMDQ1MzAiLCJjb3VudHJ5IjoiTVgiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IlZFIiwiZGV2aWNlTGF0IjoxOS4zMDk5OTk0NjU5NDIzODMsImRldmljZUxvbiI6LTk5LjE5MDAwMjQ0MTQwNjI1LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMzMuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI4LjEuMCIsImNsaWVudElEIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTWV4aWNvX0NpdHkiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiZndWY0lEMkNvcHBhIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiIxNmQxNGQ2MC1mNWRiLTExZjEtODAwMC0wMDBkM2FmNWNiZWEiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIxMDQ1IiwiX2Z3XzNQX1VJRCI6IklETDpBbWkxZmJ4eVZHYVc3eDVZUTk4OXp3UUVybUtvbUhuRXkzTjlFWTRUZVZ4SVdjcGd3LWtUanVWSHZEMlg1cVNHY0RVN2d4cGEyVFlnMnk5LThrcVdseU1ZdzNnUzdYMVB4cjV2dkhlQTVmZF94dFBEa0pxRHUzTlBYbEVaTkdzN2E2MVFsR05tODVFaU1sOUczYUEzM2RqNXZtZWowb1ZnN2R1THRZRFp1ZkhvUmtDcmJ4UHNTQnE4ZzV6ZVI4Mkg1TVdLWnBmS3VqMUNjS1FHUU9Jd3JrYU5vY1ItYWJQZk5WR3lLdFZ3ckJQRlkxWWMzbEZFVlkyRkJvUHBLYmhRdThTUWhsQ3pPdllDQjJ1TEFBaVhkVUU0cVo2TlljUTJrZmh3U0ViYkE0Y0MyY2pIQkVpS1dRYTkwTE5DbFdPQWdtRTM1OWthUjNCek1ISzF5ZUdJWTJTSnh0c1FKMXNBMGFON2ZLMThHUSIsImZtc19ydWxlaWQiOiIxMDAyMCwxMDAyMSwxMDAyMywxMDAwMCwxMDAwOSwxMDAxMywxMDAxNSwxMDAyMiwxMDAxNCwxMDAxNiJ9fSwiZHJtIjp7Im5hbWUiOiJ3aWRldmluZSIsImxldmVsIjoiTDMifSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5NzA1Mjg3NTY3NiwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlZFOk1UWmtNVFJrTmpBdFpqVmtZaTB4TVdZeExUZ3dNREF0TURBd1pETmhaalZqWW1WaCIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTcxMzkyNzUsImlhdCI6MTc5NzA1Mjg3NSwianRpIjoiZWU4OWFiMTItNmRiNS00NmU4LTlhY2QtODUyOWJlNTZhZDU5In0.DjfTq_ViU8_AjmKiMAxjn09W1CF5PcsM_poeRyzyEW8&quality=720p&deviceMake=chrome&deviceType=web&deviceModel=web&deviceVersion=133.0.0&architecture=x86_64&buildVersion=1.0.0&includeExtendedEvents=true&masterJWTPassthrough=true",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Citrico TV (480p) [Not 24/7]",
+      "grupo": "News",
+      "url": "https://edge.essastream.com/citricotv/playlist.m3u8",
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Ciudad Magica (720p)",
@@ -20700,12 +20199,6 @@
       "grupo": "General",
       "url": "https://live20.bozztv.com/akamaissh101/ssh101/cncvalledupar1/playlist.m3u8",
       "motivo": "Error SSL / Certificado"
-    },
-    {
-      "nombre": "CNN International Latin America (1080p)",
-      "grupo": "News",
-      "url": "http://168.228.44.241:9997/play/a073/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "COLIMDO TV  H3",
@@ -20822,6 +20315,12 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "CTT Canal 49 (1080p) [Not 24/7]",
+      "grupo": "General",
+      "url": "https://cdnfox.hostlagarto.com/cct49/index.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "Cuando los Ángeles Caen",
       "grupo": "Novelas",
       "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/699769fa19ac123965833fd3/master.m3u8?advertisingId=&appName=web&appVersion=8.1.0&app_name=web&clientDeviceType=0&clientID=16d14d60-f5db-11f1-8000-000d3af5cbea&clientModelNumber=1.0.0&country=MX&deviceDNT=false&deviceId=16d14d60-f5db-11f1-8000-000d3af5cbea&deviceLat=19.3100&deviceLon=-99.1900&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=133.0.0&marketingRegion=VE&serverSideAds=false&sessionID=da7a52da-f5eb-11f1-bb71-9645927a7efa&sid=da7a52da-f5eb-11f1-bb71-9645927a7efa&userId=&jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjFmMjNjODAxLTQzNGMtNDYyMS1hYzc2LTlmMjU1YjkxZWY5MiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJkYTdhNTJkYS1mNWViLTExZjEtYmI3MS05NjQ1OTI3YTdlZmEiLCJjbGllbnRJUCI6IjIwMC42OC4xMjguODMiLCJjaXR5IjoiTWV4aWNvIENpdHkiLCJwb3N0YWxDb2RlIjoiMDQ1MzAiLCJjb3VudHJ5IjoiTVgiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IlZFIiwiZGV2aWNlTGF0IjoxOS4zMDk5OTk0NjU5NDIzODMsImRldmljZUxvbiI6LTk5LjE5MDAwMjQ0MTQwNjI1LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMzMuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI4LjEuMCIsImNsaWVudElEIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTWV4aWNvX0NpdHkiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiZndWY0lEMkNvcHBhIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiIxNmQxNGQ2MC1mNWRiLTExZjEtODAwMC0wMDBkM2FmNWNiZWEiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIxMDQ1IiwiX2Z3XzNQX1VJRCI6IklETDpBbWkxZmJ4eVZHYVc3eDVZUTk4OXp3UUVybUtvbUhuRXkzTjlFWTRUZVZ4SVdjcGd3LWtUanVWSHZEMlg1cVNHY0RVN2d4cGEyVFlnMnk5LThrcVdseU1ZdzNnUzdYMVB4cjV2dkhlQTVmZF94dFBEa0pxRHUzTlBYbEVaTkdzN2E2MVFsR05tODVFaU1sOUczYUEzM2RqNXZtZWowb1ZnN2R1THRZRFp1ZkhvUmtDcmJ4UHNTQnE4ZzV6ZVI4Mkg1TVdLWnBmS3VqMUNjS1FHUU9Jd3JrYU5vY1ItYWJQZk5WR3lLdFZ3ckJQRlkxWWMzbEZFVlkyRkJvUHBLYmhRdThTUWhsQ3pPdllDQjJ1TEFBaVhkVUU0cVo2TlljUTJrZmh3U0ViYkE0Y0MyY2pIQkVpS1dRYTkwTE5DbFdPQWdtRTM1OWthUjNCek1ISzF5ZUdJWTJTSnh0c1FKMXNBMGFON2ZLMThHUSIsImZtc19ydWxlaWQiOiIxMDAyMCwxMDAyMSwxMDAyMywxMDAwMCwxMDAwOSwxMDAxMywxMDAxNSwxMDAyMiwxMDAxNCwxMDAxNiJ9fSwiZHJtIjp7Im5hbWUiOiJ3aWRldmluZSIsImxldmVsIjoiTDMifSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5NzA1Mjg3NTY3NiwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlZFOk1UWmtNVFJrTmpBdFpqVmtZaTB4TVdZeExUZ3dNREF0TURBd1pETmhaalZqWW1WaCIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTcxMzkyNzUsImlhdCI6MTc5NzA1Mjg3NSwianRpIjoiZWU4OWFiMTItNmRiNS00NmU4LTlhY2QtODUyOWJlNTZhZDU5In0.DjfTq_ViU8_AjmKiMAxjn09W1CF5PcsM_poeRyzyEW8&quality=720p&deviceMake=chrome&deviceType=web&deviceModel=web&deviceVersion=133.0.0&architecture=x86_64&buildVersion=1.0.0&includeExtendedEvents=true&masterJWTPassthrough=true",
@@ -20880,12 +20379,6 @@
       "grupo": "Anime & Gaming",
       "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/626c2ed933a2890007e91422/master.m3u8?advertisingId=&appName=web&appVersion=8.1.0&app_name=web&clientDeviceType=0&clientID=16d14d60-f5db-11f1-8000-000d3af5cbea&clientModelNumber=1.0.0&country=MX&deviceDNT=false&deviceId=16d14d60-f5db-11f1-8000-000d3af5cbea&deviceLat=19.3100&deviceLon=-99.1900&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=133.0.0&marketingRegion=VE&serverSideAds=false&sessionID=da7a52da-f5eb-11f1-bb71-9645927a7efa&sid=da7a52da-f5eb-11f1-bb71-9645927a7efa&userId=&jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjFmMjNjODAxLTQzNGMtNDYyMS1hYzc2LTlmMjU1YjkxZWY5MiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJkYTdhNTJkYS1mNWViLTExZjEtYmI3MS05NjQ1OTI3YTdlZmEiLCJjbGllbnRJUCI6IjIwMC42OC4xMjguODMiLCJjaXR5IjoiTWV4aWNvIENpdHkiLCJwb3N0YWxDb2RlIjoiMDQ1MzAiLCJjb3VudHJ5IjoiTVgiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IlZFIiwiZGV2aWNlTGF0IjoxOS4zMDk5OTk0NjU5NDIzODMsImRldmljZUxvbiI6LTk5LjE5MDAwMjQ0MTQwNjI1LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMzMuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI4LjEuMCIsImNsaWVudElEIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTWV4aWNvX0NpdHkiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiZndWY0lEMkNvcHBhIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiIxNmQxNGQ2MC1mNWRiLTExZjEtODAwMC0wMDBkM2FmNWNiZWEiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIxMDQ1IiwiX2Z3XzNQX1VJRCI6IklETDpBbWkxZmJ4eVZHYVc3eDVZUTk4OXp3UUVybUtvbUhuRXkzTjlFWTRUZVZ4SVdjcGd3LWtUanVWSHZEMlg1cVNHY0RVN2d4cGEyVFlnMnk5LThrcVdseU1ZdzNnUzdYMVB4cjV2dkhlQTVmZF94dFBEa0pxRHUzTlBYbEVaTkdzN2E2MVFsR05tODVFaU1sOUczYUEzM2RqNXZtZWowb1ZnN2R1THRZRFp1ZkhvUmtDcmJ4UHNTQnE4ZzV6ZVI4Mkg1TVdLWnBmS3VqMUNjS1FHUU9Jd3JrYU5vY1ItYWJQZk5WR3lLdFZ3ckJQRlkxWWMzbEZFVlkyRkJvUHBLYmhRdThTUWhsQ3pPdllDQjJ1TEFBaVhkVUU0cVo2TlljUTJrZmh3U0ViYkE0Y0MyY2pIQkVpS1dRYTkwTE5DbFdPQWdtRTM1OWthUjNCek1ISzF5ZUdJWTJTSnh0c1FKMXNBMGFON2ZLMThHUSIsImZtc19ydWxlaWQiOiIxMDAyMCwxMDAyMSwxMDAyMywxMDAwMCwxMDAwOSwxMDAxMywxMDAxNSwxMDAyMiwxMDAxNCwxMDAxNiJ9fSwiZHJtIjp7Im5hbWUiOiJ3aWRldmluZSIsImxldmVsIjoiTDMifSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5NzA1Mjg3NTY3NiwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlZFOk1UWmtNVFJrTmpBdFpqVmtZaTB4TVdZeExUZ3dNREF0TURBd1pETmhaalZqWW1WaCIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTcxMzkyNzUsImlhdCI6MTc5NzA1Mjg3NSwianRpIjoiZWU4OWFiMTItNmRiNS00NmU4LTlhY2QtODUyOWJlNTZhZDU5In0.DjfTq_ViU8_AjmKiMAxjn09W1CF5PcsM_poeRyzyEW8&quality=720p&deviceMake=chrome&deviceType=web&deviceModel=web&deviceVersion=133.0.0&architecture=x86_64&buildVersion=1.0.0&includeExtendedEvents=true&masterJWTPassthrough=true",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "DECIMA TV  H3",
-      "grupo": "Otros",
-      "url": "https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Desafío Super Humanos",
@@ -20948,12 +20441,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Disney Jr. Latin America South (1080p)",
-      "grupo": "Animation;Kids",
-      "url": "http://45.185.163.75:8000/play/a016/index.m3u8",
-      "motivo": "Conexión interrumpida por el servidor"
-    },
-    {
       "nombre": "Disney Jr. Latin America South HD (1080p)",
       "grupo": "Animation;Kids",
       "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/disney_jr.stream/playlist.m3u8",
@@ -21000,6 +20487,12 @@
       "grupo": "Sports",
       "url": "http://38.187.7.252:8000/play/a03d/index.m3u8",
       "motivo": "Conexión rechazada (Servidor apagado)"
+    },
+    {
+      "nombre": "DSports Uruguay Premium (1080p)",
+      "grupo": "Sports",
+      "url": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Duende Tv (720p) [Not 24/7]",
@@ -21194,6 +20687,12 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "EnerGeek Radio (720p) [Geo-blocked]",
+      "grupo": "Music",
+      "url": "https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=IPTVgh26",
+      "motivo": "Error SSL / Certificado"
+    },
+    {
       "nombre": "Enlace Juvenil (720p)",
       "grupo": "Religious",
       "url": "https://livecdnusa.enlace.plus/ejtv/smil:ejtv-hd.smil/playlist.m3u8",
@@ -21338,12 +20837,6 @@
       "motivo": "No encontrado (404)"
     },
     {
-      "nombre": "Exitosa TV (1080p)",
-      "grupo": "News",
-      "url": "http://190.93.224.42/EXITOSA/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
       "nombre": "Expresion TV (1080p)",
       "grupo": "Religious",
       "url": "https://ssh101.bozztv.com/ssh101/expresiongrany/playlist.m3u8",
@@ -21425,7 +20918,7 @@
       "nombre": "Folcloreando TV",
       "grupo": "General",
       "url": "https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Folklore TV (720p)",
@@ -21468,6 +20961,12 @@
       "grupo": "Undefined",
       "url": "https://vivatv.juanjuiserver.com:3349/live/frecuenciaamazonicalive.m3u8",
       "motivo": "Conexión rechazada (Servidor apagado)"
+    },
+    {
+      "nombre": "Frecuencia Musical Tv",
+      "grupo": "Cine y Series",
+      "url": "https://s2.tvdatta.com:3307/live/fmtvmatrizlive.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "FreeTV Accion Tubi",
@@ -21566,12 +21065,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "FX Latin America South (720p)",
-      "grupo": "🎬 Cine",
-      "url": "http://72.1.184.5:8089/play/a05i/index.m3u8",
-      "motivo": "Conexión rechazada (Servidor apagado)"
-    },
-    {
       "nombre": "Galactica TV",
       "grupo": "Music",
       "url": "https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8",
@@ -21656,12 +21149,6 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "Golden Edge (1080p)",
-      "grupo": "🎬 Cine",
-      "url": "http://38.19.41.46:8081/GOLDENEDGE/index.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "Golden Premier (1080p)",
       "grupo": "Movies",
       "url": "http://200.57.28.141:8540/play/a0ln",
@@ -21684,6 +21171,12 @@
       "grupo": "Entertainment",
       "url": "https://cdn.streamhispanatv.net:3126/live/genesistvlive.m3u8",
       "motivo": "Conexión rechazada (Servidor apagado)"
+    },
+    {
+      "nombre": "Guayape TV",
+      "grupo": "General",
+      "url": "https://tv.bitstreaming.net:8443/live/guayapetv.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Hamaika Telebista (1080p)",
@@ -21902,6 +21395,12 @@
       "motivo": "No encontrado (404)"
     },
     {
+      "nombre": "IVC Panregional (1080p)",
+      "grupo": "General",
+      "url": "http://186.33.57.100:8000/play/a25t/index.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "Jacal Canal 5 (720p) [Not 24/7]",
       "grupo": "General",
       "url": "https://stream.oursnetworktv.com/latin/jacaltv/playlist.m3u8",
@@ -21936,12 +21435,6 @@
       "grupo": "Religious",
       "url": "https://mp.panelchs.com:1936/8038/8038/playlist.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "JEMR TV (1080p) [Geo-blocked]",
-      "grupo": "Religious",
-      "url": "https://tv.webmedialive.com/jmrtv/live/playlist.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "JN 19 (720p)",
@@ -22097,7 +21590,7 @@
       "nombre": "La Que Buena Atlanta",
       "grupo": "Music",
       "url": "https://streamyes.alsolnet.com/quebuenaatlanta/live/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "La Rosa de Guadalupe (576p) [Not 24/7]",
@@ -22130,12 +21623,6 @@
       "motivo": "No encontrado (404)"
     },
     {
-      "nombre": "La Vitrola TV",
-      "grupo": "Argentina",
-      "url": "https://stmvideo6.livecastv.com/vitrola4/vitrola4/playlist.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
       "nombre": "Lancelot TV Lanzarote (404p)",
       "grupo": "General",
       "url": "https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8",
@@ -22163,12 +21650,6 @@
       "nombre": "Latina Podcast (720p)",
       "grupo": "General",
       "url": "https://redirector.rudo.video/hls-video/plus226/latina4/latina4.smil/playlist.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "Latina TV (1080p)",
-      "grupo": "General",
-      "url": "https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
@@ -22224,12 +21705,6 @@
       "grupo": "Kids;Religious",
       "url": "https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8",
       "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "Lone Star",
-      "grupo": "Entretenimiento",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6196c9241d310bf925e02616/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
-      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "Loreto TV (720p)",
@@ -22388,12 +21863,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Maxima TV",
-      "grupo": "Entertainment",
-      "url": "https://maximatv.net/hls/stream.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "MaxTV [Not 24/7]",
       "grupo": "Entertainment",
       "url": "https://inliveserver.com:1936/8078/8078/playlist.m3u8",
@@ -22433,6 +21902,12 @@
       "nombre": "Mega TV (Paraguay) (1080p)",
       "grupo": "News",
       "url": "https://www.desde-paraguay.com/mega.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
+      "nombre": "Mega TV Jaen (720p)",
+      "grupo": "General",
+      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/megatv/playlist.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
@@ -23138,6 +22613,12 @@
       "motivo": "No encontrado (404)"
     },
     {
+      "nombre": "Neta tv",
+      "grupo": "Colombia",
+      "url": "https://movil.ejeserver.com/live/nets.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "NEWSMAX",
       "grupo": "Noticias",
       "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6abd4743e1b65dffbc995e44/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
@@ -23288,6 +22769,48 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "Onegai My Melody - T2 E03",
+      "grupo": "Onegai My Melody",
+      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%203%20temporada.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Onegai My Melody - T2 E07",
+      "grupo": "Onegai My Melody",
+      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%207%20temporada.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Onegai My Melody - T2 E12",
+      "grupo": "Onegai My Melody",
+      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/onegai%20my%20melody%20cap%C3%ADtulo%2012%20temporada.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Onegai My Melody - T2 E19",
+      "grupo": "Onegai My Melody",
+      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2019%20temporada.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Onegai My Melody - T2 E22",
+      "grupo": "Onegai My Melody",
+      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2022%20temporada.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Onegai My Melody - T2 E29",
+      "grupo": "Onegai My Melody",
+      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2029%20temporada.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Onegai My Melody - T2 E36",
+      "grupo": "Onegai My Melody",
+      "url": "https://archive.org/download/onegai-my-melody-temporada-2-espanol/Onegai%20my%20melody%20cap%C3%ADtulo%2036%20temporada.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
       "nombre": "Opinionsur (720p)",
       "grupo": "News",
       "url": "https://183.bozztv.com/giatv/giatv-opinionsurc/opinionsurc/playlist.m3u8",
@@ -23351,12 +22874,6 @@
       "nombre": "Pitufo TV",
       "grupo": "Entretenimiento",
       "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-639ba57d3f4612cc150a5723/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
-      "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "Planeta Channel [Not 24/7]",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
@@ -23732,12 +23249,6 @@
       "motivo": "No encontrado (404)"
     },
     {
-      "nombre": "Portuguesa Television (480p) [Not 24/7]",
-      "grupo": "General",
-      "url": "https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "Powder TV",
       "grupo": "Entretenimiento",
       "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-62280162c9f485cc7afe8c46/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
@@ -23850,12 +23361,6 @@
       "grupo": "Religious",
       "url": "https://radiomaria.inovanex.stream/stream.m3u8",
       "motivo": "Dominio caído / DNS"
-    },
-    {
-      "nombre": "Radio Rocafuerte TV (1080p)",
-      "grupo": "Music",
-      "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Radio San Borja TV (1080p)",
@@ -24290,6 +23795,12 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
+      "nombre": "Sol TV (Guatemala) (720p)",
+      "grupo": "General",
+      "url": "https://cdn.streamhispanatv.net:3409/live/soltvlive.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "Somos Entre Rios (360p)",
       "grupo": "Culture;Family;General",
       "url": "https://live20.bozztv.com/akamaissh101/ssh101/somosentrerios/playlist.m3u8",
@@ -24302,16 +23813,16 @@
       "motivo": "No encontrado (404)"
     },
     {
+      "nombre": "Sonovision (614p)",
+      "grupo": "General",
+      "url": "https://tv.miasonovision.ec/sonovision/index.m3u8",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
       "nombre": "Sony Canal Novelas",
       "grupo": "Movies",
       "url": "https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8",
       "motivo": "Error conexión (504)"
-    },
-    {
-      "nombre": "Sony Movies (720p)",
-      "grupo": "🎬 Cine",
-      "url": "http://45.162.64.114/SONY_MOVIES/index.m3u8",
-      "motivo": "Error conexión (400)"
     },
     {
       "nombre": "Sony One Escape Perfecto",
@@ -24324,6 +23835,12 @@
       "grupo": "Competencia",
       "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/6647c02422494d000804b13a/master.m3u8?advertisingId=&appName=web&appVersion=8.1.0&app_name=web&clientDeviceType=0&clientID=16d14d60-f5db-11f1-8000-000d3af5cbea&clientModelNumber=1.0.0&country=MX&deviceDNT=false&deviceId=16d14d60-f5db-11f1-8000-000d3af5cbea&deviceLat=19.3100&deviceLon=-99.1900&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=133.0.0&marketingRegion=VE&serverSideAds=false&sessionID=da7a52da-f5eb-11f1-bb71-9645927a7efa&sid=da7a52da-f5eb-11f1-bb71-9645927a7efa&userId=&jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjFmMjNjODAxLTQzNGMtNDYyMS1hYzc2LTlmMjU1YjkxZWY5MiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJkYTdhNTJkYS1mNWViLTExZjEtYmI3MS05NjQ1OTI3YTdlZmEiLCJjbGllbnRJUCI6IjIwMC42OC4xMjguODMiLCJjaXR5IjoiTWV4aWNvIENpdHkiLCJwb3N0YWxDb2RlIjoiMDQ1MzAiLCJjb3VudHJ5IjoiTVgiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IlZFIiwiZGV2aWNlTGF0IjoxOS4zMDk5OTk0NjU5NDIzODMsImRldmljZUxvbiI6LTk5LjE5MDAwMjQ0MTQwNjI1LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMzMuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI4LjEuMCIsImNsaWVudElEIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTWV4aWNvX0NpdHkiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiZndWY0lEMkNvcHBhIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiIxNmQxNGQ2MC1mNWRiLTExZjEtODAwMC0wMDBkM2FmNWNiZWEiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIxMDQ1IiwiX2Z3XzNQX1VJRCI6IklETDpBbWkxZmJ4eVZHYVc3eDVZUTk4OXp3UUVybUtvbUhuRXkzTjlFWTRUZVZ4SVdjcGd3LWtUanVWSHZEMlg1cVNHY0RVN2d4cGEyVFlnMnk5LThrcVdseU1ZdzNnUzdYMVB4cjV2dkhlQTVmZF94dFBEa0pxRHUzTlBYbEVaTkdzN2E2MVFsR05tODVFaU1sOUczYUEzM2RqNXZtZWowb1ZnN2R1THRZRFp1ZkhvUmtDcmJ4UHNTQnE4ZzV6ZVI4Mkg1TVdLWnBmS3VqMUNjS1FHUU9Jd3JrYU5vY1ItYWJQZk5WR3lLdFZ3ckJQRlkxWWMzbEZFVlkyRkJvUHBLYmhRdThTUWhsQ3pPdllDQjJ1TEFBaVhkVUU0cVo2TlljUTJrZmh3U0ViYkE0Y0MyY2pIQkVpS1dRYTkwTE5DbFdPQWdtRTM1OWthUjNCek1ISzF5ZUdJWTJTSnh0c1FKMXNBMGFON2ZLMThHUSIsImZtc19ydWxlaWQiOiIxMDAyMCwxMDAyMSwxMDAyMywxMDAwMCwxMDAwOSwxMDAxMywxMDAxNSwxMDAyMiwxMDAxNCwxMDAxNiJ9fSwiZHJtIjp7Im5hbWUiOiJ3aWRldmluZSIsImxldmVsIjoiTDMifSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5NzA1Mjg3NTY3NiwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlZFOk1UWmtNVFJrTmpBdFpqVmtZaTB4TVdZeExUZ3dNREF0TURBd1pETmhaalZqWW1WaCIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTcxMzkyNzUsImlhdCI6MTc5NzA1Mjg3NSwianRpIjoiZWU4OWFiMTItNmRiNS00NmU4LTlhY2QtODUyOWJlNTZhZDU5In0.DjfTq_ViU8_AjmKiMAxjn09W1CF5PcsM_poeRyzyEW8&quality=720p&deviceMake=chrome&deviceType=web&deviceModel=web&deviceVersion=133.0.0&architecture=x86_64&buildVersion=1.0.0&includeExtendedEvents=true&masterJWTPassthrough=true",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Soona TV",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "South Park: Colección Cartman",
@@ -24371,12 +23888,6 @@
       "nombre": "Star Channel",
       "grupo": "Entretenimiento",
       "url": "https://cablered.iptvperu.tv:1936/cablered/starchannel_new/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Star Channel (Colombia) (1080p)",
-      "grupo": "🎬 Cine",
-      "url": "http://190.61.47.54:8000/play/a035/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
@@ -24482,9 +23993,9 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "TDT Multimedia (720p)",
+      "nombre": "TDI Colombia (1080p)",
       "grupo": "General",
-      "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
+      "url": "https://live.amelbatv.co:81/tdicolombiatv/index.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
@@ -24510,6 +24021,12 @@
       "grupo": "Culture",
       "url": "https://liveingesta118.cdnmedia.tv/teleamigatvlive/smil:dvrlive.smil/playlist.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Tele Poder TV (720p) [Not 24/7]",
+      "grupo": "General",
+      "url": "https://cdn.telepoder.online:3229/dash/stream.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Tele Saltillo",
@@ -24662,22 +24179,10 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "Telemedios Canal 8 (720p) [Not 24/7]",
-      "grupo": "General",
-      "url": "https://canalesdominicanos.live/s.php?c=008&f=stream.m3u8",
-      "motivo": "Error conexión (502)"
-    },
-    {
       "nombre": "Telemicro (1080p)",
       "grupo": "General",
       "url": "https://live2.telemicro.com.do/abr/live/ref-a-live-telemicrocast-1080p/playlist_dvr.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Telemotril (1080p)",
-      "grupo": "Undefined",
-      "url": "https://video.telemotril.com/telemotril-channel-1/index.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Telenord (Argentina) (1080p) [Not 24/7]",
@@ -24734,6 +24239,12 @@
       "motivo": "Dominio caído / DNS"
     },
     {
+      "nombre": "Telesystem TV (720p)",
+      "grupo": "General",
+      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "Teleuniverso (480p) [Not 24/7]",
       "grupo": "General",
       "url": "https://canalesdominicanos.live/s.php?c=029&f=stream.m3u8",
@@ -24756,12 +24267,6 @@
       "grupo": "General",
       "url": "https://emision.arpamedia.es:4343/hls/tvsanvicenteweb.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Telpin TV Canal 2 HD (1080p)",
-      "grupo": "Undefined",
-      "url": "https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8",
-      "motivo": "Error de conexión genérico"
     },
     {
       "nombre": "TEN Canal 10 (720p) [Not 24/7]",
@@ -24788,12 +24293,6 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "The Carol Burnett Show",
-      "grupo": "Entretenimiento",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-60d4edd6b2fdec002c141125/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
-      "motivo": "Error conexión (429)"
-    },
-    {
       "nombre": "The King of Queens",
       "grupo": "Comedia",
       "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/6aa2faa150694e8e54750880/master.m3u8?advertisingId=&appName=web&appVersion=8.1.0&app_name=web&clientDeviceType=0&clientID=16d14d60-f5db-11f1-8000-000d3af5cbea&clientModelNumber=1.0.0&country=MX&deviceDNT=false&deviceId=16d14d60-f5db-11f1-8000-000d3af5cbea&deviceLat=19.3100&deviceLon=-99.1900&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=133.0.0&marketingRegion=VE&serverSideAds=false&sessionID=da7a52da-f5eb-11f1-bb71-9645927a7efa&sid=da7a52da-f5eb-11f1-bb71-9645927a7efa&userId=&jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjFmMjNjODAxLTQzNGMtNDYyMS1hYzc2LTlmMjU1YjkxZWY5MiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJkYTdhNTJkYS1mNWViLTExZjEtYmI3MS05NjQ1OTI3YTdlZmEiLCJjbGllbnRJUCI6IjIwMC42OC4xMjguODMiLCJjaXR5IjoiTWV4aWNvIENpdHkiLCJwb3N0YWxDb2RlIjoiMDQ1MzAiLCJjb3VudHJ5IjoiTVgiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IlZFIiwiZGV2aWNlTGF0IjoxOS4zMDk5OTk0NjU5NDIzODMsImRldmljZUxvbiI6LTk5LjE5MDAwMjQ0MTQwNjI1LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMzMuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI4LjEuMCIsImNsaWVudElEIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTWV4aWNvX0NpdHkiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiZndWY0lEMkNvcHBhIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiIxNmQxNGQ2MC1mNWRiLTExZjEtODAwMC0wMDBkM2FmNWNiZWEiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIxMDQ1IiwiX2Z3XzNQX1VJRCI6IklETDpBbWkxZmJ4eVZHYVc3eDVZUTk4OXp3UUVybUtvbUhuRXkzTjlFWTRUZVZ4SVdjcGd3LWtUanVWSHZEMlg1cVNHY0RVN2d4cGEyVFlnMnk5LThrcVdseU1ZdzNnUzdYMVB4cjV2dkhlQTVmZF94dFBEa0pxRHUzTlBYbEVaTkdzN2E2MVFsR05tODVFaU1sOUczYUEzM2RqNXZtZWowb1ZnN2R1THRZRFp1ZkhvUmtDcmJ4UHNTQnE4ZzV6ZVI4Mkg1TVdLWnBmS3VqMUNjS1FHUU9Jd3JrYU5vY1ItYWJQZk5WR3lLdFZ3ckJQRlkxWWMzbEZFVlkyRkJvUHBLYmhRdThTUWhsQ3pPdllDQjJ1TEFBaVhkVUU0cVo2TlljUTJrZmh3U0ViYkE0Y0MyY2pIQkVpS1dRYTkwTE5DbFdPQWdtRTM1OWthUjNCek1ISzF5ZUdJWTJTSnh0c1FKMXNBMGFON2ZLMThHUSIsImZtc19ydWxlaWQiOiIxMDAyMCwxMDAyMSwxMDAyMywxMDAwMCwxMDAwOSwxMDAxMywxMDAxNSwxMDAyMiwxMDAxNCwxMDAxNiJ9fSwiZHJtIjp7Im5hbWUiOiJ3aWRldmluZSIsImxldmVsIjoiTDMifSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5NzA1Mjg3NTY3NiwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlZFOk1UWmtNVFJrTmpBdFpqVmtZaTB4TVdZeExUZ3dNREF0TURBd1pETmhaalZqWW1WaCIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTcxMzkyNzUsImlhdCI6MTc5NzA1Mjg3NSwianRpIjoiZWU4OWFiMTItNmRiNS00NmU4LTlhY2QtODUyOWJlNTZhZDU5In0.DjfTq_ViU8_AjmKiMAxjn09W1CF5PcsM_poeRyzyEW8&quality=720p&deviceMake=chrome&deviceType=web&deviceModel=web&deviceVersion=133.0.0&architecture=x86_64&buildVersion=1.0.0&includeExtendedEvents=true&masterJWTPassthrough=true",
@@ -24816,12 +24315,6 @@
       "grupo": "Series",
       "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/678aa0b3680721c77c5035dd/master.m3u8?advertisingId=&appName=web&appVersion=8.1.0&app_name=web&clientDeviceType=0&clientID=16d14d60-f5db-11f1-8000-000d3af5cbea&clientModelNumber=1.0.0&country=MX&deviceDNT=false&deviceId=16d14d60-f5db-11f1-8000-000d3af5cbea&deviceLat=19.3100&deviceLon=-99.1900&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=133.0.0&marketingRegion=VE&serverSideAds=false&sessionID=da7a52da-f5eb-11f1-bb71-9645927a7efa&sid=da7a52da-f5eb-11f1-bb71-9645927a7efa&userId=&jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjFmMjNjODAxLTQzNGMtNDYyMS1hYzc2LTlmMjU1YjkxZWY5MiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJkYTdhNTJkYS1mNWViLTExZjEtYmI3MS05NjQ1OTI3YTdlZmEiLCJjbGllbnRJUCI6IjIwMC42OC4xMjguODMiLCJjaXR5IjoiTWV4aWNvIENpdHkiLCJwb3N0YWxDb2RlIjoiMDQ1MzAiLCJjb3VudHJ5IjoiTVgiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IlZFIiwiZGV2aWNlTGF0IjoxOS4zMDk5OTk0NjU5NDIzODMsImRldmljZUxvbiI6LTk5LjE5MDAwMjQ0MTQwNjI1LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMzMuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI4LjEuMCIsImNsaWVudElEIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTWV4aWNvX0NpdHkiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiZndWY0lEMkNvcHBhIjoiMTZkMTRkNjAtZjVkYi0xMWYxLTgwMDAtMDAwZDNhZjVjYmVhIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiIxNmQxNGQ2MC1mNWRiLTExZjEtODAwMC0wMDBkM2FmNWNiZWEiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIxMDQ1IiwiX2Z3XzNQX1VJRCI6IklETDpBbWkxZmJ4eVZHYVc3eDVZUTk4OXp3UUVybUtvbUhuRXkzTjlFWTRUZVZ4SVdjcGd3LWtUanVWSHZEMlg1cVNHY0RVN2d4cGEyVFlnMnk5LThrcVdseU1ZdzNnUzdYMVB4cjV2dkhlQTVmZF94dFBEa0pxRHUzTlBYbEVaTkdzN2E2MVFsR05tODVFaU1sOUczYUEzM2RqNXZtZWowb1ZnN2R1THRZRFp1ZkhvUmtDcmJ4UHNTQnE4ZzV6ZVI4Mkg1TVdLWnBmS3VqMUNjS1FHUU9Jd3JrYU5vY1ItYWJQZk5WR3lLdFZ3ckJQRlkxWWMzbEZFVlkyRkJvUHBLYmhRdThTUWhsQ3pPdllDQjJ1TEFBaVhkVUU0cVo2TlljUTJrZmh3U0ViYkE0Y0MyY2pIQkVpS1dRYTkwTE5DbFdPQWdtRTM1OWthUjNCek1ISzF5ZUdJWTJTSnh0c1FKMXNBMGFON2ZLMThHUSIsImZtc19ydWxlaWQiOiIxMDAyMCwxMDAyMSwxMDAyMywxMDAwMCwxMDAwOSwxMDAxMywxMDAxNSwxMDAyMiwxMDAxNCwxMDAxNiJ9fSwiZHJtIjp7Im5hbWUiOiJ3aWRldmluZSIsImxldmVsIjoiTDMifSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5NzA1Mjg3NTY3NiwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlZFOk1UWmtNVFJrTmpBdFpqVmtZaTB4TVdZeExUZ3dNREF0TURBd1pETmhaalZqWW1WaCIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTcxMzkyNzUsImlhdCI6MTc5NzA1Mjg3NSwianRpIjoiZWU4OWFiMTItNmRiNS00NmU4LTlhY2QtODUyOWJlNTZhZDU5In0.DjfTq_ViU8_AjmKiMAxjn09W1CF5PcsM_poeRyzyEW8&quality=720p&deviceMake=chrome&deviceType=web&deviceModel=web&deviceVersion=133.0.0&architecture=x86_64&buildVersion=1.0.0&includeExtendedEvents=true&masterJWTPassthrough=true",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "The Wiggles",
-      "grupo": "Entretenimiento",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68e0371d8bbd79d66c631ab2/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
-      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "Tigo Sports+ (1280p)",
@@ -24860,12 +24353,6 @@
       "motivo": "No encontrado (404)"
     },
     {
-      "nombre": "Tlnovelas Mexico (1080p)",
-      "grupo": "🎬 Cine",
-      "url": "http://167.249.23.102:8000/play/a0g8/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
       "nombre": "TNE (720p) [Not 24/7]",
       "grupo": "Religious",
       "url": "https://v2.tustreaming.cl/tnetv/index.m3u8",
@@ -24888,12 +24375,6 @@
       "grupo": "Entertainment",
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "TNT Novelas Brazil (720p)",
-      "grupo": "🎬 Cine",
-      "url": "http://45.162.64.114/TNT_NOVELAS/index.m3u8",
-      "motivo": "Error conexión (400)"
     },
     {
       "nombre": "TNT peli",
@@ -24992,6 +24473,12 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
+      "nombre": "Top TV (240p) [Not 24/7]",
+      "grupo": "General",
+      "url": "https://tvdatta.com:3084/live/toptvaguaytialive.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "Torococo TV (720p) [Not 24/7]",
       "grupo": "General",
       "url": "https://us.streaminghd.cl/torococotelevision/video.m3u8",
@@ -25008,6 +24495,12 @@
       "grupo": "Sports",
       "url": "https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "TRACE Latina",
+      "grupo": "Entretenimiento",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-63226c03e67cf9cd9011fcdf/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
+      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "TRACE UK",
@@ -25136,12 +24629,6 @@
       "motivo": "Error SSL / Certificado"
     },
     {
-      "nombre": "TV MAR (720p)",
-      "grupo": "General",
-      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/tvmarSRT/playlist.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "TV Maria (720p) [Not 24/7]",
       "grupo": "Religious",
       "url": "https://streamtv.intervenhosting.net:3155/live/juandelacruz3live.m3u8",
@@ -25158,12 +24645,6 @@
       "grupo": "Travel",
       "url": "https://edge.enhdtv.com/tvoff/index.m3u8",
       "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "TV Peru Noticias (1080p)",
-      "grupo": "News",
-      "url": "http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Tv Perú",
@@ -25256,6 +24737,12 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
+      "nombre": "TVMax (1080p)",
+      "grupo": "Entertainment",
+      "url": "http://186.33.57.100:8000/play/a27a/index.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "TVO Canal 23 (720p)",
       "grupo": "General",
       "url": "https://tvo.flynetwifi.com/5crjmr1645tqt71ovagufgc1x3d/playlist.m3u8",
@@ -25277,12 +24764,6 @@
       "nombre": "UACJ-TV [Not 24/7]",
       "grupo": "Education",
       "url": "https://5ca3e84a76d30.streamlock.net/uacj/videouacj/playlist.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "UATV (1080p) [Not 24/7]",
-      "grupo": "Undefined",
-      "url": "https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
@@ -25340,16 +24821,16 @@
       "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
-      "nombre": "UniMas Mountain (1080p)",
-      "grupo": "General",
-      "url": "http://168.228.44.241:9997/play/a09e/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
       "nombre": "UniMas West (1080p) [Geo-blocked]",
       "grupo": "General",
       "url": "https://unidfp-nlds158.global.ssl.fastly.net/nlds/univisionnow/unimas_west2/as/live/unimas_west2_hd_pc.m3u8?t1=null",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Union TV (1080p)",
+      "grupo": "General",
+      "url": "https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Unison TV",
@@ -25368,12 +24849,6 @@
       "grupo": "General",
       "url": "https://unidfp-nlds154.global.ssl.fastly.net/nlds/univisionnow/univision_chi2/as/live/univision_chi2_hd_pc.m3u8?t1=null",
       "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Univision WLTV-DT (720p)",
-      "grupo": "General",
-      "url": "http://168.228.44.241:9997/play/a09d/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Untold Stories of the ER",
@@ -25418,10 +24893,10 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "Vea Canal (720p)",
-      "grupo": "Undefined",
-      "url": "http://181.78.106.127:5000/play/ca090/index.m3u8",
-      "motivo": "No encontrado (404)"
+      "nombre": "VEEPS Concert Pass",
+      "grupo": "Noticias",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6aaa1f33083227098739435d/?X-Plex-Token=YxUWh7ZRMrWxxU5nN7jf",
+      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "Veo Television",
@@ -25463,7 +24938,7 @@
       "nombre": "VivaTV (1080p)",
       "grupo": "General",
       "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/vivatv.stream/playlist.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Vive Kanal D Drama",
@@ -25506,6 +24981,12 @@
       "grupo": "General",
       "url": "https://cnn.livestreaminggroup.info:3507/live/vtv32live.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "VTV Plus (1080p)",
+      "grupo": "Sports",
+      "url": "http://186.33.57.100:8000/play/a1st/index.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Waldivision Internacional",

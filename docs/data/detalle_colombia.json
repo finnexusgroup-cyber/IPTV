@@ -120,13 +120,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"ANCTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/xjTU14t.jpg\" group-title=\"Entertainment\",ANC Television (720p)"
     },
     {
-      "nombre": "Canal Nets (720p) [Not 24/7]",
-      "grupo": "Entertainment",
-      "url": "https://movil.ejeserver.com/live/nets.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CanalNets.co@SD\" tvg-logo=\"https://i.imgur.com/edaAexc.png\" group-title=\"Entertainment\",Canal Nets (720p) [Not 24/7]"
-    },
-    {
       "nombre": "Canal Womtv (720p)",
       "grupo": "Entertainment",
       "url": "https://live.amelbatv.co:81/womtvlive/index.m3u8",
@@ -533,25 +526,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"128\" tvg-name=\"Señal Colombia\" tvg-logo=\"https://cdn.m3u.cl/logo/128_Senal_Colombia.png\", Señal Colombia | CO"
     },
     {
-      "nombre": "Soona TV",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"SoonaTV.co@SD\" tvg-logo=\"https://i.imgur.com/Pk8zzTL.jpeg\" group-title=\"General\",Soona TV"
-    },
-    {
       "nombre": "Suram TV (720p)",
       "grupo": "General",
       "url": "https://us.streaminghd.cl/suramtv/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"SuramTV.co@SD\" tvg-logo=\"https://i.imgur.com/2N9LCES.png\" group-title=\"General\",Suram TV (720p)"
-    },
-    {
-      "nombre": "TDI Colombia (1080p)",
-      "grupo": "General",
-      "url": "https://live.amelbatv.co:81/tdicolombiatv/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TDIColombia.co@SD\" tvg-logo=\"https://i.imgur.com/svNeBNv.png\" group-title=\"General\",TDI Colombia (1080p)"
     },
     {
       "nombre": "Tele Familia | CO",
@@ -967,13 +946,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"TVIpiales.co@SD\" tvg-logo=\"https://i.imgur.com/ONkLzdn.jpg\" group-title=\"Religious\",TV Ipiales (720p)"
     },
     {
-      "nombre": "TVGracia",
-      "grupo": "Religious",
-      "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TVGracia.co@SD\" tvg-logo=\"https://i.imgur.com/tMl4ISO.png\" group-title=\"Religious\",TVGracia"
-    },
-    {
       "nombre": "Memorias TV Series (1080p)",
       "grupo": "Series",
       "url": "http://190.60.41.52:25000/play/a053/index.m3u8",
@@ -1059,71 +1031,7 @@
     }
   ],
   "agregados": [],
-  "recuperados": [
-    {
-      "nombre": "Discovery Channel Latin America (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://45.171.64.30:6060/play/a032/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryChannelLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png\" group-title=\"Entertainment\",Discovery Channel Latin America (1080p)"
-    },
-    {
-      "nombre": "ESPN 3 Latin America (1080p)",
-      "grupo": "Sports",
-      "url": "http://38.250.174.39:8199/play/a01l/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ESPN3LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png\" group-title=\"Sports\",ESPN 3 Latin America (1080p)"
-    },
-    {
-      "nombre": "ESPN 4 Latin America (1080p)",
-      "grupo": "Sports",
-      "url": "http://38.250.174.39:8199/play/a03i/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ESPN4LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png\" group-title=\"Sports\",ESPN 4 Latin America (1080p)"
-    },
-    {
-      "nombre": "ESPN 6 Latin America (1080p)",
-      "grupo": "Sports",
-      "url": "http://38.250.174.39:8199/play/a01a/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ESPN6LatinAmerica.us@SD\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png\" group-title=\"Sports\",ESPN 6 Latin America (1080p)"
-    },
-    {
-      "nombre": "Investigation Discovery Latin America (1080p)",
-      "grupo": "Documentary",
-      "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"InvestigationDiscoveryLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png\" group-title=\"Documentary\",Investigation Discovery Latin America (1080p)"
-    },
-    {
-      "nombre": "Satel Canal 4",
-      "grupo": "General",
-      "url": "https://server.asilivehd.com/live/canal4tv.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"SatelCanal4.co@SD\" tvg-logo=\"https://i.imgur.com/DCBjzd6.png\" group-title=\"General\",Satel Canal 4"
-    },
-    {
-      "nombre": "Space (1080p)",
-      "grupo": "Undefined",
-      "url": "http://45.171.64.30:6060/play/a04n/index.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Space.ar@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png\" group-title=\"Undefined\",Space (1080p)"
-    },
-    {
-      "nombre": "Origen Channel (1080p) [Geo-blocked]",
-      "grupo": "Culture",
-      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
-    },
-    {
-      "nombre": "Claro Musica TV (1080p)",
-      "grupo": "Music",
-      "url": "http://45.171.64.30:6060/play/a010",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ClaroMusicaTV.co@SD\" tvg-logo=\"https://i.imgur.com/vrSFUwv.png\" group-title=\"Music\",Claro Musica TV (1080p)"
-    }
-  ],
+  "recuperados": [],
   "eliminados": [
     {
       "nombre": "Amordiscos TV | CO",
@@ -1190,6 +1098,12 @@
       "grupo": "General",
       "url": "http://api.new.livestream.com/accounts/27724665/events/8376416/live.m3u8?PlaylistM3UCL",
       "motivo": "Dominio caído / DNS"
+    },
+    {
+      "nombre": "Canal Nets (720p) [Not 24/7]",
+      "grupo": "Entertainment",
+      "url": "https://movil.ejeserver.com/live/nets.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Canal PyC (720p)",
@@ -1354,10 +1268,22 @@
       "motivo": "No encontrado (404)"
     },
     {
+      "nombre": "Soona TV",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "Suram | CO",
       "grupo": "General",
       "url": "https://livetv.305streamhd.com:3111/live/suramtvlive.m3u8?PlaylistM3UCL",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "TDI Colombia (1080p)",
+      "grupo": "General",
+      "url": "https://live.amelbatv.co:81/tdicolombiatv/index.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "TDI | CO",
@@ -1465,6 +1391,12 @@
       "nombre": "TV Rivera [Not 24/7]",
       "grupo": "General",
       "url": "https://movil.ejeserver.com/live/tvrivera.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
+      "nombre": "TVGracia",
+      "grupo": "Religious",
+      "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
       "motivo": "No encontrado (404)"
     },
     {
