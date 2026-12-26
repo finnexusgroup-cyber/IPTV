@@ -3,7 +3,7 @@
     {
       "nombre": "Disney Channel Latin America (1080p)",
       "grupo": "Animation;Kids",
-      "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03h/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannelLatinAmerica.ar@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg\" group-title=\"Animation;Kids\",Disney Channel Latin America (1080p)"
     },
@@ -45,7 +45,7 @@
     {
       "nombre": "Comedy Central Latin America (1080p)",
       "grupo": "Comedy",
-      "url": "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a01d/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"ComedyCentralLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png\" group-title=\"Comedy\",Comedy Central Latin America (1080p)"
     },
@@ -108,7 +108,7 @@
     {
       "nombre": "A&E Latin America (1080p)",
       "grupo": "Entertainment",
-      "url": "http://138.121.15.230:9002/A&E/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a012/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"AELatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png\" group-title=\"Entertainment\",A&E Latin America (1080p)"
     },
@@ -118,6 +118,13 @@
       "url": "https://live.amelbatv.co:81/anctvlive/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"ANCTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/xjTU14t.jpg\" group-title=\"Entertainment\",ANC Television (720p)"
+    },
+    {
+      "nombre": "Canal Nets (720p) [Not 24/7]",
+      "grupo": "Entertainment",
+      "url": "https://movil.ejeserver.com/live/nets.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalNets.co@SD\" tvg-logo=\"https://i.imgur.com/edaAexc.png\" group-title=\"Entertainment\",Canal Nets (720p) [Not 24/7]"
     },
     {
       "nombre": "Canal Womtv (720p)",
@@ -295,6 +302,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Canal8TVPlus.co@SD\" tvg-logo=\"https://i.imgur.com/peOIG1F.png\" group-title=\"General\",Canal 8 TV+ (720p)"
     },
     {
+      "nombre": "Canal 9 Cosespu",
+      "grupo": "General",
+      "url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Canal9Cosespu.co@SD\" tvg-logo=\"https://i.imgur.com/w5e1d8k.png\" group-title=\"General\",Canal 9 Cosespu"
+    },
+    {
       "nombre": "Canal Capital (1080p)",
       "grupo": "General",
       "url": "http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8",
@@ -391,13 +405,6 @@
       "url": "https://movil.ejeserver.com/live/cncbuga.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CNCBugavision.co@SD\" tvg-logo=\"https://i.imgur.com/zJAwnvd.png\" group-title=\"General\",CNC Bugavision (720p)"
-    },
-    {
-      "nombre": "CNC Pereira (720p)",
-      "grupo": "General",
-      "url": "https://cloudvideo.servers10.com:8081/latinchaneltv/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CNCPereira.co@SD\" tvg-logo=\"https://i.imgur.com/5vJ0aXH.png\" group-title=\"General\",CNC Pereira (720p)"
     },
     {
       "nombre": "CNC Santander de Quilichao (480p)",
@@ -533,6 +540,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"SuramTV.co@SD\" tvg-logo=\"https://i.imgur.com/2N9LCES.png\" group-title=\"General\",Suram TV (720p)"
     },
     {
+      "nombre": "TDI Colombia (1080p)",
+      "grupo": "General",
+      "url": "https://live.amelbatv.co:81/tdicolombiatv/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"TDIColombia.co@SD\" tvg-logo=\"https://i.imgur.com/svNeBNv.png\" group-title=\"General\",TDI Colombia (1080p)"
+    },
+    {
       "nombre": "Tele Familia | CO",
       "grupo": "General",
       "url": "https://stmv2.voxtvhd.com.br/telefamilia/telefamilia/playlist.m3u8?PlaylistM3UCL",
@@ -631,6 +645,20 @@
       "extinf": "#EXTINF:-1 tvg-id=\"TVNGlobal.co@SD\" tvg-logo=\"https://i.imgur.com/1TcZUzH.png\" group-title=\"General\",TVN Global"
     },
     {
+      "nombre": "Veo Television",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"VeoTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/9tZae88.png\" group-title=\"General\",Veo Television"
+    },
+    {
+      "nombre": "Veo TV | CO",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"1157\" tvg-name=\"Veo TV\" tvg-logo=\"https://cdn.m3u.cl/logo/1157_Veo_TV.png\", Veo TV | CO"
+    },
+    {
       "nombre": "Discovery Kids Latin America Colombia (1080p)",
       "grupo": "Kids",
       "url": "http://38.134.250.110:8000/play/a003/index.m3u8",
@@ -675,7 +703,7 @@
     {
       "nombre": "AXN Latin America Andes (1080p)",
       "grupo": "Movies",
-      "url": "http://181.78.8.199:8000/play/a0cu/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03e/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"AXNLatinAmerica.us@Andes\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png\" group-title=\"Movies\",AXN Latin America Andes (1080p)"
     },
@@ -946,6 +974,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"TVIpiales.co@SD\" tvg-logo=\"https://i.imgur.com/ONkLzdn.jpg\" group-title=\"Religious\",TV Ipiales (720p)"
     },
     {
+      "nombre": "TVGracia",
+      "grupo": "Religious",
+      "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"TVGracia.co@SD\" tvg-logo=\"https://i.imgur.com/tMl4ISO.png\" group-title=\"Religious\",TVGracia"
+    },
+    {
       "nombre": "Memorias TV Series (1080p)",
       "grupo": "Series",
       "url": "http://190.60.41.52:25000/play/a053/index.m3u8",
@@ -1030,8 +1065,80 @@
       "extinf": "#EXTINF:-1 tvg-id=\"USANetworkLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png\" group-title=\"Undefined\",USA Network Latin America (1080p)"
     }
   ],
-  "agregados": [],
-  "recuperados": [],
+  "agregados": [
+    {
+      "nombre": "A&E Latin America (1080p)",
+      "grupo": "Entertainment",
+      "url": "http://38.250.174.39:8199/play/a012/index.m3u8",
+      "motivo": "Nuevo canal",
+      "extinf": "#EXTINF:-1 tvg-id=\"AELatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png\" group-title=\"Entertainment\",A&E Latin America (1080p)"
+    },
+    {
+      "nombre": "AXN Latin America Andes (1080p)",
+      "grupo": "Movies",
+      "url": "http://38.250.174.39:8199/play/a03e/index.m3u8",
+      "motivo": "Nuevo canal",
+      "extinf": "#EXTINF:-1 tvg-id=\"AXNLatinAmerica.us@Andes\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png\" group-title=\"Movies\",AXN Latin America Andes (1080p)"
+    },
+    {
+      "nombre": "Comedy Central Latin America (1080p)",
+      "grupo": "Comedy",
+      "url": "http://38.250.174.39:8199/play/a01d/index.m3u8",
+      "motivo": "Nuevo canal",
+      "extinf": "#EXTINF:-1 tvg-id=\"ComedyCentralLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png\" group-title=\"Comedy\",Comedy Central Latin America (1080p)"
+    },
+    {
+      "nombre": "Disney Channel Latin America (1080p)",
+      "grupo": "Animation;Kids",
+      "url": "http://38.250.174.39:8199/play/a03h/index.m3u8",
+      "motivo": "Nuevo canal",
+      "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannelLatinAmerica.ar@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg\" group-title=\"Animation;Kids\",Disney Channel Latin America (1080p)"
+    }
+  ],
+  "recuperados": [
+    {
+      "nombre": "Canal Nets (720p) [Not 24/7]",
+      "grupo": "Entertainment",
+      "url": "https://movil.ejeserver.com/live/nets.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalNets.co@SD\" tvg-logo=\"https://i.imgur.com/edaAexc.png\" group-title=\"Entertainment\",Canal Nets (720p) [Not 24/7]"
+    },
+    {
+      "nombre": "Canal 9 Cosespu",
+      "grupo": "General",
+      "url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"Canal9Cosespu.co@SD\" tvg-logo=\"https://i.imgur.com/w5e1d8k.png\" group-title=\"General\",Canal 9 Cosespu"
+    },
+    {
+      "nombre": "TDI Colombia (1080p)",
+      "grupo": "General",
+      "url": "https://live.amelbatv.co:81/tdicolombiatv/index.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"TDIColombia.co@SD\" tvg-logo=\"https://i.imgur.com/svNeBNv.png\" group-title=\"General\",TDI Colombia (1080p)"
+    },
+    {
+      "nombre": "Veo Television",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"VeoTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/9tZae88.png\" group-title=\"General\",Veo Television"
+    },
+    {
+      "nombre": "TVGracia",
+      "grupo": "Religious",
+      "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"TVGracia.co@SD\" tvg-logo=\"https://i.imgur.com/tMl4ISO.png\" group-title=\"Religious\",TVGracia"
+    },
+    {
+      "nombre": "Veo TV | CO",
+      "grupo": "General",
+      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"1157\" tvg-name=\"Veo TV\" tvg-logo=\"https://cdn.m3u.cl/logo/1157_Veo_TV.png\", Veo TV | CO"
+    }
+  ],
   "eliminados": [
     {
       "nombre": "Amordiscos TV | CO",
@@ -1056,12 +1163,6 @@
       "grupo": "General",
       "url": "https://edge.teveo.com.co/live/AeAAAgAJAAFFA1IAyADIQCAAAAAAAAAAAmaBpKu1K3lYAAAA/playlist.m3u8?PlaylistM3UCL",
       "motivo": "Dominio caído / DNS"
-    },
-    {
-      "nombre": "Canal 9 Cosespu",
-      "grupo": "General",
-      "url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Canal Calima TV (720p)",
@@ -1098,12 +1199,6 @@
       "grupo": "General",
       "url": "http://api.new.livestream.com/accounts/27724665/events/8376416/live.m3u8?PlaylistM3UCL",
       "motivo": "Dominio caído / DNS"
-    },
-    {
-      "nombre": "Canal Nets (720p) [Not 24/7]",
-      "grupo": "Entertainment",
-      "url": "https://movil.ejeserver.com/live/nets.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Canal PyC (720p)",
@@ -1164,6 +1259,12 @@
       "grupo": "General",
       "url": "http://138.94.3.106:8000/play/a02o/index.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "CNC Pereira (720p)",
+      "grupo": "General",
+      "url": "https://cloudvideo.servers10.com:8081/latinchaneltv/index.m3u8",
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "CNC Valledupar (720p)",
@@ -1280,12 +1381,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "TDI Colombia (1080p)",
-      "grupo": "General",
-      "url": "https://live.amelbatv.co:81/tdicolombiatv/index.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "TDI | CO",
       "grupo": "General",
       "url": "https://play.amelbasoluciones.co:19360/tdicolombia/tdicolombia.m3u8?PlaylistM3UCL",
@@ -1394,28 +1489,10 @@
       "motivo": "No encontrado (404)"
     },
     {
-      "nombre": "TVGracia",
-      "grupo": "Religious",
-      "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "Vallenato Internacional (720p) [Not 24/7]",
       "grupo": "Music",
       "url": "https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8",
       "motivo": "Conexión rechazada (Servidor apagado)"
-    },
-    {
-      "nombre": "Veo Television",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
-      "nombre": "Veo TV | CO",
-      "grupo": "General",
-      "url": "https://movil.ejeserver.com/live/veotv.m3u8?PlaylistM3UCL",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Vive TV (1080p)",
