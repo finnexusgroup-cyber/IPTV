@@ -29,13 +29,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"OnePiece.us@FR\" tvg-logo=\"https://i.imgur.com/XsvbAWR.png\" group-title=\"Animation\",One Piece FR"
     },
     {
-      "nombre": "Cartoon Network CEE France (720p)",
-      "grupo": "Animation;Kids",
-      "url": "http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CartoonNetworkCEE.uk@France\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png\" group-title=\"Animation;Kids\",Cartoon Network CEE France (720p)"
-    },
-    {
       "nombre": "Detective Conan France (720p)",
       "grupo": "Animation;Kids",
       "url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8",
@@ -57,13 +50,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVRetroToons.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png\" group-title=\"Animation;Kids\",Pluto TV Retro Toons"
     },
     {
-      "nombre": "Teletoon+ (1080p)",
-      "grupo": "Animation;Kids",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TeletoonPlus.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png\" group-title=\"Animation;Kids\",Teletoon+ (1080p)"
-    },
-    {
       "nombre": "Automoto la chaine (720p)",
       "grupo": "Auto",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8",
@@ -76,13 +62,6 @@
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"MotorvisionPlus.de@SD\" tvg-logo=\"https://i.imgur.com/5cs5GkJ.png\" group-title=\"Auto\",Motorvision+ (720p)"
-    },
-    {
-      "nombre": "BFM Business (1080p)",
-      "grupo": "Business;News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMBusiness.fr@SD\" tvg-logo=\"https://i.imgur.com/psqIHn4.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"Business;News\",BFM Business (1080p)"
     },
     {
       "nombre": "Comedy Central (France) (720p)",
@@ -120,25 +99,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVCuisine.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/5f8ed48146ba9e00078424b6/colorLogoPNG_1733440509319.png\" group-title=\"Cooking;Lifestyle\",Pluto TV Cuisine"
     },
     {
-      "nombre": "Berbere TV (1080p)",
-      "grupo": "Culture",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"BerbereTV.fr@SD\" tvg-logo=\"https://i.imgur.com/Uc2PAmL.png\" group-title=\"Culture\",Berbere TV (1080p)"
-    },
-    {
       "nombre": "zenith (1080p)",
       "grupo": "Culture;General",
       "url": "https://live.azenagroup.com/zenith/index.ll.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"zenith.fr@HD\" tvg-logo=\"https://znth.tv/images/logo.png\" group-title=\"Culture;General\",zenith (1080p)"
-    },
-    {
-      "nombre": "Canal+ Docs (1080p)",
-      "grupo": "Documentary",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CanalPlusDocs.fr@SD\" tvg-logo=\"https://i.imgur.com/WFXhE8f.png\" group-title=\"Documentary\",Canal+ Docs (1080p)"
     },
     {
       "nombre": "Dossiers FBI",
@@ -211,39 +176,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"AB1.fr@SD\" tvg-logo=\"https://i.imgur.com/9C7UsOe.png\" group-title=\"Entertainment\",AB1 (720p)"
     },
     {
-      "nombre": "C Star (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CStar.fr@SD\" tvg-logo=\"https://i.imgur.com/w4kAX1V.png\" group-title=\"Entertainment\",C Star (1080p)"
-    },
-    {
-      "nombre": "Canal+ (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CanalPlus.fr@SD\" tvg-logo=\"https://i.imgur.com/5HcyMnW.png\" group-title=\"Entertainment\",Canal+ (1080p)"
-    },
-    {
-      "nombre": "Discovery Channel (France) (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryChannel.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png\" group-title=\"Entertainment\",Discovery Channel (France) (1080p)"
-    },
-    {
       "nombre": "M6 HD (1080p)",
       "grupo": "Entertainment",
       "url": "http://99.27.51.147:8080/M6/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"M6.fr@HD\" tvg-logo=\"https://i.imgur.com/7GVp3fW.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Entertainment\",M6 HD (1080p)"
-    },
-    {
-      "nombre": "M6 SD (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"M6.fr@SD\" tvg-logo=\"https://i.imgur.com/7GVp3fW.png\" group-title=\"Entertainment\",M6 SD (1080p)"
     },
     {
       "nombre": "MTV (France) (720p)",
@@ -309,13 +246,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"TF1.fr@SD\" tvg-logo=\"https://i.imgur.com/QxHt9NC.png\" group-title=\"Entertainment\",TF1 (1080p)"
     },
     {
-      "nombre": "W9 (1080p)",
-      "grupo": "Entertainment",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"W9.fr@SD\" tvg-logo=\"https://i.imgur.com/reYeMuE.png\" group-title=\"Entertainment\",W9 (1080p)"
-    },
-    {
       "nombre": "Y'a que la verite qui compte",
       "grupo": "Entertainment",
       "url": "https://jmp2.uk/plu-612e044c970e6f00083bcf3b.m3u8",
@@ -337,34 +267,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"RMCLife.fr@SD\" tvg-logo=\"https://img1.dc2.oqee.net/channel_pictures/3606/w512\" group-title=\"Entertainment;Interactive\",RMC Life (1080p)"
     },
     {
-      "nombre": "BFM TV",
-      "grupo": "France",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?end=END&start=LIVE",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-name=\"BFM TV\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_BFM_TV_%282019%29.png/60px-Logo_BFM_TV_%282019%29.png\" tvg-id=\"BFMTV.fr\" tvg-chno=\"15\" tvg-country=\"FR\" group-title=\"France\",BFM TV"
-    },
-    {
-      "nombre": "CGTN Français",
-      "grupo": "France",
-      "url": "https://news.cgtn.com/resource/live/french/cgtn-f.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-name=\"CGTN Français\" tvg-logo=\"https://i.imgur.com/fMsJYzl.png\" tvg-id=\"CGTNFrench.cn\" tvg-chno=\"34\" tvg-country=\"FR\" group-title=\"France\",CGTN Français"
-    },
-    {
-      "nombre": "France 3",
-      "grupo": "France",
-      "url": "http://89.187.185.76:8080/France3/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-name=\"France 3\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/960px-France_3_2018.svg.png\" tvg-id=\"France3.fr\" tvg-chno=\"3\" tvg-country=\"FR\" group-title=\"France\",France 3"
-    },
-    {
-      "nombre": "TV Alsace International",
-      "grupo": "France",
-      "url": "https://tvs.kasumay.international/hls/radioalsaceintl.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-name=\"TV Alsace International\" tvg-logo=\"https://i.imgur.com/Xk7g2bW.png\" tvg-id=\"TVAlsaceInternational.fr\" tvg-chno=\"-\" tvg-country=\"FR\" group-title=\"France\",TV Alsace International"
-    },
-    {
       "nombre": "Alpe d'Huez TV (720p) [Not 24/7]",
       "grupo": "General",
       "url": "https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8",
@@ -377,13 +279,6 @@
       "url": "https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3u8?location=ZEOP01",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"AntenneReunion.fr@SD\" tvg-logo=\"https://i.imgur.com/EPIMMaB.png\" group-title=\"General\",Antenne Reunion (720p) [Not 24/7]"
-    },
-    {
-      "nombre": "BFM Alsace (1080p)",
-      "grupo": "General",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?end=END&start=LIVE",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMAlsace.fr@SD\" tvg-logo=\"https://i.imgur.com/iRsbEpg.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"General\",BFM Alsace (1080p)"
     },
     {
       "nombre": "Brionnais TV (720p)",
@@ -449,6 +344,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"ParisPremiere.fr@SD\" tvg-logo=\"https://i.imgur.com/ily4bEm.png\" group-title=\"General\",Paris Premiere (720p)"
     },
     {
+      "nombre": "playlist_france.m3u8",
+      "grupo": "General",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_france.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 group-title=\"General\",playlist_france.m3u8"
+    },
+    {
       "nombre": "Puissance TV",
       "grupo": "General",
       "url": "https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8",
@@ -468,13 +370,6 @@
       "url": "https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"TebeoTV.fr@SD\" tvg-logo=\"https://i.imgur.com/WdZWBEd.png\" group-title=\"General\",Tebeo TV (576i)"
-    },
-    {
-      "nombre": "TMC (1080p)",
-      "grupo": "General",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TMC.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png\" group-title=\"General\",TMC (1080p)"
     },
     {
       "nombre": "TV Alsace (1080p)",
@@ -526,25 +421,18 @@
       "extinf": "#EXTINF:-1 tvg-id=\"viaTelePaese.fr@SD\" tvg-logo=\"https://i.imgur.com/TLZsAKK.png\" group-title=\"General\",viaTelePaese (720p)"
     },
     {
+      "nombre": "Boomerang (France) HD (720p)",
+      "grupo": "Kids",
+      "url": "http://41.205.93.154/BOOMERANG/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Boomerang.fr@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png\" group-title=\"Kids\",Boomerang (France) HD (720p)"
+    },
+    {
       "nombre": "Caillou",
       "grupo": "Kids",
       "url": "https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"Caillou.fr@SD\" tvg-logo=\"https://i.imgur.com/RgKaoe4.png\" group-title=\"Kids\",Caillou"
-    },
-    {
-      "nombre": "Canal J (1080p)",
-      "grupo": "Kids",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CanalJ.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png\" group-title=\"Kids\",Canal J (1080p)"
-    },
-    {
-      "nombre": "Disney Channel (France) (720p)",
-      "grupo": "Kids",
-      "url": "http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannel.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg\" group-title=\"Kids\",Disney Channel (France) (720p)"
     },
     {
       "nombre": "France 4 (1080p)",
@@ -610,13 +498,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVToons.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/6880aa28164eb4890282e803/colorLogoPNG_1760522020317.png\" group-title=\"Kids\",Pluto TV Toons FR (720p)"
     },
     {
-      "nombre": "TiJi (France) (1080p)",
-      "grupo": "Kids",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TiJi.fr@SD\" tvg-logo=\"https://i.imgur.com/ZjsfAGb.png\" group-title=\"Kids\",TiJi (France) (1080p)"
-    },
-    {
       "nombre": "Inazuma Eleven",
       "grupo": "Kids;Series",
       "url": "https://jmp2.uk/plu-632c6df43d2bc5000751f621.m3u8",
@@ -664,13 +545,6 @@
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"Action.fr@SD\" tvg-logo=\"https://i.imgur.com/Zv9VsVq.png\" group-title=\"Movies\",Action (540p)"
-    },
-    {
-      "nombre": "Canal+ Box Office (1080p)",
-      "grupo": "Movies",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CanalPlusBoxOffice.fr@French\" tvg-logo=\"https://i.imgur.com/RPZFpcH.png\" group-title=\"Movies\",Canal+ Box Office (1080p)"
     },
     {
       "nombre": "Cine 666 by Pluto TV",
@@ -764,27 +638,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CineWesternbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoPNG_1751272826143.png\" group-title=\"Movies\",Cine Western by Pluto TV"
     },
     {
-      "nombre": "Cine+ Classic (1080p)",
-      "grupo": "Movies",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CinePlusClassic.fr@SD\" tvg-logo=\"https://i.imgur.com/y2zeLS3.jpeg\" group-title=\"Movies\",Cine+ Classic (1080p)"
-    },
-    {
-      "nombre": "Cine+ Emotion (1080p)",
-      "grupo": "Movies",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CinePlusEmotion.fr@SD\" tvg-logo=\"https://i.imgur.com/upYjPvc.jpeg\" group-title=\"Movies\",Cine+ Emotion (1080p)"
-    },
-    {
-      "nombre": "Cine+ Frisson (1080p)",
-      "grupo": "Movies",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CinePlusFrisson.fr@SD\" tvg-logo=\"https://i.imgur.com/MwFtbnR.jpeg\" group-title=\"Movies\",Cine+ Frisson (1080p)"
-    },
-    {
       "nombre": "Emotion L (1080p)",
       "grupo": "Movies",
       "url": "https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8",
@@ -820,25 +673,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"SonyOneHitsComedie.fr@HD\" tvg-logo=\"https://i.imgur.com/8sHuxxS.png\" group-title=\"Movies\",Sony One Hits Comedie (1080p)"
     },
     {
-      "nombre": "TCM Cinema (1080p)",
-      "grupo": "Movies",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TCMCinema.fr@SD\" tvg-logo=\"https://i.imgur.com/fT4XxM6.png\" group-title=\"Movies\",TCM Cinema (1080p)"
-    },
-    {
       "nombre": "TF1 Series Films (1080p)",
       "grupo": "Movies",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"TF1SeriesFilms.fr@SD\" tvg-logo=\"https://i.imgur.com/4CJIDKQ.png\" group-title=\"Movies\",TF1 Series Films (1080p)"
-    },
-    {
-      "nombre": "Warner TV (France) (1080p)",
-      "grupo": "Movies",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"WarnerTV.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png\" group-title=\"Movies\",Warner TV (France) (1080p)"
     },
     {
       "nombre": "Pluto TV 90's Classics",
@@ -862,25 +701,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"DBMTV.fr@SD\" tvg-logo=\"https://i.imgur.com/ab6p2SW.png\" group-title=\"Music\",DBM TV (1080p)"
     },
     {
-      "nombre": "MCM Top (France) (1080p)",
-      "grupo": "Music",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"MCMTop.fr@SD\" tvg-logo=\"https://i.imgur.com/EVtWQLd.png\" group-title=\"Music\",MCM Top (France) (1080p)"
-    },
-    {
       "nombre": "Melody (720p)",
       "grupo": "Music",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"Melody.fr@SD\" tvg-logo=\"https://i.imgur.com/9GVyQ6x.png\" group-title=\"Music\",Melody (720p)"
-    },
-    {
-      "nombre": "Mezzo (1080p)",
-      "grupo": "Music",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Mezzo.fr@SD\" tvg-logo=\"https://i.imgur.com/auNdGeW.png\" group-title=\"Music\",Mezzo (1080p)"
     },
     {
       "nombre": "P2M TV (720p)",
@@ -925,74 +750,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Africa24English.fr@SD\" tvg-logo=\"https://africa24tv.com/wp-content/uploads/2023/12/logo-Africa24TVEnglish.png\" group-title=\"News\",Africa 24 English (1080p)"
     },
     {
-      "nombre": "BFM Cote d'Azur (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMCotedAzur.fr@SD\" tvg-logo=\"https://i.imgur.com/iiVFvIw.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Cote d'Azur (1080p)"
-    },
-    {
-      "nombre": "BFM DICI Alpes du Sud (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?end=END&start=LIVE",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMDICIAlpesduSud.fr@SD\" tvg-logo=\"https://i.imgur.com/bV77l68.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM DICI Alpes du Sud (1080p)"
-    },
-    {
-      "nombre": "BFM DICI Haute-Provence (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?end=END&start=LIVE",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMDICIHauteProvence.fr@SD\" tvg-logo=\"https://i.imgur.com/bV77l68.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM DICI Haute-Provence (1080p)"
-    },
-    {
-      "nombre": "BFM Grand Lille (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?end=END&start=LIVE",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMGrandLille.fr@SD\" tvg-logo=\"https://i.imgur.com/HE5xP0r.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Grand Lille (1080p)"
-    },
-    {
-      "nombre": "BFM Grand Littoral (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?end=END&start=LIVE",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMGrandLittoral.fr@SD\" tvg-logo=\"https://i.imgur.com/j7F9MwH.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Grand Littoral (1080p)"
-    },
-    {
-      "nombre": "BFM Lyon (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8?end=END&start=LIVE",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMLyon.fr@SD\" tvg-logo=\"https://i.imgur.com/0uiiZRo.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Lyon (1080p)"
-    },
-    {
-      "nombre": "BFM Marseille (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?end=END&start=LIVE",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMMarseille.fr@SD\" tvg-logo=\"https://i.imgur.com/h7t0l6q.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Marseille (1080p)"
-    },
-    {
-      "nombre": "BFM Normandie (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8?end=END&start=LIVE",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMNormandie.fr@SD\" tvg-logo=\"https://i.imgur.com/WWWQ44G.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Normandie (1080p)"
-    },
-    {
       "nombre": "BFM TV (1080p)",
       "grupo": "News",
       "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"BFMTV.fr@SD\" tvg-logo=\"https://i.imgur.com/YJCcczD.png\" group-title=\"News\",BFM TV (1080p)"
-    },
-    {
-      "nombre": "BFM Var (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&start=LIVE",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMVar.fr@SD\" tvg-logo=\"https://i.imgur.com/vp1oVj3.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Var (1080p)"
     },
     {
       "nombre": "BFM2 (1080p)",
@@ -1007,13 +769,6 @@
       "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CNews.fr@SD\" tvg-logo=\"https://i.imgur.com/sSNhk2g.png\" group-title=\"News\",CNews (1080p)"
-    },
-    {
-      "nombre": "CNEWS PRIME (1080p)",
-      "grupo": "News",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CNEWSPRIME.fr@HD\" tvg-logo=\"https://www.cnews.fr/themes/cnews/img/cnews-prime.png\" group-title=\"News\",CNEWS PRIME (1080p)"
     },
     {
       "nombre": "Euronews French (720p)",
@@ -1049,13 +804,6 @@
       "url": "https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"RTFrance.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png\" group-title=\"News\",RT France (1080p) [Geo-blocked]"
-    },
-    {
-      "nombre": "BFM Tech & Co (1080p)",
-      "grupo": "News;Science",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMTechCo.fr@SD\" tvg-logo=\"https://i.imgur.com/FQ0FpXV.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News;Science\",BFM Tech & Co (1080p)"
     },
     {
       "nombre": "Africa 24 Sport (1080p)",
@@ -1163,20 +911,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"LouisLaBrocante.us@France\" tvg-logo=\"https://i.imgur.com/I1w7rFb.png\" group-title=\"Series\",Louis La Brocante"
     },
     {
-      "nombre": "Novelas TV (1080p)",
-      "grupo": "Series",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"NovelasTV.fr@SD\" tvg-logo=\"https://i.imgur.com/HZw19jM.png\" group-title=\"Series\",Novelas TV (1080p)"
-    },
-    {
-      "nombre": "Planete+ Crime (1080p)",
-      "grupo": "Series",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlanetePlusCrime.fr@SD\" tvg-logo=\"https://i.imgur.com/xGGBbun.png\" group-title=\"Series\",Planete+ Crime (1080p)"
-    },
-    {
       "nombre": "Pluto TV Brigade Criminelle",
       "grupo": "Series",
       "url": "https://jmp2.uk/plu-684bf01df7d8b74b625b7dd1.m3u8",
@@ -1240,25 +974,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"WalkerTexasRanger.us@France\" tvg-logo=\"https://i.imgur.com/0N7EhuD.png\" group-title=\"Series\",Walker Texas Ranger"
     },
     {
-      "nombre": "beIN Sports 1 France (1080p)",
+      "nombre": "beIN Sports 2 France",
       "grupo": "Sports",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"beINSports1.qa@France\" tvg-logo=\"https://i.imgur.com/Vtk2cGI.png\" group-title=\"Sports\",beIN Sports 1 France (1080p)"
-    },
-    {
-      "nombre": "Canal+ Foot (1080p)",
-      "grupo": "Sports",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CanalPlusFoot.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png\" group-title=\"Sports\",Canal+ Foot (1080p)"
-    },
-    {
-      "nombre": "Equidia (1080p)",
-      "grupo": "Sports",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Equidia.fr@SD\" tvg-logo=\"https://i.imgur.com/QPpbRcZ.png\" group-title=\"Sports\",Equidia (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"beINSports2.qa@France\" tvg-logo=\"https://i.imgur.com/vUJZSvs.png\" group-title=\"Sports\",beIN Sports 2 France"
     },
     {
       "nombre": "Eurosport 1 (1080p)",
@@ -1303,13 +1023,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"MGGTV.fr@SD\" tvg-logo=\"https://i.imgur.com/TFXXcIB.png\" group-title=\"Sports\",MGG TV (720p)"
     },
     {
-      "nombre": "RMC Sport 1 (1080p)",
-      "grupo": "Sports",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"RMCSport1.fr@SD\" tvg-logo=\"https://i.imgur.com/NsFTG7u.png\" group-title=\"Sports\",RMC Sport 1 (1080p)"
-    },
-    {
       "nombre": "Trace Sport Stars (1080p)",
       "grupo": "Sports",
       "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
@@ -1324,39 +1037,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"GenerationsTV.fr@SD\" tvg-logo=\"https://i.imgur.com/NgBrDMe.png\" group-title=\"Undefined\",Generations TV (576p)"
     },
     {
-      "nombre": "ILTV (720p)",
-      "grupo": "Undefined",
-      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"ILTV.fr@SD\" tvg-logo=\"https://i.imgur.com/fVhrJHK.png\" group-title=\"Undefined\",ILTV (720p)"
-    },
-    {
       "nombre": "MDL (720p)",
       "grupo": "Undefined",
       "url": "http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"MDL.fr@SD\" tvg-logo=\"https://i.imgur.com/REN30bx.png\" group-title=\"Undefined\",MDL (720p)"
-    },
-    {
-      "nombre": "Piwi+ (1080p)",
-      "grupo": "Undefined",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PiwiPlus.fr@SD\" tvg-logo=\"https://i.imgur.com/Ahckjj2.png\" group-title=\"Undefined\",Piwi+ (1080p)"
-    },
-    {
-      "nombre": "Planete+ Aventure (1080p)",
-      "grupo": "Undefined",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlanetePlusAventure.fr@SD\" tvg-logo=\"https://i.imgur.com/h09sbN0.png\" group-title=\"Undefined\",Planete+ Aventure (1080p)"
-    },
-    {
-      "nombre": "RFM TV (1080p)",
-      "grupo": "Undefined",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"RFMTV.fr@SD\" tvg-logo=\"https://i.imgur.com/FVDTJxW.png\" group-title=\"Undefined\",RFM TV (1080p)"
     },
     {
       "nombre": "RMC Decouverte (1080p)",
@@ -1415,13 +1100,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"TVBreizh.fr@SD\" tvg-logo=\"https://i.imgur.com/O8W4yhn.png\" group-title=\"Undefined\",TV Breizh (720p)"
     },
     {
-      "nombre": "TV5 Monde (1080p)",
-      "grupo": "Undefined",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TV5Monde.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_TV5_Monde_-_2021.svg/960px-Logo_TV5_Monde_-_2021.svg.png\" group-title=\"Undefined\",TV5 Monde (1080p)"
-    },
-    {
       "nombre": "Ushuaia TV (720p)",
       "grupo": "Undefined",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8",
@@ -1436,105 +1114,29 @@
       "extinf": "#EXTINF:-1 tvg-id=\"VosgesTV.fr@SD\" tvg-logo=\"https://i.imgur.com/7y7ancc.png\" group-title=\"Undefined\",Vosges TV (576p) [Not 24/7]"
     }
   ],
-  "agregados": [],
+  "agregados": [
+    {
+      "nombre": "playlist_france.m3u8",
+      "grupo": "General",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_france.m3u8",
+      "motivo": "Nuevo canal",
+      "extinf": "#EXTINF:-1 group-title=\"General\",playlist_france.m3u8"
+    }
+  ],
   "recuperados": [
     {
-      "nombre": "BFM Alsace (1080p)",
-      "grupo": "General",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?end=END&start=LIVE",
+      "nombre": "beIN Sports 2 France",
+      "grupo": "Sports",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMAlsace.fr@SD\" tvg-logo=\"https://i.imgur.com/iRsbEpg.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"General\",BFM Alsace (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"beINSports2.qa@France\" tvg-logo=\"https://i.imgur.com/vUJZSvs.png\" group-title=\"Sports\",beIN Sports 2 France"
     },
     {
-      "nombre": "BFM Marseille (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?end=END&start=LIVE",
+      "nombre": "Boomerang (France) HD (720p)",
+      "grupo": "Kids",
+      "url": "http://41.205.93.154/BOOMERANG/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMMarseille.fr@SD\" tvg-logo=\"https://i.imgur.com/h7t0l6q.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Marseille (1080p)"
-    },
-    {
-      "nombre": "BFM Grand Littoral (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?end=END&start=LIVE",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMGrandLittoral.fr@SD\" tvg-logo=\"https://i.imgur.com/j7F9MwH.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Grand Littoral (1080p)"
-    },
-    {
-      "nombre": "BFM Tech & Co (1080p)",
-      "grupo": "News;Science",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMTechCo.fr@SD\" tvg-logo=\"https://i.imgur.com/FQ0FpXV.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News;Science\",BFM Tech & Co (1080p)"
-    },
-    {
-      "nombre": "BFM DICI Haute-Provence (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?end=END&start=LIVE",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMDICIHauteProvence.fr@SD\" tvg-logo=\"https://i.imgur.com/bV77l68.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM DICI Haute-Provence (1080p)"
-    },
-    {
-      "nombre": "BFM Var (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&start=LIVE",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMVar.fr@SD\" tvg-logo=\"https://i.imgur.com/vp1oVj3.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Var (1080p)"
-    },
-    {
-      "nombre": "BFM Lyon (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8?end=END&start=LIVE",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMLyon.fr@SD\" tvg-logo=\"https://i.imgur.com/0uiiZRo.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Lyon (1080p)"
-    },
-    {
-      "nombre": "BFM Grand Lille (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?end=END&start=LIVE",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMGrandLille.fr@SD\" tvg-logo=\"https://i.imgur.com/HE5xP0r.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Grand Lille (1080p)"
-    },
-    {
-      "nombre": "BFM Normandie (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8?end=END&start=LIVE",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMNormandie.fr@SD\" tvg-logo=\"https://i.imgur.com/WWWQ44G.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Normandie (1080p)"
-    },
-    {
-      "nombre": "BFM Cote d'Azur (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMCotedAzur.fr@SD\" tvg-logo=\"https://i.imgur.com/iiVFvIw.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Cote d'Azur (1080p)"
-    },
-    {
-      "nombre": "BFM DICI Alpes du Sud (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?end=END&start=LIVE",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMDICIAlpesduSud.fr@SD\" tvg-logo=\"https://i.imgur.com/bV77l68.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM DICI Alpes du Sud (1080p)"
-    },
-    {
-      "nombre": "BFM Business (1080p)",
-      "grupo": "Business;News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"BFMBusiness.fr@SD\" tvg-logo=\"https://i.imgur.com/psqIHn4.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"Business;News\",BFM Business (1080p)"
-    },
-    {
-      "nombre": "ILTV (720p)",
-      "grupo": "Undefined",
-      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ILTV.fr@SD\" tvg-logo=\"https://i.imgur.com/fVhrJHK.png\" group-title=\"Undefined\",ILTV (720p)"
-    },
-    {
-      "nombre": "BFM TV",
-      "grupo": "France",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?end=END&start=LIVE",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-name=\"BFM TV\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_BFM_TV_%282019%29.png/60px-Logo_BFM_TV_%282019%29.png\" tvg-id=\"BFMTV.fr\" tvg-chno=\"15\" tvg-country=\"FR\" group-title=\"France\",BFM TV"
+      "extinf": "#EXTINF:-1 tvg-id=\"Boomerang.fr@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png\" group-title=\"Kids\",Boomerang (France) HD (720p)"
     }
   ],
   "eliminados": [
@@ -1545,40 +1147,94 @@
       "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
-      "nombre": "6ter",
-      "grupo": "France",
-      "url": "http://145.239.5.177/314/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Africanews Ⓨ",
-      "grupo": "France",
-      "url": "https://www.youtube.com/c/Africanewsfr/live",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
       "nombre": "arte (France) (1080p)",
       "grupo": "Entertainment",
       "url": "http://5.180.164.197:8080/ARTEFR/index.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "Arte Ⓖ",
-      "grupo": "France",
-      "url": "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8",
+      "nombre": "beIN Sports 1 France (1080p)",
+      "grupo": "Sports",
+      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "beIN Sports 2 France",
-      "grupo": "Sports",
-      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "motivo": "Tiempo agotado (Timeout)"
+      "nombre": "Berbere TV (1080p)",
+      "grupo": "Culture",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Boomerang (France) HD (720p)",
-      "grupo": "Kids",
-      "url": "http://41.205.93.154/BOOMERANG/index.m3u8",
-      "motivo": "No encontrado (404)"
+      "nombre": "BFM Alsace (1080p)",
+      "grupo": "General",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?end=END&start=LIVE",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "BFM Business (1080p)",
+      "grupo": "Business;News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "BFM Cote d'Azur (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "BFM DICI Alpes du Sud (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?end=END&start=LIVE",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "BFM DICI Haute-Provence (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?end=END&start=LIVE",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "BFM Grand Lille (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?end=END&start=LIVE",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "BFM Grand Littoral (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?end=END&start=LIVE",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "BFM Lyon (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8?end=END&start=LIVE",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "BFM Marseille (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?end=END&start=LIVE",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "BFM Normandie (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8?end=END&start=LIVE",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "BFM Tech & Co (1080p)",
+      "grupo": "News;Science",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "BFM Var (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&start=LIVE",
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "BTL TV (Netherlands) (1080p)",
@@ -1587,15 +1243,81 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "CNews Ⓓ",
-      "grupo": "France",
-      "url": "https://www.dailymotion.com/video/x3b68jn",
+      "nombre": "C Star (1080p)",
+      "grupo": "Entertainment",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "CStar",
-      "grupo": "France",
-      "url": "http://145.239.5.177/361/index.m3u8",
+      "nombre": "Canal J (1080p)",
+      "grupo": "Kids",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Canal+ (1080p)",
+      "grupo": "Entertainment",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Canal+ Box Office (1080p)",
+      "grupo": "Movies",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Canal+ Docs (1080p)",
+      "grupo": "Documentary",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Canal+ Foot (1080p)",
+      "grupo": "Sports",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Cartoon Network CEE France (720p)",
+      "grupo": "Animation;Kids",
+      "url": "http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Cine+ Classic (1080p)",
+      "grupo": "Movies",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Cine+ Emotion (1080p)",
+      "grupo": "Movies",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Cine+ Frisson (1080p)",
+      "grupo": "Movies",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "CNEWS PRIME (1080p)",
+      "grupo": "News",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8",
+      "motivo": "Error conexión (503)"
+    },
+    {
+      "nombre": "Discovery Channel (France) (1080p)",
+      "grupo": "Entertainment",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Disney Channel (France) (720p)",
+      "grupo": "Kids",
+      "url": "http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
@@ -1605,10 +1327,10 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "Euronews Français Ⓨ",
-      "grupo": "France",
-      "url": "https://www.youtube.com/euronewsfr/live",
-      "motivo": "Bloqueado / 403 / HTML"
+      "nombre": "Equidia (1080p)",
+      "grupo": "Sports",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
+      "motivo": "Error conexión (503)"
     },
     {
       "nombre": "France 24 (1080p)",
@@ -1617,40 +1339,10 @@
       "motivo": "Error conexión (502)"
     },
     {
-      "nombre": "France 24 Ⓨ",
-      "grupo": "France",
-      "url": "https://www.youtube.com/c/FRANCE24/live",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
       "nombre": "France 3 Lorraine (1080p)",
       "grupo": "General",
       "url": "http://5.180.164.197:8080/FRANCE3/index.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "France 4",
-      "grupo": "France",
-      "url": "http://176.65.146.100:8047/play/a074/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "France 5",
-      "grupo": "France",
-      "url": "http://145.239.5.177/305/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "France Inter Ⓨ",
-      "grupo": "France",
-      "url": "https://www.youtube.com/c/FranceInter/live",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "franceinfo: Ⓨ",
-      "grupo": "France",
-      "url": "https://www.youtube.com/c/franceinfo/live",
-      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Francophonie24 (1080p)",
@@ -1659,40 +1351,22 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
+      "nombre": "ILTV (720p)",
+      "grupo": "Undefined",
+      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
       "nombre": "KTO (404p) [Not 24/7]",
       "grupo": "Religious",
       "url": "https://live-kto.akamaized.net/hls/live/2033284/KTO/master.m3u8",
       "motivo": "Error conexión (400)"
     },
     {
-      "nombre": "L'Équipe ⒹⒼ",
-      "grupo": "France",
-      "url": "https://www.dailymotion.com/video/x2lefik",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "L'Équipe Ⓨ",
-      "grupo": "France",
-      "url": "https://www.youtube.com/@lequipe/live",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "LCI",
-      "grupo": "France",
-      "url": "http://145.239.5.177/368/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
       "nombre": "LCI HD (1080p)",
       "grupo": "News",
       "url": "http://151.80.18.177:86/LCI_HD/index.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "LCP",
-      "grupo": "France",
-      "url": "https://lcp.fr/le-live-lcp-tnt-5433",
-      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Littoral FM TV (720p)",
@@ -1704,12 +1378,30 @@
       "nombre": "M6 Music (1080p)",
       "grupo": "Music",
       "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "M6 SD (1080p)",
+      "grupo": "Entertainment",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "MCM Pop",
       "grupo": "Music",
       "url": "http://176.65.153.78:8201/play/a070/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "MCM Top (France) (1080p)",
+      "grupo": "Music",
+      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Mezzo (1080p)",
+      "grupo": "Music",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
@@ -1722,7 +1414,13 @@
       "nombre": "Moselle TV (720p) [Not 24/7]",
       "grupo": "General",
       "url": "https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Novelas TV (1080p)",
+      "grupo": "Series",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "NRJ Hits",
@@ -1731,21 +1429,39 @@
       "motivo": "Dominio caído / DNS"
     },
     {
-      "nombre": "Planete+ (1080p)",
+      "nombre": "Piwi+ (1080p)",
       "grupo": "Undefined",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "Public Sénat",
-      "grupo": "France",
-      "url": "https://www.publicsenat.fr/direct",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "RMC Life (ex-Chérie 25)",
-      "grupo": "France",
-      "url": "http://145.239.5.177/333/index.m3u8",
+      "nombre": "Planete+ (1080p)",
+      "grupo": "Undefined",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Planete+ Aventure (1080p)",
+      "grupo": "Undefined",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Planete+ Crime (1080p)",
+      "grupo": "Series",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "RFM TV (1080p)",
+      "grupo": "Undefined",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "RMC Sport 1 (1080p)",
+      "grupo": "Sports",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
@@ -1755,21 +1471,27 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
+      "nombre": "TCM Cinema (1080p)",
+      "grupo": "Movies",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
       "nombre": "TeleGohelle",
       "grupo": "General",
       "url": "https://videas.agglo-lenslievin.fr/index.m3u8",
       "motivo": "Error SSL / Certificado"
     },
     {
-      "nombre": "TF1",
-      "grupo": "France",
-      "url": "http://151.80.18.177:86/TF1_HD/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "nombre": "Teletoon+ (1080p)",
+      "grupo": "Animation;Kids",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "TFX",
-      "grupo": "France",
-      "url": "http://145.239.5.177/315/index.m3u8",
+      "nombre": "TiJi (France) (1080p)",
+      "grupo": "Kids",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
@@ -1779,10 +1501,10 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "TMC",
-      "grupo": "France",
-      "url": "http://151.80.18.177:86/TMC/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "nombre": "TMC (1080p)",
+      "grupo": "General",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Trace Africa (1080p)",
@@ -1881,21 +1603,9 @@
       "motivo": "No encontrado (404)"
     },
     {
-      "nombre": "TV5 Monde Europe",
-      "grupo": "France",
-      "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "TV5 Monde FBS",
-      "grupo": "France",
-      "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "TV5 Monde Info",
-      "grupo": "France",
-      "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8",
+      "nombre": "TV5 Monde (1080p)",
+      "grupo": "Undefined",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
@@ -1920,7 +1630,7 @@
       "nombre": "TVR (France) (720p)",
       "grupo": "Undefined",
       "url": "https://streamtv.cdn.dvmr.fr/TVR/ngrp:tvr.stream_all/master.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "TZiK [Not 24/7]",
@@ -1941,9 +1651,15 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "W9",
-      "grupo": "France",
-      "url": "http://145.239.5.177/331a/index.m3u8",
+      "nombre": "W9 (1080p)",
+      "grupo": "Entertainment",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8",
+      "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Warner TV (France) (1080p)",
+      "grupo": "Movies",
+      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     }
   ]

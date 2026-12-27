@@ -391,6 +391,8 @@ https://ia903101.us.archive.org/0/items/volveralfuturo/Volver%20al%20Futuro.mp4
 https://ia803101.us.archive.org/0/items/volveralfuturo/Volver%20al%20Futuro%20II.mp4
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/doblaje/images/9/9a/Volver_al_Futuro_III_Poster.jpg/revision/latest/thumbnail/width/360/height/360?cb=20201122065552&path-prefix=es" group-title="Película",Volver al Futuro 3 (1990)
 https://ia803101.us.archive.org/0/items/volveralfuturo/Volver%20al%20Futuro%20III.mp4
+#EXTINF:-1 tvg-logo="https://moviepostermexico.com/cdn/shop/files/wonka_ver2_xxlg_1024x1024@2x.jpg?v=1704764859" group-title="Película",Wonka (2023)
+https://archive.org/download/captura-de-pantalla-2023-12-07-21-56-26_202401/Wonka.2023.1080p-Dual-Lat.mkv
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMzJiMjgzYzItMzI3NC00NjQ0LTkyZTMtZTNmNWMyZDIxNjU2XkEyXkFqcGc@._V1_.jpg" group-title="Película",Yo robot (2004)
 https://hugh.cdn.rumble.cloud/video/fw/s8/2/P/E/P/N/PEPNt.aaa.mp4
 #EXTINF:-1 tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/b6/fd/bf/b6fdbf22-8531-8b8c-81a2-8384645b9afd/WTM_H_DD_KA_TT_3840x2160_300dpi_MX.lsr/1200x675.jpg" group-title="Película",¿Quién *&$%! son los Miller? (2013)
@@ -442,9 +444,9 @@ https://ia800705.us.archive.org/13/items/Jolly_Fish_1932/Tom_and_Jerry_Jolly_Fis
 #EXTINF:-1 group-title="Películas",Película sin nombre
 https://ia800908.us.archive.org/11/items/taxi-turvy/taxi-turvy_512kb.mp4
 #EXTINF:-1 group-title="Películas",Película sin nombre
-https://ia800705.us.archive.org/28/items/TheSpiritOf43_56/The_Spirit_of__43_512kb.mp4
-#EXTINF:-1 group-title="Películas",Película sin nombre
 https://archive.org/download/CC_1914_02_02_MakingALiving/CC_1914_02_02_MakingALiving_512kb.mp4
+#EXTINF:-1 group-title="Películas",Película sin nombre
+https://ia800705.us.archive.org/28/items/TheSpiritOf43_56/The_Spirit_of__43_512kb.mp4
 #EXTINF:-1 group-title="Películas",Rodrigo D
 https://ia601900.us.archive.org/13/items/1080pRodrigoD.NoFuturoPeliculaColombianaCompletasinCensuraEnFULLHD1080p30fpsH264128kbitAAC/%5B1080p%5D%20Rodrigo%20D.%20no%20futuro%20-%20Pel%C3%ADcula%20Colombiana%20Completa%20%28sin%20censura%20en%20FULL%20HD%29%20%281080p_30fps_H264-128kbit_AAC%29.mp4
 #EXTINF:-1 group-title="Películas",ted 2
@@ -563,8 +565,6 @@ https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la
 https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E14.mp4
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg" group-title="Películas",Yo soy Betty, la fea - Episodio S01E140
 https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E140.mp4
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg" group-title="Películas",Yo soy Betty, la fea - Episodio S01E141
-https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E141.mp4
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg" group-title="Películas",Yo soy Betty, la fea - Episodio S01E142
 https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E142.mp4
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg" group-title="Películas",Yo soy Betty, la fea - Episodio S01E143
@@ -1387,47 +1387,3 @@ https://ia600607.us.archive.org/21/items/malcolm-el-de-en-medio-s-06/Malcolm%20E
 https://ia600607.us.archive.org/21/items/malcolm-el-de-en-medio-s-06/Malcolm%20El%20De%20En%20Medio%20S06E21.mp4
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 6",Malcolm in the Middle E22
 https://ia600607.us.archive.org/21/items/malcolm-el-de-en-medio-s-06/Malcolm%20El%20De%20En%20Medio%20S06E22.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E01
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E01.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E02
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E02.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E03
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E03.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E04
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E04.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E05
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E05.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E06
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E06.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E07
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E07.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E08
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E08.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E09
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E09.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E10
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E10.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E11
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E11.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E12
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E12.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E13
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E13.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E14
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E14.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E15
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E15.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E16
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E16.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E17
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E17.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E18
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E18.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E19
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E19.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E20
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E20.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E21
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E21.mp4
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Malcom_in_the_middle.jpg/revision/latest?cb=20120219182626" group-title="Temporada 7",Malcolm in the Middle E22
-https://dn720004.ca.archive.org/0/items/malcolm-el-de-en-medio-t-07/Malcolm%20El%20De%20En%20Medio%20T07E22.mp4

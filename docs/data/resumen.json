@@ -1,18 +1,18 @@
 {
-  "ultimaActualizacion": "27/12/2026 09:04",
+  "ultimaActualizacion": "27/12/2026 17:41",
   "listas": [
     {
       "id": "colombia",
       "nombre": "Colombia",
       "fuente": "Fuentes/Colombia",
       "archivoM3U": "colombia.m3u",
-      "actualizadoEn": "27/12/2026 09:04",
+      "actualizadoEn": "27/12/2026 17:42",
       "conteos": {
         "total": 211,
-        "activos": 149,
+        "activos": 144,
         "agregados": 0,
         "recuperados": 2,
-        "eliminados": 62
+        "eliminados": 67
       },
       "fuentes": [
         {
@@ -23,8 +23,8 @@
           "total": 168,
           "unicos": 168,
           "duplicados": 0,
-          "activos": 134,
-          "caidos": 34
+          "activos": 129,
+          "caidos": 39
         },
         {
           "id": "https://www.m3u.cl/lista/CO.m3u",
@@ -39,11 +39,11 @@
         }
       ],
       "stats": {
-        "https": 81,
-        "http": 68,
-        "hls": 147,
+        "https": 82,
+        "http": 62,
+        "hls": 142,
         "continuo": 2,
-        "geoBlocked": 0,
+        "geoBlocked": 1,
         "not247": 8,
         "topGrupos": [
           {
@@ -55,12 +55,12 @@
             "total": 15
           },
           {
-            "nombre": "Entertainment",
-            "total": 14
-          },
-          {
             "nombre": "Religious",
             "total": 13
+          },
+          {
+            "nombre": "Entertainment",
+            "total": 12
           },
           {
             "nombre": "Sports",
@@ -75,14 +75,6 @@
             "total": 5
           },
           {
-            "nombre": "Movies",
-            "total": 4
-          },
-          {
-            "nombre": "Documentary",
-            "total": 4
-          },
-          {
             "nombre": "Kids",
             "total": 4
           },
@@ -91,18 +83,26 @@
             "total": 4
           },
           {
-            "nombre": "Outdoor",
+            "nombre": "Movies",
             "total": 3
+          },
+          {
+            "nombre": "Outdoor",
+            "total": 2
+          },
+          {
+            "nombre": "Documentary",
+            "total": 2
           }
         ],
         "errores": [
           {
             "tipo": "Bloqueado / 403 / HTML",
-            "total": 24
+            "total": 28
           },
           {
             "tipo": "No encontrado (404)",
-            "total": 11
+            "total": 12
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
@@ -128,13 +128,13 @@
       "nombre": "Películas",
       "fuente": "Fuentes/Películas",
       "archivoM3U": "peliculas.m3u",
-      "actualizadoEn": "27/12/2026 09:05",
+      "actualizadoEn": "27/12/2026 17:42",
       "conteos": {
         "total": 777,
-        "activos": 716,
+        "activos": 694,
         "agregados": 0,
         "recuperados": 1,
-        "eliminados": 61
+        "eliminados": 83
       },
       "fuentes": [
         {
@@ -156,25 +156,25 @@
           "total": 720,
           "unicos": 719,
           "duplicados": 1,
-          "activos": 692,
-          "caidos": 27
+          "activos": 670,
+          "caidos": 49
         }
       ],
       "stats": {
-        "https": 664,
+        "https": 642,
         "http": 52,
         "hls": 2,
-        "continuo": 714,
+        "continuo": 692,
         "geoBlocked": 0,
         "not247": 0,
         "topGrupos": [
           {
             "nombre": "Películas",
-            "total": 360
+            "total": 359
           },
           {
             "nombre": "Película",
-            "total": 128
+            "total": 129
           },
           {
             "nombre": "Coraje el Perro Cobarde",
@@ -197,10 +197,6 @@
             "total": 22
           },
           {
-            "nombre": "Temporada 7",
-            "total": 22
-          },
-          {
             "nombre": "Temporada 4",
             "total": 21
           },
@@ -215,12 +211,16 @@
           {
             "nombre": "El Eternauta",
             "total": 6
+          },
+          {
+            "nombre": "Menem",
+            "total": 6
           }
         ],
         "errores": [
           {
             "tipo": "Tiempo agotado (Timeout)",
-            "total": 25
+            "total": 47
           },
           {
             "tipo": "Conexión rechazada (Servidor apagado)",
@@ -242,13 +242,13 @@
       "nombre": "TV en Español",
       "fuente": "Fuentes/TV en Español",
       "archivoM3U": "tv-en-espanol.m3u",
-      "actualizadoEn": "27/12/2026 09:06",
+      "actualizadoEn": "27/12/2026 17:44",
       "conteos": {
-        "total": 3745,
-        "activos": 2683,
-        "agregados": 5,
-        "recuperados": 51,
-        "eliminados": 1062
+        "total": 3711,
+        "activos": 2587,
+        "agregados": 2,
+        "recuperados": 28,
+        "eliminados": 1124
       },
       "fuentes": [
         {
@@ -259,8 +259,8 @@
           "total": 1408,
           "unicos": 1408,
           "duplicados": 0,
-          "activos": 959,
-          "caidos": 449
+          "activos": 951,
+          "caidos": 457
         },
         {
           "id": "https://iptv-org.github.io/iptv/languages/spa.m3u",
@@ -270,8 +270,8 @@
           "total": 2466,
           "unicos": 2018,
           "duplicados": 448,
-          "activos": 1483,
-          "caidos": 535
+          "activos": 1418,
+          "caidos": 600
         },
         {
           "id": "https://mametchikitty.github.io/Listas-IPTV/dibujos-animados.m3u",
@@ -289,105 +289,105 @@
           "nombre": "cine.m3u",
           "url": "https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/cine.m3u",
           "host": "raw.githubusercontent.com",
-          "total": 15,
-          "unicos": 3,
-          "duplicados": 12,
-          "activos": 3,
-          "caidos": 0
+          "total": 20,
+          "unicos": 5,
+          "duplicados": 15,
+          "activos": 4,
+          "caidos": 1
         },
         {
           "id": "https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/cine_canales.m3u",
           "nombre": "cine_canales.m3u",
           "url": "https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/cine_canales.m3u",
           "host": "raw.githubusercontent.com",
-          "total": 52,
-          "unicos": 37,
-          "duplicados": 15,
-          "activos": 25,
-          "caidos": 12
+          "total": 1,
+          "unicos": 1,
+          "duplicados": 0,
+          "activos": 1,
+          "caidos": 0
         }
       ],
       "stats": {
-        "https": 2294,
-        "http": 389,
-        "hls": 2265,
+        "https": 2273,
+        "http": 314,
+        "hls": 2169,
         "continuo": 418,
-        "geoBlocked": 50,
-        "not247": 230,
+        "geoBlocked": 42,
+        "not247": 229,
         "topGrupos": [
           {
             "nombre": "General",
-            "total": 560
+            "total": 551
           },
           {
             "nombre": "Otros",
-            "total": 201
-          },
-          {
-            "nombre": "Undefined",
-            "total": 134
+            "total": 203
           },
           {
             "nombre": "Entretenimiento",
-            "total": 132
+            "total": 131
+          },
+          {
+            "nombre": "Undefined",
+            "total": 127
           },
           {
             "nombre": "Music",
-            "total": 123
-          },
-          {
-            "nombre": "Entertainment",
-            "total": 122
+            "total": 120
           },
           {
             "nombre": "Música",
-            "total": 121
+            "total": 117
           },
           {
             "nombre": "Religious",
             "total": 109
           },
           {
+            "nombre": "Entertainment",
+            "total": 108
+          },
+          {
             "nombre": "Cine y Series",
-            "total": 107
+            "total": 105
           },
           {
             "nombre": "Onegai My Melody",
             "total": 104
           },
           {
-            "nombre": "Movies",
+            "nombre": "News",
             "total": 66
           },
           {
-            "nombre": "News",
-            "total": 65
+            "nombre": "MÉXICO",
+            "total": 58
           }
         ],
         "errores": [
           {
             "tipo": "Bloqueado / 403 / HTML",
-            "total": 458
+            "total": 511
           },
           {
             "tipo": "No encontrado (404)",
-            "total": 324
+            "total": 327
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
-            "total": 86
+            "total": 91
           },
           {
             "tipo": "Error SSL / Certificado",
-            "total": 74
+            "total": 73
           },
           {
             "tipo": "Conexión rechazada (Servidor apagado)",
-            "total": 37
+            "total": 36
           },
           {
             "tipo": "Error conexión (429)",
-            "total": 27
+            "total": 28
           },
           {
             "tipo": "Dominio caído / DNS",
@@ -395,14 +395,18 @@
           },
           {
             "tipo": "Error conexión (400)",
-            "total": 8
-          },
-          {
-            "tipo": "Error conexión (504)",
-            "total": 3
+            "total": 6
           },
           {
             "tipo": "Error conexión (502)",
+            "total": 5
+          },
+          {
+            "tipo": "Error de conexión genérico",
+            "total": 4
+          },
+          {
+            "tipo": "Error conexión (504)",
             "total": 3
           },
           {
@@ -414,11 +418,11 @@
             "total": 3
           },
           {
-            "tipo": "Error de conexión genérico",
-            "total": 3
+            "tipo": "Error conexión (530)",
+            "total": 2
           },
           {
-            "tipo": "Error conexión (530)",
+            "tipo": "Conexión interrumpida por el servidor",
             "total": 2
           },
           {
@@ -427,10 +431,6 @@
           },
           {
             "tipo": "Error conexión (421)",
-            "total": 1
-          },
-          {
-            "tipo": "Conexión interrumpida por el servidor",
             "total": 1
           }
         ]
@@ -441,13 +441,13 @@
       "nombre": "TV en Francés",
       "fuente": "Fuentes/TV en Francés",
       "archivoM3U": "tv-en-frances.m3u",
-      "actualizadoEn": "27/12/2026 09:07",
+      "actualizadoEn": "27/12/2026 17:44",
       "conteos": {
-        "total": 273,
-        "activos": 205,
-        "agregados": 0,
-        "recuperados": 14,
-        "eliminados": 68
+        "total": 246,
+        "activos": 159,
+        "agregados": 1,
+        "recuperados": 2,
+        "eliminados": 87
       },
       "fuentes": [
         {
@@ -458,90 +458,98 @@
           "total": 245,
           "unicos": 245,
           "duplicados": 0,
-          "activos": 201,
-          "caidos": 44
+          "activos": 158,
+          "caidos": 87
         },
         {
           "id": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_france.m3u8",
           "nombre": "playlist_france.m3u8",
           "url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_france.m3u8",
           "host": "raw.githubusercontent.com",
-          "total": 34,
-          "unicos": 28,
-          "duplicados": 6,
-          "activos": 4,
-          "caidos": 24
+          "total": 1,
+          "unicos": 1,
+          "duplicados": 0,
+          "activos": 1,
+          "caidos": 0
         }
       ],
       "stats": {
-        "https": 173,
-        "http": 32,
-        "hls": 203,
-        "continuo": 2,
+        "https": 155,
+        "http": 4,
+        "hls": 158,
+        "continuo": 1,
         "geoBlocked": 1,
         "not247": 3,
         "topGrupos": [
           {
-            "nombre": "Movies",
-            "total": 26
-          },
-          {
             "nombre": "General",
-            "total": 23
+            "total": 22
           },
           {
-            "nombre": "Series",
-            "total": 21
-          },
-          {
-            "nombre": "News",
+            "nombre": "Movies",
             "total": 20
           },
           {
-            "nombre": "Entertainment",
+            "nombre": "Series",
             "total": 19
           },
           {
+            "nombre": "Entertainment",
+            "total": 14
+          },
+          {
             "nombre": "Undefined",
-            "total": 17
+            "total": 12
           },
           {
             "nombre": "Kids",
-            "total": 13
-          },
-          {
-            "nombre": "Sports",
             "total": 11
           },
           {
-            "nombre": "Music",
-            "total": 9
+            "nombre": "News",
+            "total": 10
           },
           {
-            "nombre": "Documentary",
+            "nombre": "Sports",
             "total": 8
           },
           {
-            "nombre": "Animation;Kids",
-            "total": 5
+            "nombre": "Music",
+            "total": 7
+          },
+          {
+            "nombre": "Documentary",
+            "total": 7
           },
           {
             "nombre": "Animation",
             "total": 4
+          },
+          {
+            "nombre": "Animation;Kids",
+            "total": 3
           }
         ],
         "errores": [
           {
             "tipo": "Bloqueado / 403 / HTML",
-            "total": 41
+            "total": 64
           },
           {
             "tipo": "Tiempo agotado (Timeout)",
-            "total": 16
+            "total": 9
           },
           {
             "tipo": "No encontrado (404)",
-            "total": 5
+            "total": 4
+          },
+          {
+            "tipo": "Error conexión (429)",
+            "total": 2
+          },
+          {
+            "tipo": "Error conexión (503)",
+            "total": 2
           },
           {
             "tipo": "Error SSL / Certificado",
@@ -568,6 +576,54 @@
     }
   ],
   "historial": [
+    {
+      "nombreLista": "Colombia",
+      "fecha": "27/12/2026 17:42",
+      "tipoEjecucion": "Automático semanal",
+      "conteos": {
+        "total": 211,
+        "activos": 144,
+        "agregados": 0,
+        "recuperados": 2,
+        "eliminados": 67
+      }
+    },
+    {
+      "nombreLista": "Películas",
+      "fecha": "27/12/2026 17:42",
+      "tipoEjecucion": "Automático semanal",
+      "conteos": {
+        "total": 777,
+        "activos": 694,
+        "agregados": 0,
+        "recuperados": 1,
+        "eliminados": 83
+      }
+    },
+    {
+      "nombreLista": "TV en Español",
+      "fecha": "27/12/2026 17:44",
+      "tipoEjecucion": "Automático semanal",
+      "conteos": {
+        "total": 3711,
+        "activos": 2587,
+        "agregados": 2,
+        "recuperados": 28,
+        "eliminados": 1124
+      }
+    },
+    {
+      "nombreLista": "TV en Francés",
+      "fecha": "27/12/2026 17:44",
+      "tipoEjecucion": "Automático semanal",
+      "conteos": {
+        "total": 246,
+        "activos": 159,
+        "agregados": 1,
+        "recuperados": 2,
+        "eliminados": 87
+      }
+    },
     {
       "nombreLista": "Colombia",
       "fecha": "27/12/2026 09:04",
@@ -878,54 +934,6 @@
         "agregados": 0,
         "recuperados": 12,
         "eliminados": 60
-      }
-    },
-    {
-      "nombreLista": "TV en Español",
-      "fecha": "24/12/2026 09:31",
-      "tipoEjecucion": "Automático semanal",
-      "conteos": {
-        "total": 3738,
-        "activos": 2717,
-        "agregados": 0,
-        "recuperados": 34,
-        "eliminados": 1021
-      }
-    },
-    {
-      "nombreLista": "TV en Francés",
-      "fecha": "24/12/2026 09:31",
-      "tipoEjecucion": "Automático semanal",
-      "conteos": {
-        "total": 272,
-        "activos": 194,
-        "agregados": 0,
-        "recuperados": 0,
-        "eliminados": 78
-      }
-    },
-    {
-      "nombreLista": "Colombia",
-      "fecha": "23/12/2026 18:35",
-      "tipoEjecucion": "Automático semanal",
-      "conteos": {
-        "total": 215,
-        "activos": 151,
-        "agregados": 0,
-        "recuperados": 0,
-        "eliminados": 64
-      }
-    },
-    {
-      "nombreLista": "Películas",
-      "fecha": "23/12/2026 18:36",
-      "tipoEjecucion": "Automático semanal",
-      "conteos": {
-        "total": 777,
-        "activos": 705,
-        "agregados": 0,
-        "recuperados": 0,
-        "eliminados": 72
       }
     }
   ]
