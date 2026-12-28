@@ -624,13 +624,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://play-lh.googleusercontent.com/LxqKKdHe7goj6v1Plh5aYl4qN-CaXmOhtsaaFx-aZLBpjd4Ds6tnpPWFN3073bBUARY\" group-title=\"Película\",Chiquito pero peligroso (2006)"
     },
     {
-      "nombre": "Como si fuera la primera vez (2004)",
-      "grupo": "Película",
-      "url": "https://dn721803.ca.archive.org/0/items/50-10-v-veez-z-2004-1080p-3-52-gb/50%201%E2%81%B0%20vVEezZ%20%282004%29%201080p%203%2C52%20GB.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvNLmHF7KI3WPUq3NCk2Njpd7cC7vrcVU5-w&s\" group-title=\"Película\",Como si fuera la primera vez (2004)"
-    },
-    {
       "nombre": "Cruella (2021)",
       "grupo": "Película",
       "url": "https://69t.btv.mx/69T/32T/ENG-MOVIE/PEL/Peliculasa2022/P3L1CUL4S/Cruella%20%282021%29.mp4",
@@ -1543,7 +1536,7 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800705.us.archive.org/13/items/Jolly_Fish_1932/Tom_and_Jerry_Jolly_Fish_1932_512kb.mp4",
+      "url": "https://archive.org/download/CC_1914_02_02_MakingALiving/CC_1914_02_02_MakingALiving_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
@@ -1557,7 +1550,7 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://archive.org/download/CC_1914_02_02_MakingALiving/CC_1914_02_02_MakingALiving_512kb.mp4",
+      "url": "https://ia800705.us.archive.org/13/items/Jolly_Fish_1932/Tom_and_Jerry_Jolly_Fish_1932_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
@@ -1567,13 +1560,6 @@
       "url": "https://ia800705.us.archive.org/28/items/TheSpiritOf43_56/The_Spirit_of__43_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
-    },
-    {
-      "nombre": "Rodrigo D",
-      "grupo": "Películas",
-      "url": "https://ia601900.us.archive.org/13/items/1080pRodrigoD.NoFuturoPeliculaColombianaCompletasinCensuraEnFULLHD1080p30fpsH264128kbitAAC/%5B1080p%5D%20Rodrigo%20D.%20no%20futuro%20-%20Pel%C3%ADcula%20Colombiana%20Completa%20%28sin%20censura%20en%20FULL%20HD%29%20%281080p_30fps_H264-128kbit_AAC%29.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 group-title=\"Películas\",Rodrigo D"
     },
     {
       "nombre": "ted 2",
@@ -1863,13 +1849,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E125"
     },
     {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E126",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E126.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E126"
-    },
-    {
       "nombre": "Yo soy Betty, la fea - Episodio S01E127",
       "grupo": "Películas",
       "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E127.mp4",
@@ -1980,6 +1959,13 @@
       "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E140.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E140"
+    },
+    {
+      "nombre": "Yo soy Betty, la fea - Episodio S01E141",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E141.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E141"
     },
     {
       "nombre": "Yo soy Betty, la fea - Episodio S01E142",
@@ -3331,13 +3317,6 @@
       "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E317.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E317"
-    },
-    {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E318",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E318.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E318"
     },
     {
       "nombre": "Yo soy Betty, la fea - Episodio S01E319",
@@ -4862,11 +4841,11 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Wonka (2023)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/captura-de-pantalla-2023-12-07-21-56-26_202401/Wonka.2023.1080p-Dual-Lat.mkv",
+      "nombre": "Yo soy Betty, la fea - Episodio S01E141",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E141.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://moviepostermexico.com/cdn/shop/files/wonka_ver2_xxlg_1024x1024@2x.jpg?v=1704764859\" group-title=\"Película\",Wonka (2023)"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E141"
     }
   ],
   "eliminados": [
@@ -4929,6 +4908,12 @@
       "grupo": "Películas",
       "url": "https://ia803205.us.archive.org/9/items/classic-cinema-1/classic-cinema-3.mp4",
       "motivo": "No encontrado (404)"
+    },
+    {
+      "nombre": "Como si fuera la primera vez (2004)",
+      "grupo": "Película",
+      "url": "https://dn721803.ca.archive.org/0/items/50-10-v-veez-z-2004-1080p-3-52-gb/50%201%E2%81%B0%20vVEezZ%20%282004%29%201080p%203%2C52%20GB.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "conversaciones con mama",
@@ -5291,6 +5276,12 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
+      "nombre": "Rodrigo D",
+      "grupo": "Películas",
+      "url": "https://ia601900.us.archive.org/13/items/1080pRodrigoD.NoFuturoPeliculaColombianaCompletasinCensuraEnFULLHD1080p30fpsH264128kbitAAC/%5B1080p%5D%20Rodrigo%20D.%20no%20futuro%20-%20Pel%C3%ADcula%20Colombiana%20Completa%20%28sin%20censura%20en%20FULL%20HD%29%20%281080p_30fps_H264-128kbit_AAC%29.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
       "nombre": "ser una miss",
       "grupo": "Películas",
       "url": "https://ia801704.us.archive.org/10/items/ser-una-miss/Ser%20una%20Miss.mp4",
@@ -5318,7 +5309,7 @@
       "nombre": "Up (2009)",
       "grupo": "Película",
       "url": "https://dn720004.ca.archive.org/0/items/Up.2009.720p.BluRay.x264.YIFY/Up.2009.720p.BluRay.x264.YIFY.mp4",
-      "motivo": "Bloqueado / 403 / HTML"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "video musical Guns_N_Roses_Welcome_To_The_Jungle",
@@ -5363,9 +5354,15 @@
       "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E141",
+      "nombre": "Yo soy Betty, la fea - Episodio S01E126",
       "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E141.mp4",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E126.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Yo soy Betty, la fea - Episodio S01E318",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E318.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     }
   ]
