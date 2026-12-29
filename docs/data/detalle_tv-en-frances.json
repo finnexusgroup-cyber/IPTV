@@ -22,32 +22,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Mangas.fr@SD\" tvg-logo=\"https://i.imgur.com/wmmEOza.png\" group-title=\"Animation\",Mangas (720p)"
     },
     {
-      "nombre": "One Piece FR",
-      "grupo": "Animation",
-      "url": "https://jmp2.uk/plu-6380c94947c72b0007ee9a13.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"OnePiece.us@FR\" tvg-logo=\"https://i.imgur.com/XsvbAWR.png\" group-title=\"Animation\",One Piece FR"
-    },
-    {
-      "nombre": "Detective Conan France (720p)",
-      "grupo": "Animation;Kids",
-      "url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"DetectiveConan.us@France\" tvg-logo=\"https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512\" group-title=\"Animation;Kids\",Detective Conan France (720p)"
-    },
-    {
       "nombre": "Mr Bean Animated FR (1080p)",
       "grupo": "Animation;Kids",
       "url": "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"MrBeanAnimated.uk@FR\" tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png\" group-title=\"Animation;Kids\",Mr Bean Animated FR (1080p)"
-    },
-    {
-      "nombre": "Pluto TV Retro Toons",
-      "grupo": "Animation;Kids",
-      "url": "https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVRetroToons.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png\" group-title=\"Animation;Kids\",Pluto TV Retro Toons"
     },
     {
       "nombre": "Automoto la chaine (720p)",
@@ -78,39 +57,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"ComedyCentral.fr@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png\" group-title=\"Comedy\",Comedy Central (France) HD (720p)"
     },
     {
-      "nombre": "Pluto TV Comedie",
-      "grupo": "Comedy",
-      "url": "https://jmp2.uk/plu-5f8eb91bb9b9e7000817e67f.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVComedie.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/5f8eb91bb9b9e7000817e67f/colorLogoPNG.png\" group-title=\"Comedy\",Pluto TV Comedie"
-    },
-    {
-      "nombre": "Pluto TV Comedies Cultes",
-      "grupo": "Comedy;Movies",
-      "url": "https://jmp2.uk/plu-67b4b2d976a934282e92d71c.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVComediesCultes.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/67b4b2d976a934282e92d71c/colorLogoPNG.png\" group-title=\"Comedy;Movies\",Pluto TV Comedies Cultes"
-    },
-    {
-      "nombre": "Pluto TV Cuisine",
-      "grupo": "Cooking;Lifestyle",
-      "url": "https://jmp2.uk/plu-5f8ed48146ba9e00078424b6.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVCuisine.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/5f8ed48146ba9e00078424b6/colorLogoPNG_1733440509319.png\" group-title=\"Cooking;Lifestyle\",Pluto TV Cuisine"
-    },
-    {
       "nombre": "zenith (1080p)",
       "grupo": "Culture;General",
       "url": "https://live.azenagroup.com/zenith/index.ll.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"zenith.fr@HD\" tvg-logo=\"https://znth.tv/images/logo.png\" group-title=\"Culture;General\",zenith (1080p)"
-    },
-    {
-      "nombre": "Dossiers FBI",
-      "grupo": "Documentary",
-      "url": "https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"DossiersFBI.us@France\" tvg-logo=\"https://i.imgur.com/8Zx6dA7.png\" group-title=\"Documentary\",Dossiers FBI"
     },
     {
       "nombre": "Histoire TV (720p)",
@@ -132,27 +83,6 @@
       "url": "https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"NatureTime.ca@France\" tvg-logo=\"https://i.imgur.com/72JmyjM.png\" group-title=\"Documentary\",NatureTime France (1080p)"
-    },
-    {
-      "nombre": "Pluto TV Animaux",
-      "grupo": "Documentary",
-      "url": "https://jmp2.uk/plu-60925a44f0350600075a1fdc.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVAnimaux.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoPNG.png\" group-title=\"Documentary\",Pluto TV Animaux"
-    },
-    {
-      "nombre": "Pluto TV Aventure",
-      "grupo": "Documentary",
-      "url": "https://jmp2.uk/plu-611e7811eb9daf000764cbfd.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVAventure.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/611e7811eb9daf000764cbfd/colorLogoPNG.png\" group-title=\"Documentary\",Pluto TV Aventure"
-    },
-    {
-      "nombre": "Pluto TV Histoire (720p)",
-      "grupo": "Documentary",
-      "url": "https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVHistoire.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoPNG.png\" group-title=\"Documentary\",Pluto TV Histoire (720p)"
     },
     {
       "nombre": "Animaux (720p)",
@@ -204,41 +134,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"MTV.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png\" group-title=\"Entertainment\",MTV (France) (720p)"
     },
     {
-      "nombre": "MTV CLASSICS",
-      "grupo": "Entertainment",
-      "url": "https://jmp2.uk/plu-5f92b56a367e170007cd43f4.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"MTVCLASSICS.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/5f92b56a367e170007cd43f4/colorLogoPNG.png\" group-title=\"Entertainment\",MTV CLASSICS"
-    },
-    {
-      "nombre": "Pluto TV ANIME GO!",
-      "grupo": "Entertainment",
-      "url": "https://jmp2.uk/plu-691b3669c48674840c3b832a.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVANIMEGO.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/691b3669c48674840c3b832a/colorLogoPNG_1778491402325.png\" group-title=\"Entertainment\",Pluto TV ANIME GO!"
-    },
-    {
-      "nombre": "Pluto TV French Collection",
-      "grupo": "Entertainment",
-      "url": "https://jmp2.uk/plu-62f3e0522443200008c567d7.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVFrenchCollection.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/62f3e0522443200008c567d7/colorLogoPNG.png\" group-title=\"Entertainment\",Pluto TV French Collection"
-    },
-    {
-      "nombre": "Pluto TV Inside",
-      "grupo": "Entertainment",
-      "url": "https://jmp2.uk/plu-5f8ed3892ed7bb000741a1d2.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVInside.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/5f8ed3892ed7bb000741a1d2/colorLogoPNG.png\" group-title=\"Entertainment\",Pluto TV Inside"
-    },
-    {
-      "nombre": "Pluto TV Telerealite France",
-      "grupo": "Entertainment",
-      "url": "https://jmp2.uk/plu-699865ccac36b147e74619fe.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVTelerealiteFrance.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/699865ccac36b147e74619fe/colorLogoPNG_1779788356699.png\" group-title=\"Entertainment\",Pluto TV Telerealite France"
-    },
-    {
       "nombre": "RTL9 (720p)",
       "grupo": "Entertainment",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8",
@@ -265,13 +160,6 @@
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"W9.fr@SD\" tvg-logo=\"https://i.imgur.com/reYeMuE.png\" group-title=\"Entertainment\",W9 (1080p)"
-    },
-    {
-      "nombre": "Y'a que la verite qui compte",
-      "grupo": "Entertainment",
-      "url": "https://jmp2.uk/plu-612e044c970e6f00083bcf3b.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Yaquelaveritequicompte.us@France\" tvg-logo=\"https://i.imgur.com/MDHN2Vc.png\" group-title=\"Entertainment\",Y'a que la verite qui compte"
     },
     {
       "nombre": "Zee One French (720p)",
@@ -470,13 +358,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"viaTelePaese.fr@SD\" tvg-logo=\"https://i.imgur.com/TLZsAKK.png\" group-title=\"General\",viaTelePaese (720p)"
     },
     {
-      "nombre": "Boomerang (France) HD (720p)",
-      "grupo": "Kids",
-      "url": "http://41.205.93.154/BOOMERANG/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Boomerang.fr@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png\" group-title=\"Kids\",Boomerang (France) HD (720p)"
-    },
-    {
       "nombre": "Caillou",
       "grupo": "Kids",
       "url": "https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8",
@@ -526,41 +407,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Nicktoons.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg\" group-title=\"Kids\",Nicktoons (France) (720p)"
     },
     {
-      "nombre": "Pluto TV Kids Classics FR (720p)",
-      "grupo": "Kids",
-      "url": "https://jmp2.uk/plu-654a58dbf9cc82000868f0fb.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVKidsClassics.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png\" group-title=\"Kids\",Pluto TV Kids Classics FR (720p)"
-    },
-    {
-      "nombre": "Pluto TV Super Kids",
-      "grupo": "Kids",
-      "url": "https://jmp2.uk/plu-652557d93fd33c000802f995.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVSuperKids.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/652557d93fd33c000802f995/colorLogoPNG_1733440546104.png\" group-title=\"Kids\",Pluto TV Super Kids"
-    },
-    {
-      "nombre": "Pluto TV Teen FR (720p)",
-      "grupo": "Kids",
-      "url": "https://jmp2.uk/plu-5f8eb99ff17815000784a3b0.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVTeen.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png\" group-title=\"Kids\",Pluto TV Teen FR (720p)"
-    },
-    {
-      "nombre": "Pluto TV Toons FR (720p)",
-      "grupo": "Kids",
-      "url": "https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVToons.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/6880aa28164eb4890282e803/colorLogoPNG_1760522020317.png\" group-title=\"Kids\",Pluto TV Toons FR (720p)"
-    },
-    {
-      "nombre": "Inazuma Eleven",
-      "grupo": "Kids;Series",
-      "url": "https://jmp2.uk/plu-632c6df43d2bc5000751f621.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"InazumaEleven.us@France\" tvg-logo=\"https://i.imgur.com/pLv0T3D.png\" group-title=\"Kids;Series\",Inazuma Eleven"
-    },
-    {
       "nombre": "LCP (720p)",
       "grupo": "Legislative",
       "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8",
@@ -587,13 +433,6 @@
       "url": "https://srv.webtvmanager.fr:3697/stream/play.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"HANDICAPTV.fr@SD\" tvg-logo=\"https://i.imgur.com/vXbAeD0.png\" group-title=\"Lifestyle\",HANDICAP TV"
-    },
-    {
-      "nombre": "Voyages & Saveurs (720p)",
-      "grupo": "Lifestyle;Travel",
-      "url": "https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"VoyagesSaveurs.es@FR\" tvg-logo=\"https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/colorLogoPNG_1749650211442.png\" group-title=\"Lifestyle;Travel\",Voyages & Saveurs (720p)"
     },
     {
       "nombre": "Action (540p)",
@@ -652,46 +491,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CineNanar.fr@SD\" tvg-logo=\"https://i.imgur.com/YnUZd3W.png\" group-title=\"Movies\",Cine Nanar (1080p)"
     },
     {
-      "nombre": "Cine Retro by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-5f8ed168f72fcd0007e56269.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineRetrobyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/5f8ed168f72fcd0007e56269/colorLogoPNG_1751272859383.png\" group-title=\"Movies\",Cine Retro by Pluto TV"
-    },
-    {
-      "nombre": "Cine Romance by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineRomancebyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60812fc8539963000707d1e1/colorLogoPNG_1775048649580.png\" group-title=\"Movies\",Cine Romance by Pluto TV"
-    },
-    {
-      "nombre": "Cine Sci-Fi by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineSciFibyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60c34592c911890007f29a73/colorLogoPNG.png\" group-title=\"Movies\",Cine Sci-Fi by Pluto TV"
-    },
-    {
-      "nombre": "Cine Thrillers by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineThrillersbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60c3472a51a2050008dad272/colorLogoPNG_1751272093012.png\" group-title=\"Movies\",Cine Thrillers by Pluto TV"
-    },
-    {
       "nombre": "Cine Western (France) (1080p)",
       "grupo": "Movies",
       "url": "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CineWestern.fr@SD\" tvg-logo=\"https://i.imgur.com/tteOFkL.png\" group-title=\"Movies\",Cine Western (France) (1080p)"
-    },
-    {
-      "nombre": "Cine Western by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineWesternbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoPNG_1751272826143.png\" group-title=\"Movies\",Cine Western by Pluto TV"
     },
     {
       "nombre": "Cine+ Classic (1080p)",
@@ -741,13 +545,6 @@
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"TF1SeriesFilms.fr@SD\" tvg-logo=\"https://i.imgur.com/4CJIDKQ.png\" group-title=\"Movies\",TF1 Series Films (1080p)"
-    },
-    {
-      "nombre": "Pluto TV 90's Classics",
-      "grupo": "Movies;Series",
-      "url": "https://jmp2.uk/plu-66b4990746762a00084c2f78.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTV90sClassics.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/66b4990746762a00084c2f78/colorLogoPNG.png\" group-title=\"Movies;Series\",Pluto TV 90's Classics"
     },
     {
       "nombre": "Air Connect TV (576p)",
@@ -939,116 +736,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"FrequenceNovelas.fr@SD\" tvg-logo=\"https://i.imgur.com/fEjNAps.png\" group-title=\"Series\",Frequence Novelas (1080p)"
     },
     {
-      "nombre": "Helene et les garcons",
-      "grupo": "Series",
-      "url": "https://jmp2.uk/plu-604f8de01b479400078fb1e7.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Heleneetlesgarcons.us@France\" tvg-logo=\"https://i.imgur.com/EjjzjF9.png\" group-title=\"Series\",Helene et les garcons"
-    },
-    {
-      "nombre": "Investigation by Pluto TV",
-      "grupo": "Series",
-      "url": "https://jmp2.uk/plu-6683cd2fca74680008772545.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"InvestigationbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/6683cd2fca74680008772545/colorLogoPNG_1747399523793.png\" group-title=\"Series\",Investigation by Pluto TV"
-    },
-    {
-      "nombre": "Le miracle de l'amour",
-      "grupo": "Series",
-      "url": "https://jmp2.uk/plu-60549c238c3f21000753d3e0.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Lemiracledelamour.us@France\" tvg-logo=\"https://i.imgur.com/3Xz4hjD.png\" group-title=\"Series\",Le miracle de l'amour"
-    },
-    {
-      "nombre": "Les Annees fac",
-      "grupo": "Series",
-      "url": "https://jmp2.uk/plu-60afae68a7fc50000737186d.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"LesAnneesfac.us@France\" tvg-logo=\"https://i.imgur.com/M1OjaB0.png\" group-title=\"Series\",Les Annees fac"
-    },
-    {
-      "nombre": "Les filles d'a cote",
-      "grupo": "Series",
-      "url": "https://jmp2.uk/plu-60549d97cd7b090007c73314.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"Lesfillesdacote.us@France\" tvg-logo=\"https://i.imgur.com/dxipSaQ.png\" group-title=\"Series\",Les filles d'a cote"
-    },
-    {
-      "nombre": "Les Nouveaux Detectives",
-      "grupo": "Series",
-      "url": "https://jmp2.uk/plu-5f8edb6df1ebb800072edf10.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"LesNouveauxDetectives.us@France\" tvg-logo=\"https://i.imgur.com/ego8ozn.png\" group-title=\"Series\",Les Nouveaux Detectives"
-    },
-    {
-      "nombre": "Louis La Brocante",
-      "grupo": "Series",
-      "url": "https://jmp2.uk/plu-5f8ed6d569d2d4000864a976.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"LouisLaBrocante.us@France\" tvg-logo=\"https://i.imgur.com/I1w7rFb.png\" group-title=\"Series\",Louis La Brocante"
-    },
-    {
-      "nombre": "Pluto TV Brigade Criminelle",
-      "grupo": "Series",
-      "url": "https://jmp2.uk/plu-684bf01df7d8b74b625b7dd1.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVBrigadeCriminelle.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/684bf01df7d8b74b625b7dd1/colorLogoPNG_1753890939606.png\" group-title=\"Series\",Pluto TV Brigade Criminelle"
-    },
-    {
-      "nombre": "Pluto TV Dating (720p)",
-      "grupo": "Series",
-      "url": "https://jmp2.uk/plu-682318568e6c0f2f6c6e0038.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVDating.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/682318568e6c0f2f6c6e0038/colorLogoPNG_1750772750435.png\" group-title=\"Series\",Pluto TV Dating (720p)"
-    },
-    {
-      "nombre": "Pluto TV Polar",
-      "grupo": "Series",
-      "url": "https://jmp2.uk/plu-5f8ed4dbf6bb0800071ffbcb.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVPolar.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/5f8ed4dbf6bb0800071ffbcb/colorLogoPNG.png\" group-title=\"Series\",Pluto TV Polar"
-    },
-    {
-      "nombre": "Pluto TV Series Fantastiques",
-      "grupo": "Series",
-      "url": "https://jmp2.uk/plu-625ec7a1c853fd00073b38fd.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"PlutoTVSeriesFantastiques.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/625ec7a1c853fd00073b38fd/colorLogoPNG_1775048560569.png\" group-title=\"Series\",Pluto TV Series Fantastiques"
-    },
-    {
-      "nombre": "Series by Pluto TV",
-      "grupo": "Series",
-      "url": "https://jmp2.uk/plu-5f8ed2d1c34c2300073bf02c.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"SeriesbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/5f8ed2d1c34c2300073bf02c/colorLogoPNG_1775048963457.png\" group-title=\"Series\",Series by Pluto TV"
-    },
-    {
       "nombre": "Sony One Blacklist (1080p)",
       "grupo": "Series",
       "url": "https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"SonyOneBlacklist.fr@HD\" tvg-logo=\"https://i.imgur.com/uJC8rXr.png\" group-title=\"Series\",Sony One Blacklist (1080p)"
-    },
-    {
-      "nombre": "Tout le monde deteste Chris",
-      "grupo": "Series",
-      "url": "https://jmp2.uk/plu-67b4b4a21a5ca760802d25fd.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"ToutlemondedetesteChris.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/67b4b4a21a5ca760802d25fd/colorLogoPNG_1747394750060.png\" group-title=\"Series\",Tout le monde deteste Chris"
-    },
-    {
-      "nombre": "True Crime by Pluto TV",
-      "grupo": "Series",
-      "url": "https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TrueCrimebyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/5f914f4b36d67d0007a91a04/colorLogoPNG.png\" group-title=\"Series\",True Crime by Pluto TV"
-    },
-    {
-      "nombre": "Walker Texas Ranger",
-      "grupo": "Series",
-      "url": "https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"WalkerTexasRanger.us@France\" tvg-logo=\"https://i.imgur.com/0N7EhuD.png\" group-title=\"Series\",Walker Texas Ranger"
     },
     {
       "nombre": "beIN Sports 2 France",
@@ -1317,10 +1009,46 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "Boomerang (France) HD (720p)",
+      "grupo": "Kids",
+      "url": "http://41.205.93.154/BOOMERANG/index.m3u8",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "BTL TV (Netherlands) (1080p)",
       "grupo": "Religious",
       "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Cine Retro by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-5f8ed168f72fcd0007e56269.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Cine Romance by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Cine Sci-Fi by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Cine Thrillers by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Cine Western by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8",
+      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "CNews Ⓓ",
@@ -1335,10 +1063,22 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "Detective Conan France (720p)",
+      "grupo": "Animation;Kids",
+      "url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
       "nombre": "Disney Jr. (France) (1080p)",
       "grupo": "Kids",
       "url": "http://151.80.18.177:86/Disney_Junior_HD/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "No encontrado (404)"
+    },
+    {
+      "nombre": "Dossiers FBI",
+      "grupo": "Documentary",
+      "url": "https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8",
+      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "Euronews Français Ⓨ",
@@ -1395,10 +1135,28 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
+      "nombre": "Helene et les garcons",
+      "grupo": "Series",
+      "url": "https://jmp2.uk/plu-604f8de01b479400078fb1e7.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
       "nombre": "ILTV (720p)",
       "grupo": "Undefined",
       "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Inazuma Eleven",
+      "grupo": "Kids;Series",
+      "url": "https://jmp2.uk/plu-632c6df43d2bc5000751f621.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Investigation by Pluto TV",
+      "grupo": "Series",
+      "url": "https://jmp2.uk/plu-6683cd2fca74680008772545.m3u8",
+      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "KTO (404p) [Not 24/7]",
@@ -1437,10 +1195,40 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "Le miracle de l'amour",
+      "grupo": "Series",
+      "url": "https://jmp2.uk/plu-60549c238c3f21000753d3e0.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Les Annees fac",
+      "grupo": "Series",
+      "url": "https://jmp2.uk/plu-60afae68a7fc50000737186d.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Les filles d'a cote",
+      "grupo": "Series",
+      "url": "https://jmp2.uk/plu-60549d97cd7b090007c73314.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Les Nouveaux Detectives",
+      "grupo": "Series",
+      "url": "https://jmp2.uk/plu-5f8edb6df1ebb800072edf10.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
       "nombre": "Littoral FM TV (720p)",
       "grupo": "Music",
       "url": "https://live.creacast.com/littoralfm-ch1/stream/playlist.m3u8",
       "motivo": "No encontrado (404)"
+    },
+    {
+      "nombre": "Louis La Brocante",
+      "grupo": "Series",
+      "url": "https://jmp2.uk/plu-5f8ed6d569d2d4000864a976.m3u8",
+      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "MCM Pop",
@@ -1467,10 +1255,142 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "MTV CLASSICS",
+      "grupo": "Entertainment",
+      "url": "https://jmp2.uk/plu-5f92b56a367e170007cd43f4.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
       "nombre": "NRJ Hits",
       "grupo": "Music",
       "url": "https://test.946985.filegear-sg.me/proxy/a23981548880f405",
       "motivo": "Dominio caído / DNS"
+    },
+    {
+      "nombre": "One Piece FR",
+      "grupo": "Animation",
+      "url": "https://jmp2.uk/plu-6380c94947c72b0007ee9a13.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV 90's Classics",
+      "grupo": "Movies;Series",
+      "url": "https://jmp2.uk/plu-66b4990746762a00084c2f78.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Animaux",
+      "grupo": "Documentary",
+      "url": "https://jmp2.uk/plu-60925a44f0350600075a1fdc.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV ANIME GO!",
+      "grupo": "Entertainment",
+      "url": "https://jmp2.uk/plu-691b3669c48674840c3b832a.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Aventure",
+      "grupo": "Documentary",
+      "url": "https://jmp2.uk/plu-611e7811eb9daf000764cbfd.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Brigade Criminelle",
+      "grupo": "Series",
+      "url": "https://jmp2.uk/plu-684bf01df7d8b74b625b7dd1.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Comedie",
+      "grupo": "Comedy",
+      "url": "https://jmp2.uk/plu-5f8eb91bb9b9e7000817e67f.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Comedies Cultes",
+      "grupo": "Comedy;Movies",
+      "url": "https://jmp2.uk/plu-67b4b2d976a934282e92d71c.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Cuisine",
+      "grupo": "Cooking;Lifestyle",
+      "url": "https://jmp2.uk/plu-5f8ed48146ba9e00078424b6.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Dating (720p)",
+      "grupo": "Series",
+      "url": "https://jmp2.uk/plu-682318568e6c0f2f6c6e0038.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV French Collection",
+      "grupo": "Entertainment",
+      "url": "https://jmp2.uk/plu-62f3e0522443200008c567d7.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Histoire (720p)",
+      "grupo": "Documentary",
+      "url": "https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Inside",
+      "grupo": "Entertainment",
+      "url": "https://jmp2.uk/plu-5f8ed3892ed7bb000741a1d2.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Kids Classics FR (720p)",
+      "grupo": "Kids",
+      "url": "https://jmp2.uk/plu-654a58dbf9cc82000868f0fb.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Polar",
+      "grupo": "Series",
+      "url": "https://jmp2.uk/plu-5f8ed4dbf6bb0800071ffbcb.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Retro Toons",
+      "grupo": "Animation;Kids",
+      "url": "https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Series Fantastiques",
+      "grupo": "Series",
+      "url": "https://jmp2.uk/plu-625ec7a1c853fd00073b38fd.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Super Kids",
+      "grupo": "Kids",
+      "url": "https://jmp2.uk/plu-652557d93fd33c000802f995.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Teen FR (720p)",
+      "grupo": "Kids",
+      "url": "https://jmp2.uk/plu-5f8eb99ff17815000784a3b0.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Telerealite France",
+      "grupo": "Entertainment",
+      "url": "https://jmp2.uk/plu-699865ccac36b147e74619fe.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Pluto TV Toons FR (720p)",
+      "grupo": "Kids",
+      "url": "https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8",
+      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "Public Sénat",
@@ -1483,6 +1403,12 @@
       "grupo": "France",
       "url": "http://145.239.5.177/333/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Series by Pluto TV",
+      "grupo": "Series",
+      "url": "https://jmp2.uk/plu-5f8ed2d1c34c2300073bf02c.m3u8",
+      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "Syfy",
@@ -1519,6 +1445,12 @@
       "grupo": "France",
       "url": "http://151.80.18.177:86/TMC/index.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Tout le monde deteste Chris",
+      "grupo": "Series",
+      "url": "https://jmp2.uk/plu-67b4b4a21a5ca760802d25fd.m3u8",
+      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "Trace Africa (1080p)",
@@ -1611,10 +1543,16 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "True Crime by Pluto TV",
+      "grupo": "Series",
+      "url": "https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
       "nombre": "Turbo (720p)",
       "grupo": "Entertainment",
       "url": "https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "TV5 Monde Europe",
@@ -1668,7 +1606,7 @@
       "nombre": "ViaMatele (1080p)",
       "grupo": "Undefined",
       "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "ViaOccitanie (540p) [Not 24/7]",
@@ -1677,10 +1615,28 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
+      "nombre": "Voyages & Saveurs (720p)",
+      "grupo": "Lifestyle;Travel",
+      "url": "https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
       "nombre": "W9",
       "grupo": "France",
       "url": "http://145.239.5.177/331a/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Walker Texas Ranger",
+      "grupo": "Series",
+      "url": "https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Y'a que la verite qui compte",
+      "grupo": "Entertainment",
+      "url": "https://jmp2.uk/plu-612e044c970e6f00083bcf3b.m3u8",
+      "motivo": "Error conexión (429)"
     }
   ]
 }

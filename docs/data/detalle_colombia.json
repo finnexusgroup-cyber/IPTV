@@ -22,6 +22,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"DisneyJrLatinAmerica.ar@North\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg\" group-title=\"Animation;Kids\",Disney Jr. Latin America (1080p)"
     },
     {
+      "nombre": "Disney Jr. Latin America North HD (1080p)",
+      "grupo": "Animation;Kids",
+      "url": "http://181.78.14.26:4000/play/a073/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"DisneyJrLatinAmerica.ar@NorthHD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg\" group-title=\"Animation;Kids\",Disney Jr. Latin America North HD (1080p)"
+    },
+    {
       "nombre": "Tooncast (1080p)",
       "grupo": "Animation;Kids",
       "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8",
@@ -43,6 +50,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"ComedyCentralLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png\" group-title=\"Comedy\",Comedy Central Latin America (1080p)"
     },
     {
+      "nombre": "Origen Channel (1080p) [Geo-blocked]",
+      "grupo": "Culture",
+      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
+    },
+    {
       "nombre": "Raizal TV (1080p)",
       "grupo": "Culture",
       "url": "http://190.60.41.52:25000/play/a03f/index.m3u8",
@@ -55,13 +69,6 @@
       "url": "http://138.121.15.230:9002/HISTORY-2/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"History2LatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png\" group-title=\"Documentary\",History 2 Latin America (1080p)"
-    },
-    {
-      "nombre": "History Latin America (1080p)",
-      "grupo": "Documentary",
-      "url": "http://15.204.246.24:8080/HistoryHD/index.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"HistoryLatinAmerica.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png\" group-title=\"Documentary\",History Latin America (1080p)"
     },
     {
       "nombre": "Investigation Discovery Latin America (1080p)",
@@ -104,6 +111,13 @@
       "url": "https://live.amelbatv.co:81/anctvlive/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"ANCTelevision.co@SD\" tvg-logo=\"https://i.imgur.com/xjTU14t.jpg\" group-title=\"Entertainment\",ANC Television (720p)"
+    },
+    {
+      "nombre": "Canal Nets (720p) [Not 24/7]",
+      "grupo": "Entertainment",
+      "url": "https://movil.ejeserver.com/live/nets.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalNets.co@SD\" tvg-logo=\"https://i.imgur.com/edaAexc.png\" group-title=\"Entertainment\",Canal Nets (720p) [Not 24/7]"
     },
     {
       "nombre": "Canal Womtv (720p)",
@@ -288,11 +302,25 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Canal8TVPlus.co@SD\" tvg-logo=\"https://i.imgur.com/peOIG1F.png\" group-title=\"General\",Canal 8 TV+ (720p)"
     },
     {
+      "nombre": "Canal 9 Cosespu",
+      "grupo": "General",
+      "url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Canal9Cosespu.co@SD\" tvg-logo=\"https://i.imgur.com/w5e1d8k.png\" group-title=\"General\",Canal 9 Cosespu"
+    },
+    {
       "nombre": "Canal Capital (1080p)",
       "grupo": "General",
       "url": "http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CanalCapital.co@SD\" tvg-logo=\"https://i.imgur.com/zAYtbYi.png\" group-title=\"General\",Canal Capital (1080p)"
+    },
+    {
+      "nombre": "Canal CHD",
+      "grupo": "General",
+      "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalCHD.co@SD\" tvg-logo=\"https://i.imgur.com/cNv1MPs.jpeg\" group-title=\"General\",Canal CHD"
     },
     {
       "nombre": "Canal Dos (720p)",
@@ -405,6 +433,13 @@
       "url": "https://server.asilivehd.com:3333/live/huilatvlive.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"HuilaTV.co@SD\" tvg-logo=\"https://i.imgur.com/hFlGHNZ.png\" group-title=\"General\",Huila TV (1080p)"
+    },
+    {
+      "nombre": "Kalu TV (1080p)",
+      "grupo": "General",
+      "url": "https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"KaluTV.co@SD\" tvg-logo=\"https://i.imgur.com/MO4w3OT.jpeg\" group-title=\"General\",Kalu TV (1080p)"
     },
     {
       "nombre": "Mundo de la Musica TV | CL",
@@ -876,6 +911,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"UMCTV.co@SD\" tvg-logo=\"https://i.imgur.com/YQUK4wO.png\" group-title=\"Outdoor\",UMC TV (720p)"
     },
     {
+      "nombre": "Avivamiento TV (1080p) [Not 24/7]",
+      "grupo": "Religious",
+      "url": "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"AvivamientoTV.co@SD\" tvg-logo=\"https://i.imgur.com/ydoBp3b.png\" group-title=\"Religious\",Avivamiento TV (1080p) [Not 24/7]"
+    },
+    {
       "nombre": "Bendicion Channel (720p)",
       "grupo": "Religious",
       "url": "https://s.emisoras.tv:8081/bendicionchannel/index.m3u8",
@@ -1047,18 +1089,53 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "CNC Tulua (1080p)",
-      "grupo": "General",
-      "url": "https://live.amelbatv.co:81/cnctulualive/index.fmp4.m3u8",
+      "nombre": "Canal Nets (720p) [Not 24/7]",
+      "grupo": "Entertainment",
+      "url": "https://movil.ejeserver.com/live/nets.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CNCTulua.co@SD\" tvg-logo=\"https://i.imgur.com/NCzpcqm.png\" group-title=\"General\",CNC Tulua (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalNets.co@SD\" tvg-logo=\"https://i.imgur.com/edaAexc.png\" group-title=\"Entertainment\",Canal Nets (720p) [Not 24/7]"
     },
     {
-      "nombre": "Telebolivar (720p)",
+      "nombre": "Canal CHD",
       "grupo": "General",
-      "url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
+      "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Telebolivar.co@SD\" tvg-logo=\"https://i.imgur.com/dYhnVoV.png\" group-title=\"General\",Telebolivar (720p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"CanalCHD.co@SD\" tvg-logo=\"https://i.imgur.com/cNv1MPs.jpeg\" group-title=\"General\",Canal CHD"
+    },
+    {
+      "nombre": "Avivamiento TV (1080p) [Not 24/7]",
+      "grupo": "Religious",
+      "url": "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"AvivamientoTV.co@SD\" tvg-logo=\"https://i.imgur.com/ydoBp3b.png\" group-title=\"Religious\",Avivamiento TV (1080p) [Not 24/7]"
+    },
+    {
+      "nombre": "Canal 9 Cosespu",
+      "grupo": "General",
+      "url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"Canal9Cosespu.co@SD\" tvg-logo=\"https://i.imgur.com/w5e1d8k.png\" group-title=\"General\",Canal 9 Cosespu"
+    },
+    {
+      "nombre": "Disney Jr. Latin America North HD (1080p)",
+      "grupo": "Animation;Kids",
+      "url": "http://181.78.14.26:4000/play/a073/index.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"DisneyJrLatinAmerica.ar@NorthHD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg\" group-title=\"Animation;Kids\",Disney Jr. Latin America North HD (1080p)"
+    },
+    {
+      "nombre": "Kalu TV (1080p)",
+      "grupo": "General",
+      "url": "https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"KaluTV.co@SD\" tvg-logo=\"https://i.imgur.com/MO4w3OT.jpeg\" group-title=\"General\",Kalu TV (1080p)"
+    },
+    {
+      "nombre": "Origen Channel (1080p) [Geo-blocked]",
+      "grupo": "Culture",
+      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"OrigenChannel.co@SD\" tvg-logo=\"https://i.imgur.com/QI3b4HI.png\" group-title=\"Culture\",Origen Channel (1080p) [Geo-blocked]"
     }
   ],
   "eliminados": [
@@ -1075,12 +1152,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Avivamiento TV (1080p) [Not 24/7]",
-      "grupo": "Religious",
-      "url": "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "Buenisima Radio TV | CO",
       "grupo": "General",
       "url": "https://stream.mediaserver.com.co:8088/live/buenisimatv.m3u8?PlaylistM3UCL",
@@ -1091,12 +1162,6 @@
       "grupo": "General",
       "url": "https://edge.teveo.com.co/live/AeAAAgAJAAFFA1IAyADIQCAAAAAAAAAAAmaBpKu1K3lYAAAA/playlist.m3u8?PlaylistM3UCL",
       "motivo": "Dominio caído / DNS"
-    },
-    {
-      "nombre": "Canal 9 Cosespu",
-      "grupo": "General",
-      "url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Canal Calima TV (720p)",
@@ -1117,12 +1182,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Canal CHD",
-      "grupo": "General",
-      "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
       "nombre": "Canal CNC Medellin | CO",
       "grupo": "General",
       "url": "https://hvtraficonew.ddns.net/cncmedellin720/canalcncmedellin.stream_720p/index.m3u8?PlaylistM3UCL",
@@ -1139,12 +1198,6 @@
       "grupo": "General",
       "url": "http://api.new.livestream.com/accounts/27724665/events/8376416/live.m3u8?PlaylistM3UCL",
       "motivo": "Dominio caído / DNS"
-    },
-    {
-      "nombre": "Canal Nets (720p) [Not 24/7]",
-      "grupo": "Entertainment",
-      "url": "https://movil.ejeserver.com/live/nets.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Canal PyC (720p)",
@@ -1216,7 +1269,7 @@
       "nombre": "Cosmovisión | CO",
       "grupo": "General",
       "url": "https://videohls2.cosmovision.tv/hls/sd.m3u8?PlaylistM3UCL",
-      "motivo": "Error de conexión genérico"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Cristovision | CO",
@@ -1229,12 +1282,6 @@
       "grupo": "General",
       "url": "https://59a564764e2b6.streamlock.net/ctvbarranquilla/ctv/playlist.m3u8?PlaylistM3UCL",
       "motivo": "Conexión rechazada (Servidor apagado)"
-    },
-    {
-      "nombre": "Disney Jr. Latin America North HD (1080p)",
-      "grupo": "Animation;Kids",
-      "url": "http://181.78.14.26:4000/play/a073/index.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "DSports (1080p)",
@@ -1267,10 +1314,10 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
-      "nombre": "Kalu TV (1080p)",
-      "grupo": "General",
-      "url": "https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8",
-      "motivo": "No encontrado (404)"
+      "nombre": "History Latin America (1080p)",
+      "grupo": "Documentary",
+      "url": "http://15.204.246.24:8080/HistoryHD/index.m3u8",
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Marsella TV",
@@ -1300,12 +1347,6 @@
       "nombre": "Ondambiental TV (360p)",
       "grupo": "Culture;Music",
       "url": "https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "Origen Channel (1080p) [Geo-blocked]",
-      "grupo": "Culture",
-      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
