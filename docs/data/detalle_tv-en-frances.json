@@ -484,6 +484,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CinedAsiebyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/62f3e2d000418d00070f7dbc/colorLogoPNG_1751272759694.png\" group-title=\"Movies\",Cine d'Asie by Pluto TV"
     },
     {
+      "nombre": "Cine Horreur by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CineHorreurbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/66e1978babec540008ce41ac/colorLogoPNG_1751272165674.png\" group-title=\"Movies\",Cine Horreur by Pluto TV"
+    },
+    {
       "nombre": "Cine Nanar (1080p)",
       "grupo": "Movies",
       "url": "https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8",
@@ -491,11 +498,46 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CineNanar.fr@SD\" tvg-logo=\"https://i.imgur.com/YnUZd3W.png\" group-title=\"Movies\",Cine Nanar (1080p)"
     },
     {
+      "nombre": "Cine Retro by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-5f8ed168f72fcd0007e56269.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CineRetrobyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/5f8ed168f72fcd0007e56269/colorLogoPNG_1751272859383.png\" group-title=\"Movies\",Cine Retro by Pluto TV"
+    },
+    {
+      "nombre": "Cine Romance by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CineRomancebyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60812fc8539963000707d1e1/colorLogoPNG_1775048649580.png\" group-title=\"Movies\",Cine Romance by Pluto TV"
+    },
+    {
+      "nombre": "Cine Sci-Fi by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CineSciFibyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60c34592c911890007f29a73/colorLogoPNG.png\" group-title=\"Movies\",Cine Sci-Fi by Pluto TV"
+    },
+    {
+      "nombre": "Cine Thrillers by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CineThrillersbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60c3472a51a2050008dad272/colorLogoPNG_1751272093012.png\" group-title=\"Movies\",Cine Thrillers by Pluto TV"
+    },
+    {
       "nombre": "Cine Western (France) (1080p)",
       "grupo": "Movies",
       "url": "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CineWestern.fr@SD\" tvg-logo=\"https://i.imgur.com/tteOFkL.png\" group-title=\"Movies\",Cine Western (France) (1080p)"
+    },
+    {
+      "nombre": "Cine Western by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"CineWesternbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoPNG_1751272826143.png\" group-title=\"Movies\",Cine Western by Pluto TV"
     },
     {
       "nombre": "Cine+ Classic (1080p)",
@@ -743,13 +785,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"SonyOneBlacklist.fr@HD\" tvg-logo=\"https://i.imgur.com/uJC8rXr.png\" group-title=\"Series\",Sony One Blacklist (1080p)"
     },
     {
-      "nombre": "beIN Sports 2 France",
-      "grupo": "Sports",
-      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"beINSports2.qa@France\" tvg-logo=\"https://i.imgur.com/vUJZSvs.png\" group-title=\"Sports\",beIN Sports 2 France"
-    },
-    {
       "nombre": "Equidia (1080p)",
       "grupo": "Sports",
       "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
@@ -900,11 +935,46 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Boomerang (France) HD (720p)",
-      "grupo": "Kids",
-      "url": "http://41.205.93.154/BOOMERANG/index.m3u8",
+      "nombre": "Cine Romance by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"Boomerang.fr@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png\" group-title=\"Kids\",Boomerang (France) HD (720p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"CineRomancebyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60812fc8539963000707d1e1/colorLogoPNG_1775048649580.png\" group-title=\"Movies\",Cine Romance by Pluto TV"
+    },
+    {
+      "nombre": "Cine Thrillers by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"CineThrillersbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60c3472a51a2050008dad272/colorLogoPNG_1751272093012.png\" group-title=\"Movies\",Cine Thrillers by Pluto TV"
+    },
+    {
+      "nombre": "Cine Horreur by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"CineHorreurbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/66e1978babec540008ce41ac/colorLogoPNG_1751272165674.png\" group-title=\"Movies\",Cine Horreur by Pluto TV"
+    },
+    {
+      "nombre": "Cine Sci-Fi by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"CineSciFibyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60c34592c911890007f29a73/colorLogoPNG.png\" group-title=\"Movies\",Cine Sci-Fi by Pluto TV"
+    },
+    {
+      "nombre": "Cine Western by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"CineWesternbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoPNG_1751272826143.png\" group-title=\"Movies\",Cine Western by Pluto TV"
+    },
+    {
+      "nombre": "Cine Retro by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-5f8ed168f72fcd0007e56269.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"CineRetrobyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/5f8ed168f72fcd0007e56269/colorLogoPNG_1751272859383.png\" group-title=\"Movies\",Cine Retro by Pluto TV"
     }
   ],
   "eliminados": [
@@ -937,6 +1007,12 @@
       "grupo": "France",
       "url": "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "beIN Sports 2 France",
+      "grupo": "Sports",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "BFM Alsace (1080p)",
@@ -1023,42 +1099,6 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Cine Horreur by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8",
-      "motivo": "Error conexión (429)"
-    },
-    {
-      "nombre": "Cine Retro by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-5f8ed168f72fcd0007e56269.m3u8",
-      "motivo": "Error conexión (429)"
-    },
-    {
-      "nombre": "Cine Romance by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8",
-      "motivo": "Error conexión (429)"
-    },
-    {
-      "nombre": "Cine Sci-Fi by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8",
-      "motivo": "Error conexión (429)"
-    },
-    {
-      "nombre": "Cine Thrillers by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8",
-      "motivo": "Error conexión (429)"
-    },
-    {
-      "nombre": "Cine Western by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8",
-      "motivo": "Error conexión (429)"
-    },
-    {
       "nombre": "CNews Ⓓ",
       "grupo": "France",
       "url": "https://www.dailymotion.com/video/x3b68jn",
@@ -1140,7 +1180,7 @@
       "nombre": "Francophonie24 (1080p)",
       "grupo": "Documentary",
       "url": "https://5421175365ea3.streamlock.net/live/smil:switch.smil/playlist.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Helene et les garcons",
