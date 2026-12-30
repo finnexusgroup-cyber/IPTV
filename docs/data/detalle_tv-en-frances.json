@@ -358,6 +358,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"viaTelePaese.fr@SD\" tvg-logo=\"https://i.imgur.com/TLZsAKK.png\" group-title=\"General\",viaTelePaese (720p)"
     },
     {
+      "nombre": "Boomerang (France) HD (720p)",
+      "grupo": "Kids",
+      "url": "http://41.205.93.154/BOOMERANG/index.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Boomerang.fr@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png\" group-title=\"Kids\",Boomerang (France) HD (720p)"
+    },
+    {
       "nombre": "Caillou",
       "grupo": "Kids",
       "url": "https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8",
@@ -475,13 +482,6 @@
       "url": "https://jmp2.uk/plu-62f3e2d000418d00070f7dbc.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CinedAsiebyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/62f3e2d000418d00070f7dbc/colorLogoPNG_1751272759694.png\" group-title=\"Movies\",Cine d'Asie by Pluto TV"
-    },
-    {
-      "nombre": "Cine Horreur by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineHorreurbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/66e1978babec540008ce41ac/colorLogoPNG_1751272165674.png\" group-title=\"Movies\",Cine Horreur by Pluto TV"
     },
     {
       "nombre": "Cine Nanar (1080p)",
@@ -898,7 +898,15 @@
     }
   ],
   "agregados": [],
-  "recuperados": [],
+  "recuperados": [
+    {
+      "nombre": "Boomerang (France) HD (720p)",
+      "grupo": "Kids",
+      "url": "http://41.205.93.154/BOOMERANG/index.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"Boomerang.fr@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png\" group-title=\"Kids\",Boomerang (France) HD (720p)"
+    }
+  ],
   "eliminados": [
     {
       "nombre": "13eme Rue (1080p)",
@@ -1009,16 +1017,16 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Boomerang (France) HD (720p)",
-      "grupo": "Kids",
-      "url": "http://41.205.93.154/BOOMERANG/index.m3u8",
-      "motivo": "No encontrado (404)"
-    },
-    {
       "nombre": "BTL TV (Netherlands) (1080p)",
       "grupo": "Religious",
       "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Cine Horreur by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8",
+      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "Cine Retro by Pluto TV",
@@ -1072,7 +1080,7 @@
       "nombre": "Disney Jr. (France) (1080p)",
       "grupo": "Kids",
       "url": "http://151.80.18.177:86/Disney_Junior_HD/index.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Dossiers FBI",
@@ -1606,7 +1614,7 @@
       "nombre": "ViaMatele (1080p)",
       "grupo": "Undefined",
       "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "ViaOccitanie (540p) [Not 24/7]",
