@@ -43,6 +43,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"MotorvisionPlus.de@SD\" tvg-logo=\"https://i.imgur.com/5cs5GkJ.png\" group-title=\"Auto\",Motorvision+ (720p)"
     },
     {
+      "nombre": "BFM Business (1080p)",
+      "grupo": "Business;News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMBusiness.fr@SD\" tvg-logo=\"https://i.imgur.com/psqIHn4.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"Business;News\",BFM Business (1080p)"
+    },
+    {
       "nombre": "Comedy Central (France) (720p)",
       "grupo": "Comedy",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8",
@@ -176,6 +183,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"RMCLife.fr@SD\" tvg-logo=\"https://img1.dc2.oqee.net/channel_pictures/3606/w512\" group-title=\"Entertainment;Interactive\",RMC Life (1080p)"
     },
     {
+      "nombre": "BFM TV",
+      "grupo": "France",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?end=END&start=LIVE",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-name=\"BFM TV\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_BFM_TV_%282019%29.png/60px-Logo_BFM_TV_%282019%29.png\" tvg-id=\"BFMTV.fr\" tvg-chno=\"15\" tvg-country=\"FR\" group-title=\"France\",BFM TV"
+    },
+    {
       "nombre": "CGTN Français",
       "grupo": "France",
       "url": "https://news.cgtn.com/resource/live/french/cgtn-f.m3u8",
@@ -209,6 +223,13 @@
       "url": "https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3u8?location=ZEOP01",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"AntenneReunion.fr@SD\" tvg-logo=\"https://i.imgur.com/EPIMMaB.png\" group-title=\"General\",Antenne Reunion (720p) [Not 24/7]"
+    },
+    {
+      "nombre": "BFM Alsace (1080p)",
+      "grupo": "General",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?end=END&start=LIVE",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMAlsace.fr@SD\" tvg-logo=\"https://i.imgur.com/iRsbEpg.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"General\",BFM Alsace (1080p)"
     },
     {
       "nombre": "Brionnais TV (720p)",
@@ -659,11 +680,74 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Africa24English.fr@SD\" tvg-logo=\"https://africa24tv.com/wp-content/uploads/2023/12/logo-Africa24TVEnglish.png\" group-title=\"News\",Africa 24 English (1080p)"
     },
     {
+      "nombre": "BFM Cote d'Azur (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMCotedAzur.fr@SD\" tvg-logo=\"https://i.imgur.com/iiVFvIw.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Cote d'Azur (1080p)"
+    },
+    {
+      "nombre": "BFM DICI Alpes du Sud (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?end=END&start=LIVE",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMDICIAlpesduSud.fr@SD\" tvg-logo=\"https://i.imgur.com/bV77l68.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM DICI Alpes du Sud (1080p)"
+    },
+    {
+      "nombre": "BFM DICI Haute-Provence (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?end=END&start=LIVE",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMDICIHauteProvence.fr@SD\" tvg-logo=\"https://i.imgur.com/bV77l68.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM DICI Haute-Provence (1080p)"
+    },
+    {
+      "nombre": "BFM Grand Lille (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?end=END&start=LIVE",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMGrandLille.fr@SD\" tvg-logo=\"https://i.imgur.com/HE5xP0r.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Grand Lille (1080p)"
+    },
+    {
+      "nombre": "BFM Grand Littoral (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?end=END&start=LIVE",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMGrandLittoral.fr@SD\" tvg-logo=\"https://i.imgur.com/j7F9MwH.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Grand Littoral (1080p)"
+    },
+    {
+      "nombre": "BFM Lyon (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8?end=END&start=LIVE",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMLyon.fr@SD\" tvg-logo=\"https://i.imgur.com/0uiiZRo.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Lyon (1080p)"
+    },
+    {
+      "nombre": "BFM Marseille (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?end=END&start=LIVE",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMMarseille.fr@SD\" tvg-logo=\"https://i.imgur.com/h7t0l6q.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Marseille (1080p)"
+    },
+    {
+      "nombre": "BFM Normandie (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8?end=END&start=LIVE",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMNormandie.fr@SD\" tvg-logo=\"https://i.imgur.com/WWWQ44G.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Normandie (1080p)"
+    },
+    {
       "nombre": "BFM TV (1080p)",
       "grupo": "News",
       "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"BFMTV.fr@SD\" tvg-logo=\"https://i.imgur.com/YJCcczD.png\" group-title=\"News\",BFM TV (1080p)"
+    },
+    {
+      "nombre": "BFM Var (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&start=LIVE",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMVar.fr@SD\" tvg-logo=\"https://i.imgur.com/vp1oVj3.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Var (1080p)"
     },
     {
       "nombre": "BFM2 (1080p)",
@@ -720,6 +804,13 @@
       "url": "https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"RTFrance.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png\" group-title=\"News\",RT France (1080p) [Geo-blocked]"
+    },
+    {
+      "nombre": "BFM Tech & Co (1080p)",
+      "grupo": "News;Science",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMTechCo.fr@SD\" tvg-logo=\"https://i.imgur.com/FQ0FpXV.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News;Science\",BFM Tech & Co (1080p)"
     },
     {
       "nombre": "Africa 24 Sport (1080p)",
@@ -855,6 +946,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"GenerationsTV.fr@SD\" tvg-logo=\"https://i.imgur.com/NgBrDMe.png\" group-title=\"Undefined\",Generations TV (576p)"
     },
     {
+      "nombre": "ILTV (720p)",
+      "grupo": "Undefined",
+      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"ILTV.fr@SD\" tvg-logo=\"https://i.imgur.com/fVhrJHK.png\" group-title=\"Undefined\",ILTV (720p)"
+    },
+    {
       "nombre": "MDL (720p)",
       "grupo": "Undefined",
       "url": "http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8",
@@ -935,46 +1033,102 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Cine Romance by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8",
+      "nombre": "BFM Tech & Co (1080p)",
+      "grupo": "News;Science",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineRomancebyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60812fc8539963000707d1e1/colorLogoPNG_1775048649580.png\" group-title=\"Movies\",Cine Romance by Pluto TV"
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMTechCo.fr@SD\" tvg-logo=\"https://i.imgur.com/FQ0FpXV.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News;Science\",BFM Tech & Co (1080p)"
     },
     {
-      "nombre": "Cine Thrillers by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8",
+      "nombre": "BFM Alsace (1080p)",
+      "grupo": "General",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?end=END&start=LIVE",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineThrillersbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60c3472a51a2050008dad272/colorLogoPNG_1751272093012.png\" group-title=\"Movies\",Cine Thrillers by Pluto TV"
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMAlsace.fr@SD\" tvg-logo=\"https://i.imgur.com/iRsbEpg.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"General\",BFM Alsace (1080p)"
     },
     {
-      "nombre": "Cine Horreur by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8",
+      "nombre": "BFM Cote d'Azur (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineHorreurbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/66e1978babec540008ce41ac/colorLogoPNG_1751272165674.png\" group-title=\"Movies\",Cine Horreur by Pluto TV"
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMCotedAzur.fr@SD\" tvg-logo=\"https://i.imgur.com/iiVFvIw.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Cote d'Azur (1080p)"
     },
     {
-      "nombre": "Cine Sci-Fi by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8",
+      "nombre": "BFM Business (1080p)",
+      "grupo": "Business;News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineSciFibyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60c34592c911890007f29a73/colorLogoPNG.png\" group-title=\"Movies\",Cine Sci-Fi by Pluto TV"
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMBusiness.fr@SD\" tvg-logo=\"https://i.imgur.com/psqIHn4.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"Business;News\",BFM Business (1080p)"
     },
     {
-      "nombre": "Cine Western by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8",
+      "nombre": "BFM DICI Haute-Provence (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?end=END&start=LIVE",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineWesternbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoPNG_1751272826143.png\" group-title=\"Movies\",Cine Western by Pluto TV"
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMDICIHauteProvence.fr@SD\" tvg-logo=\"https://i.imgur.com/bV77l68.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM DICI Haute-Provence (1080p)"
     },
     {
-      "nombre": "Cine Retro by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-5f8ed168f72fcd0007e56269.m3u8",
+      "nombre": "BFM Grand Littoral (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?end=END&start=LIVE",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineRetrobyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/5f8ed168f72fcd0007e56269/colorLogoPNG_1751272859383.png\" group-title=\"Movies\",Cine Retro by Pluto TV"
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMGrandLittoral.fr@SD\" tvg-logo=\"https://i.imgur.com/j7F9MwH.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Grand Littoral (1080p)"
+    },
+    {
+      "nombre": "BFM Marseille (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?end=END&start=LIVE",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMMarseille.fr@SD\" tvg-logo=\"https://i.imgur.com/h7t0l6q.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Marseille (1080p)"
+    },
+    {
+      "nombre": "BFM Var (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&start=LIVE",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMVar.fr@SD\" tvg-logo=\"https://i.imgur.com/vp1oVj3.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Var (1080p)"
+    },
+    {
+      "nombre": "BFM DICI Alpes du Sud (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?end=END&start=LIVE",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMDICIAlpesduSud.fr@SD\" tvg-logo=\"https://i.imgur.com/bV77l68.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM DICI Alpes du Sud (1080p)"
+    },
+    {
+      "nombre": "BFM Lyon (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8?end=END&start=LIVE",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMLyon.fr@SD\" tvg-logo=\"https://i.imgur.com/0uiiZRo.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Lyon (1080p)"
+    },
+    {
+      "nombre": "ILTV (720p)",
+      "grupo": "Undefined",
+      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"ILTV.fr@SD\" tvg-logo=\"https://i.imgur.com/fVhrJHK.png\" group-title=\"Undefined\",ILTV (720p)"
+    },
+    {
+      "nombre": "BFM Grand Lille (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?end=END&start=LIVE",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMGrandLille.fr@SD\" tvg-logo=\"https://i.imgur.com/HE5xP0r.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Grand Lille (1080p)"
+    },
+    {
+      "nombre": "BFM Normandie (1080p)",
+      "grupo": "News",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8?end=END&start=LIVE",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-id=\"BFMNormandie.fr@SD\" tvg-logo=\"https://i.imgur.com/WWWQ44G.png\" http-user-agent=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36\" group-title=\"News\",BFM Normandie (1080p)"
+    },
+    {
+      "nombre": "BFM TV",
+      "grupo": "France",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?end=END&start=LIVE",
+      "motivo": "Recuperado",
+      "extinf": "#EXTINF:-1 tvg-name=\"BFM TV\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_BFM_TV_%282019%29.png/60px-Logo_BFM_TV_%282019%29.png\" tvg-id=\"BFMTV.fr\" tvg-chno=\"15\" tvg-country=\"FR\" group-title=\"France\",BFM TV"
     }
   ],
   "eliminados": [
@@ -1012,85 +1166,7 @@
       "nombre": "beIN Sports 2 France",
       "grupo": "Sports",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "BFM Alsace (1080p)",
-      "grupo": "General",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?end=END&start=LIVE",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "BFM Business (1080p)",
-      "grupo": "Business;News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "BFM Cote d'Azur (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "BFM DICI Alpes du Sud (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?end=END&start=LIVE",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "BFM DICI Haute-Provence (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?end=END&start=LIVE",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "BFM Grand Lille (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?end=END&start=LIVE",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "BFM Grand Littoral (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?end=END&start=LIVE",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "BFM Lyon (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8?end=END&start=LIVE",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "BFM Marseille (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?end=END&start=LIVE",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "BFM Normandie (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8?end=END&start=LIVE",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "BFM Tech & Co (1080p)",
-      "grupo": "News;Science",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "BFM TV",
-      "grupo": "France",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?end=END&start=LIVE",
-      "motivo": "Bloqueado / 403 / HTML"
-    },
-    {
-      "nombre": "BFM Var (1080p)",
-      "grupo": "News",
-      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&start=LIVE",
-      "motivo": "Bloqueado / 403 / HTML"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "BTL TV (Netherlands) (1080p)",
@@ -1180,19 +1256,13 @@
       "nombre": "Francophonie24 (1080p)",
       "grupo": "Documentary",
       "url": "https://5421175365ea3.streamlock.net/live/smil:switch.smil/playlist.m3u8",
-      "motivo": "No encontrado (404)"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Helene et les garcons",
       "grupo": "Series",
       "url": "https://jmp2.uk/plu-604f8de01b479400078fb1e7.m3u8",
       "motivo": "Error conexión (429)"
-    },
-    {
-      "nombre": "ILTV (720p)",
-      "grupo": "Undefined",
-      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "Inazuma Eleven",
@@ -1300,7 +1370,7 @@
       "nombre": "Moselle TV (720p) [Not 24/7]",
       "grupo": "General",
       "url": "https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8",
-      "motivo": "Bloqueado / 403 / HTML"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "MTV CLASSICS",
