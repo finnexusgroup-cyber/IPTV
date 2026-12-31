@@ -22,13 +22,6 @@
       "extinf": "#EXTINF:-1 tvg-id=\"Mangas.fr@SD\" tvg-logo=\"https://i.imgur.com/wmmEOza.png\" group-title=\"Animation\",Mangas (720p)"
     },
     {
-      "nombre": "Detective Conan France (720p)",
-      "grupo": "Animation;Kids",
-      "url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"DetectiveConan.us@France\" tvg-logo=\"https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512\" group-title=\"Animation;Kids\",Detective Conan France (720p)"
-    },
-    {
       "nombre": "Mr Bean Animated FR (1080p)",
       "grupo": "Animation;Kids",
       "url": "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8",
@@ -62,13 +55,6 @@
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"ComedyCentral.fr@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png\" group-title=\"Comedy\",Comedy Central (France) HD (720p)"
-    },
-    {
-      "nombre": "Dossiers FBI",
-      "grupo": "Documentary",
-      "url": "https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"DossiersFBI.us@France\" tvg-logo=\"https://i.imgur.com/8Zx6dA7.png\" group-title=\"Documentary\",Dossiers FBI"
     },
     {
       "nombre": "Histoire TV (720p)",
@@ -932,6 +918,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"UshuaiaTV.fr@SD\" tvg-logo=\"https://i.imgur.com/WjjlqbP.png\" group-title=\"Undefined\",Ushuaia TV (720p)"
     },
     {
+      "nombre": "ViaMatele (1080p)",
+      "grupo": "Undefined",
+      "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"ViaMatele.fr@SD\" tvg-logo=\"https://i.imgur.com/XVCV9rj.png\" group-title=\"Undefined\",ViaMatele (1080p)"
+    },
+    {
       "nombre": "Vosges TV (576p) [Not 24/7]",
       "grupo": "Undefined",
       "url": "https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8",
@@ -939,36 +932,14 @@
       "extinf": "#EXTINF:-1 tvg-id=\"VosgesTV.fr@SD\" tvg-logo=\"https://i.imgur.com/7y7ancc.png\" group-title=\"Undefined\",Vosges TV (576p) [Not 24/7]"
     }
   ],
-  "agregados": [
-    {
-      "nombre": "France 24 (1080p)",
-      "grupo": "News",
-      "url": "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-logo=\"https://i.imgur.com/u8N6uoj.png\" group-title=\"News\",France 24 (1080p)"
-    },
-    {
-      "nombre": "ZikaTV (720p)",
-      "grupo": "Entertainment;General;Music",
-      "url": "https://tv.zikamansle.fr/flux-direct/live.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"ZikaTV.fr@HD\" tvg-logo=\"https://tv.zikamansle.fr/antenne/habillage-v2/logo.svg\" group-title=\"Entertainment;General;Music\",ZikaTV (720p)"
-    }
-  ],
+  "agregados": [],
   "recuperados": [
     {
-      "nombre": "Detective Conan France (720p)",
-      "grupo": "Animation;Kids",
-      "url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8",
+      "nombre": "ViaMatele (1080p)",
+      "grupo": "Undefined",
+      "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"DetectiveConan.us@France\" tvg-logo=\"https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512\" group-title=\"Animation;Kids\",Detective Conan France (720p)"
-    },
-    {
-      "nombre": "Dossiers FBI",
-      "grupo": "Documentary",
-      "url": "https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"DossiersFBI.us@France\" tvg-logo=\"https://i.imgur.com/8Zx6dA7.png\" group-title=\"Documentary\",Dossiers FBI"
+      "extinf": "#EXTINF:-1 tvg-id=\"ViaMatele.fr@SD\" tvg-logo=\"https://i.imgur.com/XVCV9rj.png\" group-title=\"Undefined\",ViaMatele (1080p)"
     }
   ],
   "eliminados": [
@@ -1006,7 +977,7 @@
       "nombre": "beIN Sports 2 France",
       "grupo": "Sports",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "BFM Alsace (1080p)",
@@ -1117,10 +1088,22 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
+      "nombre": "Detective Conan France (720p)",
+      "grupo": "Animation;Kids",
+      "url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
       "nombre": "Disney Jr. (France) (1080p)",
       "grupo": "Kids",
       "url": "http://151.80.18.177:86/Disney_Junior_HD/index.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Dossiers FBI",
+      "grupo": "Documentary",
+      "url": "https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8",
+      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "Euronews Français Ⓨ",
@@ -1637,12 +1620,6 @@
       "grupo": "Music",
       "url": "https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8",
       "motivo": "Tiempo agotado (Timeout)"
-    },
-    {
-      "nombre": "ViaMatele (1080p)",
-      "grupo": "Undefined",
-      "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8",
-      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "ViaOccitanie (540p) [Not 24/7]",

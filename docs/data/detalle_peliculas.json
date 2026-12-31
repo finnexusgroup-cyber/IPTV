@@ -925,13 +925,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://mx.web.img3.acsta.net/r_1280_720/pictures/14/07/25/23/48/503185.jpg\" group-title=\"Película\",La Familia de mi Novia (2000)"
     },
     {
-      "nombre": "La Monja (2018)",
-      "grupo": "Película",
-      "url": "https://dl.dropboxusercontent.com/s/hywnw4dpw1wq2xy/SalynPM-L.M.mp4?dl=0",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT89x20L-FuOY0IaJzRe-IsLApnFVRMX-OBng&s\" group-title=\"Película\",La Monja (2018)"
-    },
-    {
       "nombre": "La monja II (2023)",
       "grupo": "Película",
       "url": "https://dl.dropbox.com/scl/fi/66dcdiiyqxzqvdzj3d007/matematica.mp4?rlkey=ivab5kmylxvqvzi3lkigy8bcs&st=hviy92pk&dl=0",
@@ -1550,13 +1543,6 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800908.us.archive.org/11/items/taxi-turvy/taxi-turvy_512kb.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
-    },
-    {
-      "nombre": "Película sin nombre",
-      "grupo": "Películas",
       "url": "https://ia800705.us.archive.org/13/items/Jolly_Fish_1932/Tom_and_Jerry_Jolly_Fish_1932_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
@@ -1565,6 +1551,13 @@
       "nombre": "Película sin nombre",
       "grupo": "Películas",
       "url": "https://ia800705.us.archive.org/28/items/TheSpiritOf43_56/The_Spirit_of__43_512kb.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
+    },
+    {
+      "nombre": "Película sin nombre",
+      "grupo": "Películas",
+      "url": "https://ia800908.us.archive.org/11/items/taxi-turvy/taxi-turvy_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
@@ -1882,6 +1875,13 @@
       "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E128.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E128"
+    },
+    {
+      "nombre": "Yo soy Betty, la fea - Episodio S01E129",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E129.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E129"
     },
     {
       "nombre": "Yo soy Betty, la fea - Episodio S01E13",
@@ -5016,25 +5016,11 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E191",
+      "nombre": "Yo soy Betty, la fea - Episodio S01E129",
       "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E191.mp4",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E129.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E191"
-    },
-    {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E192",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E192.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E192"
-    },
-    {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E197",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E197.mp4",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E197"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E129"
     }
   ],
   "eliminados": [
@@ -5201,6 +5187,12 @@
       "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
+      "nombre": "La Monja (2018)",
+      "grupo": "Película",
+      "url": "https://dl.dropboxusercontent.com/s/hywnw4dpw1wq2xy/SalynPM-L.M.mp4?dl=0",
+      "motivo": "No encontrado (404)"
+    },
+    {
       "nombre": "La Navidad de las madres rebeldes (2017)",
       "grupo": "Película",
       "url": "https://ia601200.us.archive.org/29/items/h-4rr-1y-p-0tt-3r-p-4rt-3-1-1080p-dual-4.69-gb/M4%27adr3s%20r3Eeb3ld3s%202%20HD%201%2C68%20GB.mp4",
@@ -5234,7 +5226,7 @@
       "nombre": "losiete locos",
       "grupo": "Películas",
       "url": "https://ia802909.us.archive.org/0/items/los-siete-locos-1973/Los%20Siete%20Locos%20%281973%29.mp4",
-      "motivo": "Error de conexión genérico"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "maleta mexicana",
@@ -5390,19 +5382,13 @@
       "nombre": "video musical System_Of_A_Down_Toxicity",
       "grupo": "Películas",
       "url": "https://ia801204.us.archive.org/19/items/System_Of_A_Down_Toxicity/System%20Of%20A%20Down_Toxicity.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "Wicked (2024)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/Wicked.2024.720.lat.mp4",
       "motivo": "Conexión rechazada (Servidor apagado)"
-    },
-    {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E129",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E129.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
     }
   ]
 }
