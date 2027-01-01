@@ -162,6 +162,13 @@
       "extinf": "#EXTINF:-1 tvg-id=\"ZeeOne.uk@French\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png\" group-title=\"Entertainment\",Zee One French (720p)"
     },
     {
+      "nombre": "Zenith (1080p)",
+      "grupo": "Entertainment;General",
+      "url": "https://live.azenagroup.com/zenith/index.ll.m3u8",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-id=\"Zenith.fr@HD\" tvg-logo=\"https://znth.tv/images/logo.png\" group-title=\"Entertainment;General\",Zenith (1080p)"
+    },
+    {
       "nombre": "ZikaTV (720p)",
       "grupo": "Entertainment;General;Music",
       "url": "https://tv.zikamansle.fr/flux-direct/live.m3u8",
@@ -505,32 +512,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CineRomancebyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60812fc8539963000707d1e1/colorLogoPNG_1775048649580.png\" group-title=\"Movies\",Cine Romance by Pluto TV"
     },
     {
-      "nombre": "Cine Sci-Fi by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineSciFibyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60c34592c911890007f29a73/colorLogoPNG.png\" group-title=\"Movies\",Cine Sci-Fi by Pluto TV"
-    },
-    {
-      "nombre": "Cine Thrillers by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineThrillersbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60c3472a51a2050008dad272/colorLogoPNG_1751272093012.png\" group-title=\"Movies\",Cine Thrillers by Pluto TV"
-    },
-    {
       "nombre": "Cine Western (France) (1080p)",
       "grupo": "Movies",
       "url": "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CineWestern.fr@SD\" tvg-logo=\"https://i.imgur.com/tteOFkL.png\" group-title=\"Movies\",Cine Western (France) (1080p)"
-    },
-    {
-      "nombre": "Cine Western by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineWesternbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoPNG_1751272826143.png\" group-title=\"Movies\",Cine Western by Pluto TV"
     },
     {
       "nombre": "Emotion L (1080p)",
@@ -621,7 +607,7 @@
       "grupo": "Music",
       "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"TraceBrazuca.fr@HD\" tvg-logo=\"https://i.imgur.com/DFBocPu.png\" group-title=\"Music\",Trace Brazuca HD (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"TraceBrazuca.fr@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG\" group-title=\"Music\",Trace Brazuca HD (1080p)"
     },
     {
       "nombre": "Trace Urban (1080p)",
@@ -859,7 +845,7 @@
       "grupo": "Undefined",
       "url": "https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8",
       "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"RMCDecouverte.fr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png\" group-title=\"Undefined\",RMC Decouverte (1080p)"
+      "extinf": "#EXTINF:-1 tvg-id=\"RMCDecouverte.fr@SD\" tvg-logo=\"https://fr.themedialeader.com/wp-content/uploads/2026/01/RMCD-LOGO-BLANC-1LIGNE-COLOR-BG-2025-RVB.png\" group-title=\"Undefined\",RMC Decouverte (1080p)"
     },
     {
       "nombre": "RMC Story (1080p)",
@@ -932,16 +918,16 @@
       "extinf": "#EXTINF:-1 tvg-id=\"VosgesTV.fr@SD\" tvg-logo=\"https://i.imgur.com/7y7ancc.png\" group-title=\"Undefined\",Vosges TV (576p) [Not 24/7]"
     }
   ],
-  "agregados": [],
-  "recuperados": [
+  "agregados": [
     {
-      "nombre": "ViaMatele (1080p)",
-      "grupo": "Undefined",
-      "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8",
-      "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-id=\"ViaMatele.fr@SD\" tvg-logo=\"https://i.imgur.com/XVCV9rj.png\" group-title=\"Undefined\",ViaMatele (1080p)"
+      "nombre": "Zenith (1080p)",
+      "grupo": "Entertainment;General",
+      "url": "https://live.azenagroup.com/zenith/index.ll.m3u8",
+      "motivo": "Nuevo canal",
+      "extinf": "#EXTINF:-1 tvg-id=\"Zenith.fr@HD\" tvg-logo=\"https://znth.tv/images/logo.png\" group-title=\"Entertainment;General\",Zenith (1080p)"
     }
   ],
+  "recuperados": [],
   "eliminados": [
     {
       "nombre": "13eme Rue (1080p)",
@@ -977,7 +963,7 @@
       "nombre": "beIN Sports 2 France",
       "grupo": "Sports",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "motivo": "No encontrado (404)"
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "BFM Alsace (1080p)",
@@ -1064,16 +1050,28 @@
       "motivo": "Bloqueado / 403 / HTML"
     },
     {
-      "nombre": "Canal J (1080p)",
-      "grupo": "Kids",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b",
+      "nombre": "Cine Sci-Fi by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8",
       "motivo": "Error conexión (429)"
     },
     {
-      "nombre": "Cine+ Classic (1080p)",
+      "nombre": "Cine Thrillers by Pluto TV",
       "grupo": "Movies",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027",
+      "url": "https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8",
       "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Cine Western by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Cine+ Classic",
+      "grupo": "Movies",
+      "url": "http://99.27.51.147/CineClassic/index.m3u8",
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "CNews Ⓓ",
