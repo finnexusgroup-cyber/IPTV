@@ -477,39 +477,11 @@
       "extinf": "#EXTINF:-1 tvg-id=\"CineCatastrophebyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/65a69ef53af63d000825e0ee/colorLogoPNG_1751272916058.png\" group-title=\"Movies\",Cine Catastrophe by Pluto TV"
     },
     {
-      "nombre": "Cine d'Asie by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-62f3e2d000418d00070f7dbc.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CinedAsiebyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/62f3e2d000418d00070f7dbc/colorLogoPNG_1751272759694.png\" group-title=\"Movies\",Cine d'Asie by Pluto TV"
-    },
-    {
-      "nombre": "Cine Horreur by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineHorreurbyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/66e1978babec540008ce41ac/colorLogoPNG_1751272165674.png\" group-title=\"Movies\",Cine Horreur by Pluto TV"
-    },
-    {
       "nombre": "Cine Nanar (1080p)",
       "grupo": "Movies",
       "url": "https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-id=\"CineNanar.fr@SD\" tvg-logo=\"https://i.imgur.com/YnUZd3W.png\" group-title=\"Movies\",Cine Nanar (1080p)"
-    },
-    {
-      "nombre": "Cine Retro by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-5f8ed168f72fcd0007e56269.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineRetrobyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/5f8ed168f72fcd0007e56269/colorLogoPNG_1751272859383.png\" group-title=\"Movies\",Cine Retro by Pluto TV"
-    },
-    {
-      "nombre": "Cine Romance by Pluto TV",
-      "grupo": "Movies",
-      "url": "https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-id=\"CineRomancebyPlutoTV.de@FR\" tvg-logo=\"https://images.pluto.tv/channels/60812fc8539963000707d1e1/colorLogoPNG_1775048649580.png\" group-title=\"Movies\",Cine Romance by Pluto TV"
     },
     {
       "nombre": "Cine Western (France) (1080p)",
@@ -918,15 +890,7 @@
       "extinf": "#EXTINF:-1 tvg-id=\"VosgesTV.fr@SD\" tvg-logo=\"https://i.imgur.com/7y7ancc.png\" group-title=\"Undefined\",Vosges TV (576p) [Not 24/7]"
     }
   ],
-  "agregados": [
-    {
-      "nombre": "Zenith (1080p)",
-      "grupo": "Entertainment;General",
-      "url": "https://live.azenagroup.com/zenith/index.ll.m3u8",
-      "motivo": "Nuevo canal",
-      "extinf": "#EXTINF:-1 tvg-id=\"Zenith.fr@HD\" tvg-logo=\"https://znth.tv/images/logo.png\" group-title=\"Entertainment;General\",Zenith (1080p)"
-    }
-  ],
+  "agregados": [],
   "recuperados": [],
   "eliminados": [
     {
@@ -963,7 +927,7 @@
       "nombre": "beIN Sports 2 France",
       "grupo": "Sports",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "No encontrado (404)"
     },
     {
       "nombre": "BFM Alsace (1080p)",
@@ -1048,6 +1012,30 @@
       "grupo": "Religious",
       "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
       "motivo": "Bloqueado / 403 / HTML"
+    },
+    {
+      "nombre": "Cine d'Asie by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-62f3e2d000418d00070f7dbc.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Cine Horreur by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Cine Retro by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-5f8ed168f72fcd0007e56269.m3u8",
+      "motivo": "Error conexión (429)"
+    },
+    {
+      "nombre": "Cine Romance by Pluto TV",
+      "grupo": "Movies",
+      "url": "https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8",
+      "motivo": "Error conexión (429)"
     },
     {
       "nombre": "Cine Sci-Fi by Pluto TV",
