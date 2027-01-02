@@ -64,13 +64,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9aYpyjNzUVqBgTjUWn4uKmrfAIPXNy2HAA9qMChLuOPi4iOzbt3fhdL5G&s=10\" group-title=\"Concierto\",Muse"
     },
     {
-      "nombre": "Queen: Live at Wembley Stadium",
-      "grupo": "Concierto",
-      "url": "https://ia903209.us.archive.org/22/items/la-pas-1i-0on-d-3-cr-1i-5to-2004-1080p-4-33-gb/Qu3eEn%20L1v3%20at%20WEemble3y%201080p%202.93%20GB.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/M/MV5BMjIxY2RkNjktM2U2Zi00NTU5LWI3ZTMtNTc5OTM1ZjI5MzE2XkEyXkFqcGc@._V1_.jpg\" group-title=\"Concierto\",Queen: Live at Wembley Stadium"
-    },
-    {
       "nombre": "Taylor Swift: The Eras Tour (2023)",
       "grupo": "Concierto",
       "url": "https://grrfff66me7t.objectstorage.sa-saopaulo-1.oci.customer-oci.com/n/grrfff66me7t/b/Cubojoselyn/o/reset%2Fpeliculas%2Fdiciembre%2FVer%20TAYLOR%20SWIFT%20-%20THE%20ERAS%20TOUR%20online%20HD%20-%20Cuevana%202.mp4",
@@ -610,13 +603,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpnpjBBAXSCAbQzLQc2IBQxrZK4mGItMBRoA&s\" group-title=\"Película\",Bohemian Rhapsody (2018)"
     },
     {
-      "nombre": "Charlie y la fábrica de chocolate (2005)",
-      "grupo": "Película",
-      "url": "https://ia601608.us.archive.org/35/items/charls-la-f-bric-chocola-hd-1080p-786361/Charl%27s_la_F_bricChocolaHD__1080p___786361.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/6/6e/Charlie_y_la_f%C3%A1brica_de_chocolate.jpg/revision/latest/thumbnail/width/360/height/360?cb=20200730012939&path-prefix=es\" group-title=\"Película\",Charlie y la fábrica de chocolate (2005)"
-    },
-    {
       "nombre": "Chiquito pero peligroso (2006)",
       "grupo": "Película",
       "url": "https://content.jwplatform.com/videos/hqFAFp6k-SFZgM3OG.mp4",
@@ -974,20 +960,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/yatoroba/images/3/34/Laslocurasdedickyjane2005poster.png/revision/latest?cb=20250118184102&path-prefix=es\" group-title=\"Película\",Las locuras de Dick y Jane (2005)"
     },
     {
-      "nombre": "Los Increíbles (2004)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/videoplayback10_202003/sub1d0_p4r4_5tr34ming_P5F11X/videoplayback10.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://i.redd.it/kdjg06vte59b1.jpg\" group-title=\"Película\",Los Increíbles (2004)"
-    },
-    {
-      "nombre": "Los Increíbles 2 (2018)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/videoplayback21_20200319/sub1d0_p4r4_5tr34ming_P5F11X/videoplayback21.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://media.diariouno.com.ar/p/56cf88da4d2c227a1848dbc908a634f8/adjuntos/298/imagenes/001/390/0001390421/0019171555jpg.jpg\" group-title=\"Película\",Los Increíbles 2 (2018)"
-    },
-    {
       "nombre": "Los pequeños Focker (2010)",
       "grupo": "Película",
       "url": "https://ia801405.us.archive.org/35/items/1267658901/3.mp4",
@@ -1338,13 +1310,6 @@
       "extinf": "#EXTINF:-1 tvg-logo=\"https://i.pinimg.com/736x/da/b6/04/dab604051e7189c133478ec4f5fc80a3.jpg\" group-title=\"Película\",Una Pareja Explosiva 2 (2001)"
     },
     {
-      "nombre": "Una Pareja Explosiva 3 (2007)",
-      "grupo": "Película",
-      "url": "https://archive.org/download/3xpl-0c-1v-4-2-2001-hd-2-96-gb/3xpl0c1v4%203%20%282007%29%20HD%202%2C82%20GB.mkv",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://static.wikia.nocookie.net/doblaje/images/f/fd/UnaParejaExplosiva3.png/revision/latest?cb=20141009062012&path-prefix=es\" group-title=\"Película\",Una Pareja Explosiva 3 (2007)"
-    },
-    {
       "nombre": "Virgen a los 40 (2005)",
       "grupo": "Película",
       "url": "https://archive.org/download/raton_202004/raton/raton.mp4",
@@ -1536,13 +1501,6 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800908.us.archive.org/11/items/taxi-turvy/taxi-turvy_512kb.mp4",
-      "motivo": "HTTP 200 OK",
-      "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
-    },
-    {
-      "nombre": "Película sin nombre",
-      "grupo": "Películas",
       "url": "https://archive.org/download/CC_1914_02_02_MakingALiving/CC_1914_02_02_MakingALiving_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
@@ -1550,7 +1508,7 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://archive.org/download/CC_1914_02_07_KidsAutoRaceAtVenice/CC_1914_02_07_KidsAutoRaceAtVenice_512kb.mp4",
+      "url": "https://ia800908.us.archive.org/11/items/taxi-turvy/taxi-turvy_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
@@ -1565,6 +1523,13 @@
       "nombre": "Película sin nombre",
       "grupo": "Películas",
       "url": "https://ia800705.us.archive.org/13/items/Jolly_Fish_1932/Tom_and_Jerry_Jolly_Fish_1932_512kb.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
+    },
+    {
+      "nombre": "Película sin nombre",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/CC_1914_02_07_KidsAutoRaceAtVenice/CC_1914_02_07_KidsAutoRaceAtVenice_512kb.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 group-title=\"Películas\",Película sin nombre"
     },
@@ -2694,6 +2659,13 @@
       "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E233.mp4",
       "motivo": "HTTP 200 OK",
       "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E233"
+    },
+    {
+      "nombre": "Yo soy Betty, la fea - Episodio S01E234",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E234.mp4",
+      "motivo": "HTTP 200 OK",
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E234"
     },
     {
       "nombre": "Yo soy Betty, la fea - Episodio S01E235",
@@ -5016,11 +4988,11 @@
   "agregados": [],
   "recuperados": [
     {
-      "nombre": "La Monja (2018)",
-      "grupo": "Película",
-      "url": "https://dl.dropboxusercontent.com/s/hywnw4dpw1wq2xy/SalynPM-L.M.mp4?dl=0",
+      "nombre": "Yo soy Betty, la fea - Episodio S01E234",
+      "grupo": "Películas",
+      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E234.mp4",
       "motivo": "Recuperado",
-      "extinf": "#EXTINF:-1 tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT89x20L-FuOY0IaJzRe-IsLApnFVRMX-OBng&s\" group-title=\"Película\",La Monja (2018)"
+      "extinf": "#EXTINF:-1 tvg-logo=\"https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg\" group-title=\"Películas\",Yo soy Betty, la fea - Episodio S01E234"
     }
   ],
   "eliminados": [
@@ -5065,6 +5037,12 @@
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/Barbie.2023.720.lat.mp4",
       "motivo": "Conexión rechazada (Servidor apagado)"
+    },
+    {
+      "nombre": "Charlie y la fábrica de chocolate (2005)",
+      "grupo": "Película",
+      "url": "https://ia601608.us.archive.org/35/items/charls-la-f-bric-chocola-hd-1080p-786361/Charl%27s_la_F_bricChocolaHD__1080p___786361.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Chernobyl T1 Capitulo 4",
@@ -5217,6 +5195,18 @@
       "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
+      "nombre": "Los Increíbles (2004)",
+      "grupo": "Película",
+      "url": "https://archive.org/download/videoplayback10_202003/sub1d0_p4r4_5tr34ming_P5F11X/videoplayback10.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
+      "nombre": "Los Increíbles 2 (2018)",
+      "grupo": "Película",
+      "url": "https://archive.org/download/videoplayback21_20200319/sub1d0_p4r4_5tr34ming_P5F11X/videoplayback21.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
       "nombre": "losiete locos",
       "grupo": "Películas",
       "url": "https://ia802909.us.archive.org/0/items/los-siete-locos-1973/Los%20Siete%20Locos%20%281973%29.mp4",
@@ -5255,13 +5245,13 @@
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia802605.us.archive.org/7/items/CC_1916_10_02_ThePawnshop/CC_1916_10_02_ThePawnshop_512kb.mp4",
+      "url": "https://ia800206.us.archive.org/13/items/CC_1916_05_15_TheFloorwalker/CC_1916_05_15_TheFloorwalker_512kb.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
       "nombre": "Película sin nombre",
       "grupo": "Películas",
-      "url": "https://ia800206.us.archive.org/13/items/CC_1916_05_15_TheFloorwalker/CC_1916_05_15_TheFloorwalker_512kb.mp4",
+      "url": "https://ia802605.us.archive.org/7/items/CC_1916_10_02_ThePawnshop/CC_1916_10_02_ThePawnshop_512kb.mp4",
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
@@ -5301,6 +5291,12 @@
       "motivo": "Tiempo agotado (Timeout)"
     },
     {
+      "nombre": "Queen: Live at Wembley Stadium",
+      "grupo": "Concierto",
+      "url": "https://ia903209.us.archive.org/22/items/la-pas-1i-0on-d-3-cr-1i-5to-2004-1080p-4-33-gb/Qu3eEn%20L1v3%20at%20WEemble3y%201080p%202.93%20GB.mp4",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
       "nombre": "quo vadis",
       "grupo": "Películas",
       "url": "https://ia801004.us.archive.org/18/items/quo.vadis.1951/Quo.Vadis.1951.mp4",
@@ -5331,6 +5327,12 @@
       "motivo": "Conexión rechazada (Servidor apagado)"
     },
     {
+      "nombre": "Una Pareja Explosiva 3 (2007)",
+      "grupo": "Película",
+      "url": "https://archive.org/download/3xpl-0c-1v-4-2-2001-hd-2-96-gb/3xpl0c1v4%203%20%282007%29%20HD%202%2C82%20GB.mkv",
+      "motivo": "Tiempo agotado (Timeout)"
+    },
+    {
       "nombre": "Una película de Minecraft (2025)",
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_1/Una.pelicula.de.Minecraft.2025.720.lat.mp4",
@@ -5340,7 +5342,7 @@
       "nombre": "Up (2009)",
       "grupo": "Película",
       "url": "https://dn720004.ca.archive.org/0/items/Up.2009.720p.BluRay.x264.YIFY/Up.2009.720p.BluRay.x264.YIFY.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
+      "motivo": "Bloqueado / 403 / HTML"
     },
     {
       "nombre": "video musical Guns_N_Roses_Welcome_To_The_Jungle",
@@ -5383,12 +5385,6 @@
       "grupo": "Película",
       "url": "http://45.226.28.9:8085/cloud_2/Wicked.2024.720.lat.mp4",
       "motivo": "Conexión rechazada (Servidor apagado)"
-    },
-    {
-      "nombre": "Yo soy Betty, la fea - Episodio S01E234",
-      "grupo": "Películas",
-      "url": "https://archive.org/download/yo-soy-betty-la-fea_202502/Yo%20soy%20Betty%2C%20la%20fea%20-%20Episodio%20S01E234.mp4",
-      "motivo": "Tiempo agotado (Timeout)"
     }
   ]
 }
